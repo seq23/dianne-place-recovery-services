@@ -1,14 +1,14 @@
 {
   "schema": "search-loop-discovery-v1",
   "site": "detoxdenver.org",
-  "week": "2026-W48",
-  "generated_at": "2026-11-24T00:08:46.457Z",
+  "week": "2026-W49",
+  "generated_at": "2026-12-01T02:47:44.832Z",
   "paid_calls": 0,
   "cost_usd": 0,
   "hosts": {
     "searchconsole.googleapis.com": {
-      "calls": 1,
-      "ok": 1,
+      "calls": 2,
+      "ok": 2,
       "failed": 0,
       "cost_usd": 0
     },
@@ -19,52 +19,59 @@
       "cost_usd": 0
     },
     "suggestqueries.google.com": {
-      "calls": 40,
-      "ok": 39,
-      "failed": 1,
+      "calls": 77,
+      "ok": 75,
+      "failed": 2,
       "cost_usd": 0
     },
     "api.bing.com": {
-      "calls": 40,
-      "ok": 40,
-      "failed": 0,
+      "calls": 3,
+      "ok": 0,
+      "failed": 3,
       "cost_usd": 0
     },
     "api.search.brave.com": {
-      "calls": 15,
-      "ok": 15,
+      "calls": 5,
+      "ok": 5,
       "failed": 0,
       "cost_usd": 0
     }
   },
   "sources": {
-    "search_console": "ok: 65 rows",
+    "search_console": "ok: 71 rows",
+    "comparison_pull": "ok: 0 row(s)",
     "bing_webmaster": "ok: 0 rows",
     "easy_wins": "ok: 14 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
-    "api.bing.com": "ok",
-    "relevance_screen": "ok: kept 55 of 150 (free model)",
-    "top10": "ok: 15 top-10 read(s) via brave"
+    "api.bing.com": "not read: unavailable after 3 failures (last http 204)",
+    "relevance_screen": "ok: kept 64 of 150 (free model)",
+    "top10": "ok: 5 top-10 read(s) via brave"
   },
   "seeds": {
-    "planned": 157,
-    "asked": 40,
+    "planned": 166,
+    "asked": 75,
     "topics": 12,
     "topics_asked": 12,
     "priority_topics": 0,
     "priority_targets": 0
   },
   "notes": [
-    "autocomplete stopped at its budget of 80 calls (40 of 157 planned questions asked)"
+    "autocomplete stopped at its budget of 80 calls (75 of 166 planned questions asked)"
   ],
-  "competition": "ok: 15 top-10 read(s) via brave",
+  "competition": "ok: 5 top-10 read(s) via brave",
+  "comparison": {
+    "pulled": "ok: 0 row(s)",
+    "candidates": 0,
+    "confirmed": 0,
+    "queued": []
+  },
   "lanes": {
     "ratio": {
       "can_be_one": 2,
       "striking": 1
     },
-    "can_be_one": 31,
-    "striking": 24,
+    "can_be_one": 35,
+    "striking": 29,
     "weights": {
       "neighbour": 35,
       "unanswered": 30,
@@ -73,9 +80,9 @@
     }
   },
   "counts": {
-    "candidates": 479,
-    "targets": 55,
-    "strengthen_candidates": 17,
+    "candidates": 213,
+    "targets": 64,
+    "strengthen_candidates": 20,
     "dropped_shared_audience": 0
   }
 }

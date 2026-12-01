@@ -2031,6 +2031,149 @@
         "b5 FAQ answer is 31 words (aim 40-60): \"What should I bring when moving into a sober livin\""
       ],
       "indexnow_at": "2026-11-26"
+    },
+    {
+      "slug": "what-happens-if-you-leave-a-halfway-house",
+      "query": "what happens if you leave a halfway house",
+      "lane": "can_be_one",
+      "score": 61.6,
+      "scores": {
+        "striking": 70.4,
+        "can_be_one": 61.6
+      },
+      "reasons": [
+        "no site page answers this 5-word question, and the site holds its parts at position 1",
+        "weak top 10 (0.54): 3 directories, 2 forums, 0 off-target national, 4 thin or old, 7 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ],
+      "signals": {
+        "words": 8,
+        "question": true,
+        "gsc_position": 10,
+        "gsc_impressions": 1,
+        "gsc_page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
+        "google_suggest": true,
+        "unanswered": {
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 1,
+          "parts_rows": 8
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.54,
+          "counts": {
+            "results": 10,
+            "directories": 3,
+            "forums": 2,
+            "off_target_national": 0,
+            "thin_or_old": 4,
+            "exact_answer": 7
+          },
+          "reasons": [
+            "top 10: 3 directories, 2 forums, 0 off-target national, 4 thin or old, 7 answer the exact question"
+          ]
+        }
+      },
+      "rel": "public/questions/what-happens-if-you-leave-a-halfway-house/index.html",
+      "route": "/questions/what-happens-if-you-leave-a-halfway-house/",
+      "url": "https://detoxdenver.org/questions/what-happens-if-you-leave-a-halfway-house/",
+      "published_at": "2026-11-30",
+      "status": "live",
+      "hash": "092d12ab3ff343a91c31aba531fe4850fd12367b3b7688f1b4ce0d7330d57e3f",
+      "model": "free-route",
+      "facts": [
+        "https://cdhs.colorado.gov/",
+        "https://www.samhsa.gov/"
+      ],
+      "linked_from": [
+        {
+          "rel": "public/questions/can-halfway-house-residents-work/index.html",
+          "route": "/questions/can-halfway-house-residents-work/",
+          "before_hash": "55482d33187c655ee63dc1a73fb6df7888b46dd19b35b9e610295ff63d109554",
+          "after_hash": "8d9a57852212c081fa7a17a4b39614579992b0db89d9d6e92de6854e82ad19f3"
+        },
+        {
+          "rel": "public/questions/what-happens-if-you-relapse-in-sober-living/index.html",
+          "route": "/questions/what-happens-if-you-relapse-in-sober-living/",
+          "before_hash": "50b24c692d6f876d9e917f699e3ebca06a9272b1cdac0fd7034ea9a72518bd6c",
+          "after_hash": "7699e8beeca1dc18b3179c32f097376ffea7481d49991e404b38c45dbe113296"
+        }
+      ],
+      "checks": {},
+      "gate_notes": [
+        "b5 FAQ answer is 35 words (aim 40-60): \"Who gets notified when a resident leaves unexpecte\""
+      ]
+    },
+    {
+      "slug": "can-you-leave-a-halfway-house-during-the-day",
+      "query": "can you leave a halfway house during the day",
+      "lane": "can_be_one",
+      "score": 46,
+      "scores": {
+        "striking": 73.7,
+        "can_be_one": 46
+      },
+      "reasons": [
+        "no site page answers this 5-word question, and the site holds its parts at position 1",
+        "weak top 10 (0.15): 1 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ],
+      "signals": {
+        "words": 9,
+        "question": true,
+        "gsc_position": 16.4,
+        "gsc_impressions": 26,
+        "gsc_page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
+        "google_suggest": true,
+        "unanswered": {
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 1,
+          "parts_rows": 8
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.15,
+          "counts": {
+            "results": 10,
+            "directories": 1,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 1 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "rel": "public/questions/can-you-leave-a-halfway-house-during-the-day/index.html",
+      "route": "/questions/can-you-leave-a-halfway-house-during-the-day/",
+      "url": "https://detoxdenver.org/questions/can-you-leave-a-halfway-house-during-the-day/",
+      "published_at": "2026-11-30",
+      "status": "live",
+      "hash": "ddce77189df0bd908ca48c877a6de02181bb2a9d5c3e32bf1c81b1bc39b1e255",
+      "model": "free-route",
+      "facts": [
+        "https://988lifeline.org/",
+        "https://cdhs.colorado.gov/"
+      ],
+      "linked_from": [
+        {
+          "rel": "public/questions/can-halfway-house-residents-work/index.html",
+          "route": "/questions/can-halfway-house-residents-work/",
+          "before_hash": "8d9a57852212c081fa7a17a4b39614579992b0db89d9d6e92de6854e82ad19f3",
+          "after_hash": "2a425af1b0d47c3f5f605f07be864b2376b2cc1274b4b4bc1d1fe25a7dee780f"
+        }
+      ],
+      "checks": {},
+      "gate_notes": [
+        "b5 FAQ answer is 39 words (aim 40-60): \"Do I need permission every time I leave a halfway \"",
+        "b5 FAQ answer is 38 words (aim 40-60): \"What happens if I miss curfew after being out duri\"",
+        "b5 FAQ answer is 35 words (aim 40-60): \"Can family members visit me at a sober living home\"",
+        "b5 FAQ answer is 32 words (aim 40-60): \"Is transportation provided for daytime appointment\""
+      ]
     }
   ],
   "dropped": [
@@ -2343,6 +2486,31 @@
       "gate": 2,
       "reason": [
         "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.hudexchange.info/homelessness-assistance/resources-for-use-with-federal-programs/recovery-housing/ (HTTP 404); https://bhsonline.org/recovery-housing/ (HTTP 404)"
+      ]
+    },
+    {
+      "query": "are sober living facilities covered by insurance",
+      "at": "2026-11-30",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.cms.gov/marketplace/resources/mental-health-parity-fact-sheet (HTTP 404); https://www.samhsa.gov/find-help/health-care-reform (HTTP 404)"
+      ]
+    },
+    {
+      "query": "does health insurance cover sober living",
+      "at": "2026-11-30",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.medicaid.gov/medicaid/index.html (HTTP 404); https://www.samhsa.gov/grants/block-grants (HTTP 202)"
+      ]
+    },
+    {
+      "query": "can you leave a halfway house whenever you want",
+      "at": "2026-11-30",
+      "gate": 2,
+      "reason": [
+        "b2 meta description is 53 chars (aim 120-160)",
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.samhsa.gov/find-help/recovery-housing (HTTP 202); https://ncpreventionservices.unc.edu/recovery-housing/ (no answer)"
       ]
     }
   ],
