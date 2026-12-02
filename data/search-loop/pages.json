@@ -1614,11 +1614,27 @@
           "after_hash": "954792d055a992fedd87b34fe83ab3d6c4d50fe758d03e750c2d48343f74a1b5"
         }
       ],
-      "checks": {},
+      "checks": {
+        "w2": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 5,
+          "position": 73.6,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w2",
+          "lane": "can_be_one",
+          "top3": false
+        }
+      },
       "gate_notes": [
         "b1 title does not put the search first"
       ],
-      "indexnow_at": "2026-11-13"
+      "indexnow_at": "2026-11-13",
+      "inspected_at": "2026-12-02",
+      "indexed": true,
+      "indexed_at": "2026-12-02"
     },
     {
       "slug": "who-pays-for-sober-living-homes",
@@ -1679,8 +1695,24 @@
           "after_hash": "6bedd734a63781d0854f41a8d418f61de963fa6287796e544785af15966523cd"
         }
       ],
-      "checks": {},
-      "indexnow_at": "2026-11-13"
+      "checks": {
+        "w2": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 3,
+          "position": 76,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        }
+      },
+      "indexnow_at": "2026-11-13",
+      "inspected_at": "2026-12-02",
+      "indexed": true,
+      "indexed_at": "2026-12-02"
     },
     {
       "slug": "what-is-transitional-living-home",
@@ -1734,8 +1766,24 @@
           "after_hash": "31f8e5889c1499247937b054536034f79f3b88ee7bbc174abba0fd2eadfedd37"
         }
       ],
-      "checks": {},
-      "indexnow_at": "2026-11-13"
+      "checks": {
+        "w2": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 62,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        }
+      },
+      "indexnow_at": "2026-11-13",
+      "inspected_at": "2026-12-02",
+      "indexed": true,
+      "indexed_at": "2026-12-02"
     },
     {
       "slug": "what-happens-if-you-relapse-in-sober-living",
@@ -1802,7 +1850,20 @@
           "after_hash": "11c4b5f7136aef30227c66b8297193c3e064e83656c6c82de951ce5b4839da2b"
         }
       ],
-      "checks": {},
+      "checks": {
+        "w2": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w2",
+          "lane": "can_be_one",
+          "top3": false
+        }
+      },
       "gate_notes": [
         "b5 FAQ answer is 30 words (aim 40-60): \"Do you have to leave the house immediately after u\"",
         "b5 FAQ answer is 32 words (aim 40-60): \"Will staff members judge me if I experience a setb\"",
@@ -1812,7 +1873,10 @@
       "extra_queries": [
         "relapse in sober living"
       ],
-      "indexnow_at": "2026-11-17"
+      "indexnow_at": "2026-11-17",
+      "inspected_at": "2026-12-02",
+      "indexed": true,
+      "indexed_at": "2026-12-02"
     },
     {
       "slug": "how-long-can-you-stay-in-transitional-housing",
@@ -1872,12 +1936,28 @@
           "after_hash": "4b702859e700053f896faf0b02e3c12ed77aa197e1bdf30e6d751ab26f44fc91"
         }
       ],
-      "checks": {},
+      "checks": {
+        "w2": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 25,
+          "position": 12,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w2",
+          "lane": "can_be_one",
+          "top3": false
+        }
+      },
       "gate_notes": [
         "b2 meta description is 109 chars (aim 120-160)",
         "b5 FAQ answer is 36 words (aim 40-60): \"How does transitional housing differ from clinical\""
       ],
-      "indexnow_at": "2026-11-17"
+      "indexnow_at": "2026-11-17",
+      "inspected_at": "2026-12-02",
+      "indexed": true,
+      "indexed_at": "2026-12-02"
     },
     {
       "slug": "how-long-do-you-have-to-stay-in-sober-living",
@@ -2103,7 +2183,8 @@
       "checks": {},
       "gate_notes": [
         "b5 FAQ answer is 35 words (aim 40-60): \"Who gets notified when a resident leaves unexpecte\""
-      ]
+      ],
+      "indexnow_at": "2026-12-02"
     },
     {
       "slug": "can-you-leave-a-halfway-house-during-the-day",
@@ -2173,7 +2254,8 @@
         "b5 FAQ answer is 38 words (aim 40-60): \"What happens if I miss curfew after being out duri\"",
         "b5 FAQ answer is 35 words (aim 40-60): \"Can family members visit me at a sober living home\"",
         "b5 FAQ answer is 32 words (aim 40-60): \"Is transportation provided for daytime appointment\""
-      ]
+      ],
+      "indexnow_at": "2026-12-02"
     }
   ],
   "dropped": [

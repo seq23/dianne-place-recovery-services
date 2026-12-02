@@ -2,18 +2,18 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W49",
   "site": "detoxdenver.org",
-  "generated_at": "2026-12-01T02:47:44.832Z",
+  "generated_at": "2026-12-02T11:02:11.460Z",
   "state": "slow",
-  "published": 3,
-  "indexed": 10,
+  "published": 2,
+  "indexed": 15,
   "pace": 3,
   "ai_visitors": 0,
   "ai_bot_hits": 112,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
-  "wins": 4,
+  "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 18,
+  "held_by_cap": 19,
   "redirected": [],
   "cap": {
     "max_live_pages": 19,
@@ -24,12 +24,7 @@
   "notes": [
     "site config lowers the mode to slow",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
-    "FIND api.bing.com: not read: unavailable after 3 failures (last http 204)",
-    "cap: up from 17 to 19: Google impressions 557 in the last 28 days beat 7 in the 28 before",
-    "BUILD held by the cap: 19 live engine page(s), cap 19 (up from 17 to 19: Google impressions 557 in the last 28 days beat 7 in the 28 before); 1 more page(s) today would have gone over it, those searches stay queued",
-    "BUILD gate notes (not blocking): 2 published page(s) are outside a length or style aim; each is listed under gate_notes in pages.json",
-    "CHECK runs weekly in mode=slow; last ran 2026-11-25",
-    "IndexNow: 2 new page(s) not live yet; submitted when they answer 200"
+    "BUILD held by the cap: 19 live engine page(s), cap 19 (up from 17 to 19: Google impressions 557 in the last 28 days beat 7 in the 28 before); 3 more page(s) today would have gone over it, those searches stay queued"
   ],
   "lanes": {
     "ratio": {
@@ -38,13 +33,13 @@
     },
     "can_be_one": {
       "pages": 8,
-      "measured": 1,
+      "measured": 4,
       "top3": 0,
       "hit_rate": 0
     },
     "striking": {
       "pages": 34,
-      "measured": 9,
+      "measured": 11,
       "top3": 0,
       "hit_rate": 0
     },
@@ -74,5 +69,5 @@
     "queued": []
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/46563712855"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/46867121146"
 }
