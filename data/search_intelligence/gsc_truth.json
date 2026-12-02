@@ -1,24 +1,52 @@
 {
   "schema": "gsc-truth-v1",
   "property": "sc-domain:detoxdenver.org",
-  "start_date": "2026-10-26",
-  "end_date": "2026-11-22",
-  "collected_at": "2026-11-24T22:37:11.234Z",
+  "start_date": "2026-11-03",
+  "end_date": "2026-11-30",
+  "collected_at": "2026-12-02T11:01:00.765Z",
   "totals": {
-    "clicks": 2,
-    "impressions": 362,
-    "ctr": 0.0055248618784530384,
-    "position": 21.930939226519335
+    "clicks": 5,
+    "impressions": 620,
+    "ctr": 0.008064516129032258,
+    "position": 15.864516129032259
   },
-  "queries_in_window": 55,
-  "queries_known": 55,
+  "queries_in_window": 64,
+  "queries_known": 64,
   "query_history": [
+    {
+      "query": "can you leave a halfway house during the day",
+      "first_seen": "2026-11-14",
+      "max_impressions_28d": 30,
+      "best_position": 15.642857142857142,
+      "last_seen": "2026-12-02",
+      "in_window": true,
+      "impressions_28d": 30,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
+        "https://detoxdenver.org/questions/can-you-leave-a-sober-living-home/",
+        "https://detoxdenver.org/questions/what-is-a-halfway-house-after-jail/"
+      ]
+    },
+    {
+      "query": "can you leave a halfway house",
+      "first_seen": "2026-11-17",
+      "max_impressions_28d": 18,
+      "best_position": 10.555555555555555,
+      "last_seen": "2026-12-02",
+      "in_window": true,
+      "impressions_28d": 18,
+      "clicks_28d": 1,
+      "pages": [
+        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/"
+      ]
+    },
     {
       "query": "how to get into a sober house",
       "first_seen": "2026-11-08",
       "max_impressions_28d": 13,
       "best_position": 87,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 13,
       "clicks_28d": 0,
@@ -31,7 +59,7 @@
       "first_seen": "2026-11-06",
       "max_impressions_28d": 12,
       "best_position": 30.75,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 12,
       "clicks_28d": 0,
@@ -43,28 +71,13 @@
       ]
     },
     {
-      "query": "can you leave a halfway house during the day",
-      "first_seen": "2026-11-14",
-      "max_impressions_28d": 11,
-      "best_position": 20.444444444444443,
-      "last_seen": "2026-11-24",
-      "in_window": true,
-      "impressions_28d": 11,
-      "clicks_28d": 0,
-      "pages": [
-        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
-        "https://detoxdenver.org/questions/can-you-leave-a-sober-living-home/",
-        "https://detoxdenver.org/questions/what-is-a-halfway-house-after-jail/"
-      ]
-    },
-    {
       "query": "what is a halfway house",
       "first_seen": "2026-11-08",
-      "max_impressions_28d": 6,
-      "best_position": 3,
-      "last_seen": "2026-11-24",
+      "max_impressions_28d": 10,
+      "best_position": 2.833333333333333,
+      "last_seen": "2026-12-02",
       "in_window": true,
-      "impressions_28d": 6,
+      "impressions_28d": 10,
       "clicks_28d": 0,
       "pages": [
         "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
@@ -75,14 +88,27 @@
     {
       "query": "do sober living homes provide meals",
       "first_seen": "2026-11-12",
+      "max_impressions_28d": 9,
+      "best_position": 3.888888888888889,
+      "last_seen": "2026-12-02",
+      "in_window": true,
+      "impressions_28d": 9,
+      "clicks_28d": 1,
+      "pages": [
+        "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/"
+      ]
+    },
+    {
+      "query": "how long can you stay in transitional housing",
+      "first_seen": "2026-11-22",
       "max_impressions_28d": 5,
-      "best_position": 4.8,
-      "last_seen": "2026-11-24",
+      "best_position": 1,
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 5,
       "clicks_28d": 0,
       "pages": [
-        "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/"
+        "https://detoxdenver.org/questions/how-long-can-you-stay-in-transitional-housing/"
       ]
     },
     {
@@ -90,7 +116,7 @@
       "first_seen": "2026-11-08",
       "max_impressions_28d": 5,
       "best_position": 76,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 5,
       "clicks_28d": 0,
@@ -100,11 +126,24 @@
       ]
     },
     {
+      "query": "are you allowed to leave a halfway house",
+      "first_seen": "2026-11-20",
+      "max_impressions_28d": 4,
+      "best_position": 7,
+      "last_seen": "2026-12-02",
+      "in_window": true,
+      "impressions_28d": 4,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/"
+      ]
+    },
+    {
       "query": "sober living house rules",
       "first_seen": "2026-11-17",
       "max_impressions_28d": 4,
       "best_position": 58,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 4,
       "clicks_28d": 0,
@@ -117,7 +156,7 @@
       "first_seen": "2026-11-06",
       "max_impressions_28d": 4,
       "best_position": 100,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 4,
       "clicks_28d": 0,
@@ -127,24 +166,11 @@
       ]
     },
     {
-      "query": "can you leave a halfway house",
-      "first_seen": "2026-11-17",
-      "max_impressions_28d": 3,
-      "best_position": 10.666666666666666,
-      "last_seen": "2026-11-24",
-      "in_window": true,
-      "impressions_28d": 3,
-      "clicks_28d": 0,
-      "pages": [
-        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/"
-      ]
-    },
-    {
       "query": "how to get into a sober living house",
       "first_seen": "2026-11-08",
       "max_impressions_28d": 3,
       "best_position": 97,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 3,
       "clicks_28d": 0,
@@ -157,7 +183,7 @@
       "first_seen": "2026-11-11",
       "max_impressions_28d": 3,
       "best_position": 63.666666666666664,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 3,
       "clicks_28d": 0,
@@ -166,24 +192,11 @@
       ]
     },
     {
-      "query": "are you allowed to leave a halfway house",
-      "first_seen": "2026-11-20",
-      "max_impressions_28d": 2,
-      "best_position": 7,
-      "last_seen": "2026-11-24",
-      "in_window": true,
-      "impressions_28d": 2,
-      "clicks_28d": 0,
-      "pages": [
-        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/"
-      ]
-    },
-    {
       "query": "halfway home meaning",
       "first_seen": "2026-11-09",
       "max_impressions_28d": 2,
       "best_position": 95,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 2,
       "clicks_28d": 0,
@@ -193,11 +206,37 @@
       ]
     },
     {
+      "query": "halfway house",
+      "first_seen": "2026-12-02",
+      "max_impressions_28d": 2,
+      "best_position": 1,
+      "last_seen": "2026-12-02",
+      "in_window": true,
+      "impressions_28d": 2,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/"
+      ]
+    },
+    {
+      "query": "halfway house can you leave",
+      "first_seen": "2026-12-02",
+      "max_impressions_28d": 2,
+      "best_position": 5.5,
+      "last_seen": "2026-12-02",
+      "in_window": true,
+      "impressions_28d": 2,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/"
+      ]
+    },
+    {
       "query": "help paying for sober living",
       "first_seen": "2026-11-09",
       "max_impressions_28d": 2,
       "best_position": 58,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 2,
       "clicks_28d": 0,
@@ -206,24 +245,11 @@
       ]
     },
     {
-      "query": "how long can you stay in transitional housing",
-      "first_seen": "2026-11-22",
-      "max_impressions_28d": 2,
-      "best_position": 1,
-      "last_seen": "2026-11-24",
-      "in_window": true,
-      "impressions_28d": 2,
-      "clicks_28d": 0,
-      "pages": [
-        "https://detoxdenver.org/questions/how-long-can-you-stay-in-transitional-housing/"
-      ]
-    },
-    {
       "query": "scholarships for sober living",
       "first_seen": "2026-11-15",
       "max_impressions_28d": 2,
       "best_position": 16,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 2,
       "clicks_28d": 1,
@@ -232,11 +258,24 @@
       ]
     },
     {
+      "query": "andrew lamb sober living reviews reddit",
+      "first_seen": "2026-12-02",
+      "max_impressions_28d": 1,
+      "best_position": 11,
+      "last_seen": "2026-12-02",
+      "in_window": true,
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/"
+      ]
+    },
+    {
       "query": "are sober living homes covered by insurance",
       "first_seen": "2026-11-21",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -249,7 +288,7 @@
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -258,11 +297,24 @@
       ]
     },
     {
+      "query": "can you leave halfway house",
+      "first_seen": "2026-12-02",
+      "max_impressions_28d": 1,
+      "best_position": 8,
+      "last_seen": "2026-12-02",
+      "in_window": true,
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/"
+      ]
+    },
+    {
       "query": "can you work while in a halfway house",
       "first_seen": "2026-11-14",
       "max_impressions_28d": 1,
       "best_position": 66,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -275,7 +327,7 @@
       "first_seen": "2026-11-14",
       "max_impressions_28d": 1,
       "best_position": 72,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -288,7 +340,7 @@
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 2,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -301,7 +353,7 @@
       "first_seen": "2026-11-13",
       "max_impressions_28d": 1,
       "best_position": 56,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -314,7 +366,7 @@
       "first_seen": "2026-11-13",
       "max_impressions_28d": 1,
       "best_position": 5,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -327,7 +379,7 @@
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 5,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -340,7 +392,7 @@
       "first_seen": "2026-11-14",
       "max_impressions_28d": 1,
       "best_position": 95,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -353,7 +405,7 @@
       "first_seen": "2026-11-14",
       "max_impressions_28d": 1,
       "best_position": 1,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -362,11 +414,24 @@
       ]
     },
     {
+      "query": "how long do you live in a sober house",
+      "first_seen": "2026-12-02",
+      "max_impressions_28d": 1,
+      "best_position": 99,
+      "last_seen": "2026-12-02",
+      "in_window": true,
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/how-long-do-you-have-to-stay-in-sober-living/"
+      ]
+    },
+    {
       "query": "how much does it cost to live in a sober house",
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 87,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -379,7 +444,7 @@
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 4,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -392,7 +457,7 @@
       "first_seen": "2026-11-14",
       "max_impressions_28d": 1,
       "best_position": 100,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -405,7 +470,7 @@
       "first_seen": "2026-11-24",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -418,7 +483,7 @@
       "first_seen": "2026-11-21",
       "max_impressions_28d": 1,
       "best_position": 6,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -431,7 +496,7 @@
       "first_seen": "2026-11-15",
       "max_impressions_28d": 1,
       "best_position": 2,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -444,7 +509,7 @@
       "first_seen": "2026-11-22",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -457,7 +522,7 @@
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -470,7 +535,7 @@
       "first_seen": "2026-11-19",
       "max_impressions_28d": 1,
       "best_position": 84,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -483,7 +548,7 @@
       "first_seen": "2026-11-17",
       "max_impressions_28d": 1,
       "best_position": 65,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -496,7 +561,7 @@
       "first_seen": "2026-11-14",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -509,7 +574,7 @@
       "first_seen": "2026-11-07",
       "max_impressions_28d": 1,
       "best_position": 48,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -522,7 +587,7 @@
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 2,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -535,7 +600,7 @@
       "first_seen": "2026-11-19",
       "max_impressions_28d": 1,
       "best_position": 46,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -544,11 +609,24 @@
       ]
     },
     {
+      "query": "sober living denver",
+      "first_seen": "2026-12-02",
+      "max_impressions_28d": 1,
+      "best_position": 34,
+      "last_seen": "2026-12-02",
+      "in_window": true,
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/recovery-housing/"
+      ]
+    },
+    {
       "query": "sober living environment",
       "first_seen": "2026-11-07",
       "max_impressions_28d": 1,
       "best_position": 36,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -557,11 +635,24 @@
       ]
     },
     {
+      "query": "sober living grand rapids",
+      "first_seen": "2026-12-02",
+      "max_impressions_28d": 1,
+      "best_position": 3,
+      "last_seen": "2026-12-02",
+      "in_window": true,
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/"
+      ]
+    },
+    {
       "query": "sober living house rules pdf",
       "first_seen": "2026-11-17",
       "max_impressions_28d": 1,
       "best_position": 69,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -574,7 +665,7 @@
       "first_seen": "2026-11-15",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -587,7 +678,7 @@
       "first_seen": "2026-11-08",
       "max_impressions_28d": 1,
       "best_position": 50,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -600,7 +691,7 @@
       "first_seen": "2026-11-19",
       "max_impressions_28d": 1,
       "best_position": 94,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -613,7 +704,7 @@
       "first_seen": "2026-11-17",
       "max_impressions_28d": 1,
       "best_position": 98,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -626,7 +717,7 @@
       "first_seen": "2026-11-08",
       "max_impressions_28d": 1,
       "best_position": 90,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -639,7 +730,7 @@
       "first_seen": "2026-11-22",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -652,7 +743,7 @@
       "first_seen": "2026-11-10",
       "max_impressions_28d": 1,
       "best_position": 83,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -661,11 +752,24 @@
       ]
     },
     {
+      "query": "what happens if you leave a halfway house",
+      "first_seen": "2026-12-02",
+      "max_impressions_28d": 1,
+      "best_position": 10,
+      "last_seen": "2026-12-02",
+      "in_window": true,
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/"
+      ]
+    },
+    {
       "query": "what is a 3/4 house?",
       "first_seen": "2026-11-16",
       "max_impressions_28d": 1,
       "best_position": 7,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -678,7 +782,7 @@
       "first_seen": "2026-11-14",
       "max_impressions_28d": 1,
       "best_position": 80,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -691,7 +795,7 @@
       "first_seen": "2026-11-14",
       "max_impressions_28d": 1,
       "best_position": 5,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -704,7 +808,7 @@
       "first_seen": "2026-11-19",
       "max_impressions_28d": 1,
       "best_position": 61,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -717,7 +821,7 @@
       "first_seen": "2026-11-22",
       "max_impressions_28d": 1,
       "best_position": 63,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -726,11 +830,24 @@
       ]
     },
     {
+      "query": "whats a half way house",
+      "first_seen": "2026-12-02",
+      "max_impressions_28d": 1,
+      "best_position": 3,
+      "last_seen": "2026-12-02",
+      "in_window": true,
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/"
+      ]
+    },
+    {
       "query": "womens sober living denver",
       "first_seen": "2026-11-11",
       "max_impressions_28d": 1,
       "best_position": 93,
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -766,6 +883,15 @@
       "impressions": 362,
       "position": 21.930939226519335,
       "queries_in_window": 55
+    },
+    {
+      "week": "2026-W49",
+      "end_date": "2026-11-30",
+      "collected_at": "2026-12-02T11:01:00.765Z",
+      "clicks": 5,
+      "impressions": 620,
+      "position": 15.864516129032259,
+      "queries_in_window": 64
     }
   ]
 }
