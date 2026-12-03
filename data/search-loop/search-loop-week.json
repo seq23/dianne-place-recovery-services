@@ -2,13 +2,13 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W49",
   "site": "detoxdenver.org",
-  "generated_at": "2026-12-02T11:02:11.460Z",
+  "generated_at": "2026-12-03T15:10:50.824Z",
   "state": "slow",
   "published": 2,
   "indexed": 15,
   "pace": 3,
   "ai_visitors": 0,
-  "ai_bot_hits": 112,
+  "ai_bot_hits": 122,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
@@ -24,7 +24,8 @@
   "notes": [
     "site config lowers the mode to slow",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
-    "BUILD held by the cap: 19 live engine page(s), cap 19 (up from 17 to 19: Google impressions 557 in the last 28 days beat 7 in the 28 before); 3 more page(s) today would have gone over it, those searches stay queued"
+    "BUILD held by the cap: 19 live engine page(s), cap 19 (up from 17 to 19: Google impressions 557 in the last 28 days beat 7 in the 28 before); 3 more page(s) today would have gone over it, those searches stay queued",
+    "CHECK runs weekly in mode=slow; last ran 2026-12-02"
   ],
   "lanes": {
     "ratio": {
@@ -69,5 +70,5 @@
     "queued": []
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/46867121146"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/47135372790"
 }
