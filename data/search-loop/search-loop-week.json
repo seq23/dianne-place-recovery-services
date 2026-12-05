@@ -2,7 +2,7 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W49",
   "site": "detoxdenver.org",
-  "generated_at": "2026-12-04T21:03:25.169Z",
+  "generated_at": "2026-12-05T20:44:38.009Z",
   "state": "slow",
   "published": 2,
   "indexed": 15,
@@ -70,5 +70,5 @@
     "queued": []
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/47424749269"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/47567164231"
 }
