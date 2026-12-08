@@ -2594,6 +2594,46 @@
         "b2 meta description is 53 chars (aim 120-160)",
         "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.samhsa.gov/find-help/recovery-housing (HTTP 202); https://ncpreventionservices.unc.edu/recovery-housing/ (no answer)"
       ]
+    },
+    {
+      "query": "sober living america clearwater fl",
+      "at": "2026-12-07",
+      "gate": 2,
+      "reason": [
+        "off-audience: Search is for a specific sober living brand in Clearwater, Florida; Dianne's Place serves the Denver area only."
+      ]
+    },
+    {
+      "query": "keystone sober living ogden utah",
+      "at": "2026-12-07",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search is for a specific sober living facility in Ogden, Utah, which is outside the Denver service area of Dianne's "
+      ]
+    },
+    {
+      "query": "u turn sober living ogden utah",
+      "at": "2026-12-07",
+      "gate": 2,
+      "reason": [
+        "off-audience: Search is for a specific sober living facility in Ogden, Utah, not related to Dianne's Place Recovery Services in Denver"
+      ]
+    },
+    {
+      "query": "sober living grand rapids mi",
+      "at": "2026-12-07",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search is for sober living in Grand Rapids, MI, but Dianne's Place Recovery Services operates in the Denver area onl"
+      ]
+    },
+    {
+      "query": "sober living grand rapids mn",
+      "at": "2026-12-07",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search is for sober living in Grand Rapids, Minnesota, but Dianne's Place Recovery Services only offers recovery hou"
+      ]
     }
   ],
   "redirected": [

@@ -1,10 +1,10 @@
 {
   "schema": "search-loop-week-v1",
-  "week": "2026-W49",
+  "week": "2026-W50",
   "site": "detoxdenver.org",
-  "generated_at": "2026-12-06T20:45:46.332Z",
+  "generated_at": "2026-12-08T02:24:11.458Z",
   "state": "slow",
-  "published": 2,
+  "published": 0,
   "indexed": 15,
   "pace": 3,
   "ai_visitors": 0,
@@ -13,19 +13,23 @@
   "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 16,
+  "held_by_cap": 15,
   "redirected": [],
   "cap": {
-    "max_live_pages": 19,
+    "max_live_pages": 21,
     "live": 19,
-    "room": 0,
-    "why": "up from 17 to 19: Google impressions 557 in the last 28 days beat 7 in the 28 before"
+    "room": 2,
+    "why": "up from 19 to 21: Google impressions 806 in the last 28 days beat 42 in the 28 before"
   },
   "notes": [
     "site config lowers the mode to slow",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
-    "BUILD held by the cap: 19 live engine page(s), cap 19 (up from 17 to 19: Google impressions 557 in the last 28 days beat 7 in the 28 before); 3 more page(s) today would have gone over it, those searches stay queued",
-    "CHECK runs weekly in mode=slow; last ran 2026-12-02"
+    "FIND api.bing.com: not read: unavailable after 3 failures (last http 204)",
+    "FIND relevance_screen: not read: every $0 lane of kind 4 is out — gemini_free:gemini-3.1-flash-lite: timed out after 90s (skipped this run); gemini_free:gemini-3.8-flash: request refused (HTTP 400) (skipped this run) (gemini_free:gemini-3.6-flash:http_429, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty, all::backoff 5s, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty); nothing was generated and no paid model was tried (lexical floor only)",
+    "cap: up from 19 to 21: Google impressions 806 in the last 28 days beat 42 in the 28 before",
+    "BUILD published 0 of quota 2: 5 draft(s) failed the gate and were dropped; 1 got no answer from the free model and stay queued",
+    "CHECK runs weekly in mode=slow; last ran 2026-12-02",
+    "NAMED NOTE [NO_FREE_MODEL] every free model lane is out; 0 of 2 page(s) published, the searches stay queued for the next run (run 1 in a row since 2026-12-08T02:24:11.458Z) — every $0 lane of kind 4 is out — gemini_free:gemini-3.1-flash-lite: timed out after 90s (skipped this run); gemini_free:gemini-3.8-flash: request refused (HTTP 400) (skipped this run) (openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty); nothing was generated and no paid model was tried"
   ],
   "lanes": {
     "ratio": {
@@ -51,7 +55,7 @@
       "demand": 10
     },
     "weight_changes": [],
-    "competition": "ok: 5 top-10 read(s) via brave"
+    "competition": "ok: 15 top-10 read(s) via brave"
   },
   "ai_misses": {
     "read": "not read: no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)",
@@ -66,9 +70,29 @@
   "comparison": {
     "pulled": "ok: 0 row(s)",
     "candidates": 0,
-    "confirmed": 0,
+    "confirmed": "not read: free-model screen (every $0 lane of kind 4 is out — gemini_free:gemini-3.1-flash-lite: timed out after 90s (skipped this run); gemini_free:gemini-3.8-flash: request refused (HTTP 400) (skipped this run) (gemini_free:gemini-3.6-flash:http_429, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty, all::backoff 5s, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty); nothing was generated and no paid model was tried); no comparison priority this run",
     "queued": []
   },
+  "zero_published": {
+    "runs": 1,
+    "since": "2026-12-08T02:24:11.458Z",
+    "quota": 2,
+    "reasons": [
+      {
+        "reason": "no answer from the free model",
+        "count": 1
+      },
+      {
+        "reason": "off-audience: Search is for a specific sober living brand in Clearwater, Florida; Dianne's Place ser",
+        "count": 1
+      },
+      {
+        "reason": "off-audience: Search is for a specific sober living facility in Ogden, Utah, not related to Dianne's",
+        "count": 1
+      }
+    ],
+    "red": false
+  },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/47699618603"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/47970485726"
 }
