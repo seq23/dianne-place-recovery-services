@@ -975,6 +975,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-08",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 3,
+          "position": 63.7,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -989,7 +1001,11 @@
       "indexnow_at": "2026-11-07",
       "inspected_at": "2026-11-25",
       "indexed": true,
-      "indexed_at": "2026-11-25"
+      "indexed_at": "2026-11-25",
+      "refreshed": {
+        "at": "2026-12-08",
+        "changes": []
+      }
     },
     {
       "slug": "what-is-considered-transitional-housing",
@@ -1067,6 +1083,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-08",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "indexnow_at": "2026-11-07",
@@ -1113,6 +1141,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-12-08",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 7.5,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "striking",
           "top3": false
         }
@@ -1184,6 +1224,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-08",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -1231,6 +1283,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-12-08",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 3,
+          "position": 46.3,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "striking",
           "top3": false
         }
@@ -1287,6 +1351,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-08",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "extra_queries": [
@@ -1331,6 +1407,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-12-08",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 4,
+          "position": 5,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "striking",
           "top3": false
         }
@@ -1416,6 +1504,18 @@
           "checkpoint": "w2",
           "lane": "can_be_one",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-08",
+          "source": "search_console",
+          "clicks": 1,
+          "impressions": 275,
+          "position": 5,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "can_be_one",
+          "top3": false
         }
       },
       "extra_queries": [
@@ -1483,6 +1583,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-08",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 4,
+          "position": 23.3,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -1548,6 +1660,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-12-08",
+          "source": "search_console",
+          "clicks": 1,
+          "impressions": 7,
+          "position": 24,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "striking",
           "top3": false
         }
@@ -2024,7 +2148,20 @@
           "after_hash": "357838e02fbb45ea3c14ae279f8a4afc7707f7e841a3afbd570dc75d0800b8cc"
         }
       ],
-      "checks": {},
+      "checks": {
+        "w2": {
+          "at": "2026-12-08",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 1,
+          "position": 99,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w2",
+          "lane": "can_be_one",
+          "top3": false
+        }
+      },
       "gate_notes": [
         "b5 FAQ answer is 38 words (aim 40-60): \"Can I leave the home whenever I want?\"",
         "b5 FAQ answer is 38 words (aim 40-60): \"What happens if I need more time than originally p\"",
@@ -2035,7 +2172,10 @@
         "how long can you stay in a sober living facility",
         "how long does someone stay in sober living"
       ],
-      "indexnow_at": "2026-11-25"
+      "indexnow_at": "2026-11-25",
+      "inspected_at": "2026-12-08",
+      "indexed": true,
+      "indexed_at": "2026-12-08"
     },
     {
       "slug": "sober-living-houses-near-me-for-women",
@@ -2256,6 +2396,76 @@
         "b5 FAQ answer is 32 words (aim 40-60): \"Is transportation provided for daytime appointment\""
       ],
       "indexnow_at": "2026-12-02"
+    },
+    {
+      "slug": "can-you-leave-half-your-house-to-someone-else",
+      "query": "can you leave half your house to someone else",
+      "lane": "can_be_one",
+      "score": 58.4,
+      "scores": {
+        "striking": 30,
+        "can_be_one": 58.4
+      },
+      "reasons": [
+        "no site page answers this 5-word question, and the site holds its parts at position 3",
+        "weak top 10 (0.46): 2 directories, 3 forums, 0 off-target national, 2 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ],
+      "signals": {
+        "words": 9,
+        "question": true,
+        "google_suggest": true,
+        "unanswered": {
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 3,
+          "parts_rows": 9
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.46,
+          "counts": {
+            "results": 10,
+            "directories": 2,
+            "forums": 3,
+            "off_target_national": 0,
+            "thin_or_old": 2,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 2 directories, 3 forums, 0 off-target national, 2 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "rel": "public/questions/can-you-leave-half-your-house-to-someone-else/index.html",
+      "route": "/questions/can-you-leave-half-your-house-to-someone-else/",
+      "url": "https://detoxdenver.org/questions/can-you-leave-half-your-house-to-someone-else/",
+      "published_at": "2026-12-08",
+      "status": "live",
+      "hash": "c8ad24a2ac99bde531753ffcb200c2228fdbd94009cac44123888f1a39e0c873",
+      "model": "free-route",
+      "facts": [
+        "https://www.courts.state.co.us/Self_Help/wills/",
+        "https://www.colorado.gov/pacific/dora/division-real-estate"
+      ],
+      "linked_from": [
+        {
+          "rel": "public/questions/can-you-leave-a-halfway-house-during-the-day/index.html",
+          "route": "/questions/can-you-leave-a-halfway-house-during-the-day/",
+          "before_hash": "ddce77189df0bd908ca48c877a6de02181bb2a9d5c3e32bf1c81b1bc39b1e255",
+          "after_hash": "273a91df6154033f8b4c35bb7e17e86aa58ab6e1d0c399ec5a7c81f25e0c1833"
+        },
+        {
+          "rel": "public/questions/what-happens-if-you-leave-a-halfway-house/index.html",
+          "route": "/questions/what-happens-if-you-leave-a-halfway-house/",
+          "before_hash": "092d12ab3ff343a91c31aba531fe4850fd12367b3b7688f1b4ce0d7330d57e3f",
+          "after_hash": "9e3ae52aaaf1ff5896d26a86de2de3b63d9620b5439733a429a7c43ddf8c730b"
+        }
+      ],
+      "checks": {},
+      "gate_notes": [
+        "b1 title does not put the search first"
+      ]
     }
   ],
   "dropped": [
@@ -2633,6 +2843,47 @@
       "gate": 2,
       "reason": [
         "off-audience: The search is for sober living in Grand Rapids, Minnesota, but Dianne's Place Recovery Services only offers recovery hou"
+      ]
+    },
+    {
+      "query": "are sober living facilities covered by insurance",
+      "at": "2026-12-08",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.samhsa.gov/sites/default/files/housing-best-practices-06142019.pdf (HTTP 404); https://www.huduser.gov/portal/periodicals/em/spring17/highlight2.html (HTTP 403: this site refuses automated checks, so cite a different publisher)"
+      ]
+    },
+    {
+      "query": "does health insurance cover sober living",
+      "at": "2026-12-08",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://www.cms.gov/marketplace/resources/mental-health-parity (HTTP 404)"
+      ]
+    },
+    {
+      "query": "sober living grand haven mi",
+      "at": "2026-12-08",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://www.samhsa.gov/find-help/recovery (HTTP 202)"
+      ]
+    },
+    {
+      "query": "clearwater sober living lexington ky",
+      "at": "2026-12-08",
+      "gate": 2,
+      "reason": [
+        "b2 meta description is 51 chars (aim 120-160)",
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://nida.nih.gov/publications/principles-drug-addiction-treatment-research-based-guide-third-edition/frequently-asked-questions/how-long-does-drug-addiction-treatment-usually-last (HTTP 202); https://www.samhsa.gov/find-help/national-helpline (HTTP 202)"
+      ]
+    },
+    {
+      "query": "sober living big rapids mi",
+      "at": "2026-12-08",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.samhsa.gov/find-help/recovery (HTTP 202); https://www.huduser.gov/portal/periodicals/em/fall18/highlight2.html (HTTP 404)"
       ]
     }
   ],

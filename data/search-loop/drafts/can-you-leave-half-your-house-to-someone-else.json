@@ -1,0 +1,80 @@
+{
+  "h1": "Can you leave half your house to someone else?",
+  "title_lead": "Leaving property shares",
+  "meta_description": "Learn about the legal implications of leaving a portion of your home to another person in your estate planning and how it differs from sober living.",
+  "direct_answer": "Leaving half a house to someone else is a legal arrangement known as a tenancy in common or joint tenancy. This creates a shared ownership interest between two or more parties. It requires clear estate planning documents, such as a will or trust, to ensure the transfer of property rights is legally binding.",
+  "sections": [
+    {
+      "heading": "Understanding shared property ownership",
+      "paragraphs": [
+        "Estate planning involves complex decisions about your assets. When you consider leaving half of your home to another individual, you are essentially creating a co-ownership situation. This means both parties hold a legal interest in the property. It is important to understand how this impacts the future use and maintenance of the home. You must consult with a legal professional to draft a deed or will that accurately reflects your intentions. Without clear documentation, shared property can lead to confusion or disputes among heirs. Consider the long-term implications for both the person receiving the share and any other beneficiaries involved in your estate.",
+        "This process is entirely separate from the concept of a halfway house. In the context of recovery, a halfway house is a temporary, structured environment designed to support individuals as they transition from treatment back into the community. While the terms sound similar, they serve different purposes. One relates to the legal transfer of real estate assets, while the other provides a stable foundation for personal growth and sobriety. If you are planning your estate, focus on legal clarity to protect your wishes and your loved ones."
+      ],
+      "bullets": [
+        "Consult a qualified estate attorney.",
+        "Review your current property deed.",
+        "Clearly define ownership percentages.",
+        "Update your will or trust documents.",
+        "Discuss intentions with all involved parties."
+      ]
+    },
+    {
+      "heading": "Distinguishing estate planning from recovery housing",
+      "paragraphs": [
+        "People often search for information about halfway houses when they are actually seeking support for substance use recovery. It is vital to distinguish between legal property transfers and the structured environment of sober living. Recovery housing is not a place you own or leave to others; it is a supportive space where residents follow specific guidelines to maintain a substance-free lifestyle. If you are looking for help with your recovery journey, focus on finding a space that offers accountability and a community of peers. Understanding the difference helps you make informed decisions about both your legal affairs and your personal health.",
+        "If you are currently in early recovery, your focus should remain on your daily stability. Structured sober living provides the environment necessary to build new habits. Unlike property ownership, which is a long-term financial commitment, recovery housing is a temporary step toward independent living. Keep your goals clear and prioritize your well-being as you navigate these different areas of your life."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Planning for the future with clarity",
+      "paragraphs": [
+        "When you decide to leave a portion of your home to someone else, you are making a significant commitment. This decision requires careful thought regarding the relationship between the parties and the practicalities of managing a shared asset. Will the home be sold, or will both parties live there? These questions are best answered through formal legal channels. Do not rely on informal agreements, as they rarely hold up in court. By taking the time to organize your estate properly, you provide peace of mind to those you care about.",
+        "If you find yourself overwhelmed by these decisions, take a step back. Focus on what you can control today. Whether you are organizing your finances or seeking support for your recovery, clarity is your best tool. Reach out to professionals who can guide you through the specific requirements of your situation. You do not have to manage these complex tasks alone."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Next steps for your recovery journey",
+      "paragraphs": [
+        "If you are seeking support for your recovery, Dianne's Place offers structured, substance-free sober living. We provide a calm environment where you can focus on your next steps. Our services include recovery housing and referral support for families and treatment providers. We believe in dignity-first support for adults in early recovery. If you or a loved one needs a stable place to live while building a new life, we are here to help. Contact Dianne's Place about availability and fit."
+      ],
+      "bullets": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a halfway house the same as a shared property?",
+      "a": "No, they are different. A halfway house is a temporary, structured place for people in recovery. It is a service, not a property you own. Because it is a model designed for support, you cannot leave it to someone in a will. It is strictly for housing and recovery services."
+    },
+    {
+      "q": "Can I leave my sober living home to a family member?",
+      "a": "No, you cannot. You are a resident in a sober living home, not the owner of the property. These facilities are managed by organizations to ensure a safe, substance-free environment for everyone living there. Since you do not own the building, you have no legal right to pass it on."
+    },
+    {
+      "q": "What should I do if I need help with estate planning?",
+      "a": "You should reach out to a licensed attorney who focuses on estate law. They have the expertise to help you draft a will or trust. This ensures your property is distributed exactly how you want, while also making sure that your plans follow all the necessary local legal requirements correctly."
+    },
+    {
+      "q": "Where can I find support for early recovery?",
+      "a": "If you need a structured, substance-free place to live, you should contact recovery housing providers directly. They can explain their specific programs to you in detail. This conversation will help you decide if their setting is the right fit for your personal needs as you continue your early recovery journey."
+    }
+  ],
+  "facts_heading": "Important information for your planning",
+  "facts": [
+    {
+      "claim": "A will must be signed in the presence of two witnesses to be considered valid in Colorado.",
+      "source_url": "https://www.courts.state.co.us/Self_Help/wills/",
+      "source_name": "Colorado Judicial Branch",
+      "verified": true,
+      "checked_status": 200
+    },
+    {
+      "claim": "Colorado law recognizes joint tenancy with the right of survivorship as a way to hold property where the interest passes to the other owner upon death.",
+      "source_url": "https://www.colorado.gov/pacific/dora/division-real-estate",
+      "source_name": "Colorado Division of Real Estate",
+      "verified": true,
+      "checked_status": 200
+    }
+  ]
+}
