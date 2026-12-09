@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "receipt_id": "2026-12-08T02-59-44.320Z-47975188155",
-  "attempted_at": "2026-12-08T02:59:44.320Z",
+  "receipt_id": "2026-12-09T00-11-38.027Z-48193683128",
+  "attempted_at": "2026-12-09T00:11:38.027Z",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
@@ -15,14 +15,14 @@
   "sitemap_refresh": {
     "status": "SUCCESS",
     "sitemap_url": "https://detoxdenver.org/sitemap.xml",
-    "sitemap_sha256": "e09f5142084085496317de6a99157be282211969bb0f05a3cd7463f069b10e4f",
-    "url_count": 47
+    "sitemap_sha256": "62392e9aa00595ab060c149395b1d5d96ccc270e937a338b1eca7b5fee230706",
+    "url_count": 48
   },
   "indexnow": {
     "status": "SUCCESS",
     "attempted": true,
     "http_status": 200,
-    "submitted_urls": 47
+    "submitted_urls": 48
   },
   "gsc_sitemap_submission": {
     "status": "SUCCESS",
@@ -223,7 +223,7 @@
   "durable_receipt": {
     "status": "SUCCESS",
     "latest_path": "data/distribution/provider_receipt.json",
-    "history_path": "data/distribution/receipts/2026-12-08T02-59-44.320Z-47975188155.json"
+    "history_path": "data/distribution/receipts/2026-12-09T00-11-38.027Z-48193683128.json"
   },
   "observation_feedback": {
     "status": "SUCCESS",
