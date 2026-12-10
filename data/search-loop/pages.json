@@ -2465,7 +2465,69 @@
       "checks": {},
       "gate_notes": [
         "b1 title does not put the search first"
-      ]
+      ],
+      "indexnow_at": "2026-12-09"
+    },
+    {
+      "slug": "how-many-federal-halfway-houses-are-there",
+      "query": "how many federal halfway houses are there",
+      "lane": "can_be_one",
+      "score": 40,
+      "scores": {
+        "striking": 30,
+        "can_be_one": 40
+      },
+      "reasons": [
+        "no site page answers this 5-word question, and the site holds its parts at position 8.5",
+        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ],
+      "signals": {
+        "words": 7,
+        "question": true,
+        "google_suggest": true,
+        "unanswered": {
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 8.5,
+          "parts_rows": 1
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "rel": "public/questions/how-many-federal-halfway-houses-are-there/index.html",
+      "route": "/questions/how-many-federal-halfway-houses-are-there/",
+      "url": "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/",
+      "published_at": "2026-12-09",
+      "status": "live",
+      "hash": "d730829513db52af14d676fa7cbce3d27c2b644a9f6cf45e1fd69b3f9841fd39",
+      "model": "free-route",
+      "facts": [
+        "https://www.bop.gov/inmates/custody_and_care/reentry.jsp",
+        "https://www.samhsa.gov/find-help/recovery"
+      ],
+      "linked_from": [
+        {
+          "rel": "public/questions/how-effective-are-halfway-houses/index.html",
+          "route": "/questions/how-effective-are-halfway-houses/",
+          "before_hash": "13d490db3615b1ac5dc1ad7afb42a02a378ab734a6f8d88c5d2d39a554a53b40",
+          "after_hash": "c59ce7bc2a0c12e8b80ce32bd313de96c3dc37c7d16529cec02ca0b39bea9ed7"
+        }
+      ],
+      "checks": {}
     }
   ],
   "dropped": [
@@ -2884,6 +2946,22 @@
       "gate": 2,
       "reason": [
         "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.samhsa.gov/find-help/recovery (HTTP 202); https://www.huduser.gov/portal/periodicals/em/fall18/highlight2.html (HTTP 404)"
+      ]
+    },
+    {
+      "query": "how to open a federal halfway house for inmates",
+      "at": "2026-12-09",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://nida.nih.gov/publications/principles-drug-addiction-treatment-research-based-guide-third-edition/principles-effective-treatment (HTTP 202); https://www.bop.gov/inmates/custody_and_care/residential_reentry_management_centers.jsp (HTTP 404)"
+      ]
+    },
+    {
+      "query": "how many federal halfway houses are there in the us",
+      "at": "2026-12-09",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.bop.gov/inmates/custody_and_care/residential_reentry_centers.jsp (HTTP 404); https://nida.nih.gov/publications/principles-drug-addiction-treatment-research-based-guide-third-edition/drug-addiction-treatment-in-united-states/types-treatment-programs (HTTP 202)"
       ]
     }
   ],

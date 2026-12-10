@@ -2,32 +2,30 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W50",
   "site": "detoxdenver.org",
-  "generated_at": "2026-12-08T23:40:03.091Z",
+  "generated_at": "2026-12-10T03:25:28.935Z",
   "state": "slow",
-  "published": 1,
+  "published": 2,
   "indexed": 16,
   "pace": 3,
   "ai_visitors": 0,
-  "ai_bot_hits": 79,
+  "ai_bot_hits": 80,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 15,
+  "held_by_cap": 14,
   "redirected": [],
   "cap": {
     "max_live_pages": 21,
-    "live": 20,
-    "room": 1,
+    "live": 21,
+    "room": 0,
     "why": "up from 19 to 21: Google impressions 806 in the last 28 days beat 42 in the 28 before"
   },
   "notes": [
     "site config lowers the mode to slow",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
-    "BUILD gate notes (not blocking): 1 published page(s) are outside a length or style aim; each is listed under gate_notes in pages.json",
-    "IndexNow: 1 new page(s) not live yet; submitted when they answer 200",
-    "NAMED NOTE [REFRESH_NOTHING_CHANGED] 7 page(s) due, 1 checked, 0 changed",
-    "CHECK learning: can-be-#1 weight \"weak_top10\" 40 -> 36 (0% of 5 can-be-#1 pages picked on it reached the top 3)"
+    "BUILD held by the cap: 21 live engine page(s), cap 21 (up from 19 to 21: Google impressions 806 in the last 28 days beat 42 in the 28 before); 2 more page(s) today would have gone over it, those searches stay queued",
+    "CHECK runs weekly in mode=slow; last ran 2026-12-08"
   ],
   "lanes": {
     "ratio": {
@@ -35,7 +33,7 @@
       "striking": 1
     },
     "can_be_one": {
-      "pages": 9,
+      "pages": 10,
       "measured": 5,
       "top3": 0,
       "hit_rate": 0
@@ -80,5 +78,5 @@
     "queued": []
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/48188834211"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/48464223570"
 }
