@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
   "generated_at": "2026-07-25T00:00:00.000Z",
-  "url_count": 48,
+  "url_count": 49,
   "priority_url_count": 20,
   "sitemap_path": "public/sitemap.xml",
   "sitemap_url": "https://detoxdenver.org/sitemap.xml",
-  "sitemap_sha256": "62392e9aa00595ab060c149395b1d5d96ccc270e937a338b1eca7b5fee230706",
+  "sitemap_sha256": "1495c2e4832ac2c397776465359436966d7b0bdc2b769fe8000264c8d294cb89",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
