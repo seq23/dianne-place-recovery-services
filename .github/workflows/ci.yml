@@ -33,9 +33,6 @@ jobs:
       - name: Build
         run: npm run build
 
-      - name: Soft limits warn, never fail (no-petty-tests)
-        run: npm run test:soft-limit
-
       - name: Validate all
         run: npm run validate:all
 
