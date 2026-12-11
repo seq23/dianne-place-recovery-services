@@ -34,6 +34,7 @@
     "search:consolidation": "node scripts/search_intelligence/build_consolidation_candidates.mjs",
     "search:collect": "node scripts/search_intelligence/collect.mjs",
     "test:page-quality": "node --test scripts/tests/page-quality.test.mjs",
+    "test:soft-limit": "node --test scripts/tests/soft-limit.test.mjs",
     "test:zero-paid": "node --test scripts/tests/zero-paid.test.mjs",
     "test:search-ops": "node --test scripts/tests/search-ops.test.mjs"
   },
