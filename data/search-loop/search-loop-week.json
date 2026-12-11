@@ -2,18 +2,18 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W50",
   "site": "detoxdenver.org",
-  "generated_at": "2026-12-10T03:25:28.935Z",
+  "generated_at": "2026-12-11T06:00:13.410Z",
   "state": "slow",
   "published": 2,
   "indexed": 16,
   "pace": 3,
   "ai_visitors": 0,
-  "ai_bot_hits": 80,
+  "ai_bot_hits": 68,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 14,
+  "held_by_cap": 11,
   "redirected": [],
   "cap": {
     "max_live_pages": 21,
@@ -24,7 +24,7 @@
   "notes": [
     "site config lowers the mode to slow",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
-    "BUILD held by the cap: 21 live engine page(s), cap 21 (up from 19 to 21: Google impressions 806 in the last 28 days beat 42 in the 28 before); 2 more page(s) today would have gone over it, those searches stay queued",
+    "BUILD held by the cap: 21 live engine page(s), cap 21 (up from 19 to 21: Google impressions 806 in the last 28 days beat 42 in the 28 before); 3 more page(s) today would have gone over it, those searches stay queued",
     "CHECK runs weekly in mode=slow; last ran 2026-12-08"
   ],
   "lanes": {
@@ -69,7 +69,7 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 7
+    "could_not_tell": 6
   },
   "comparison": {
     "pulled": "ok: 0 row(s)",
@@ -78,5 +78,5 @@
     "queued": []
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/48464223570"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/48724859001"
 }

@@ -2527,7 +2527,8 @@
           "after_hash": "c59ce7bc2a0c12e8b80ce32bd313de96c3dc37c7d16529cec02ca0b39bea9ed7"
         }
       ],
-      "checks": {}
+      "checks": {},
+      "indexnow_at": "2026-12-11"
     }
   ],
   "dropped": [
