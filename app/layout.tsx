@@ -3,7 +3,6 @@ import './globals.css';
 import { CookieConsent } from '@/components/CookieConsent';
 import { CrisisBanner } from '@/components/CrisisBanner';
 import { Footer } from '@/components/Footer';
-import { ClarityLoader } from '@/components/ClarityLoader';
 import { Header } from '@/components/Header';
 import { SITE_ORIGIN, ogImage, organizationSchema, websiteSchema } from '@/lib/seo';
 
@@ -50,7 +49,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         {children}
         <Footer />
         <CookieConsent />
-        <ClarityLoader />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}

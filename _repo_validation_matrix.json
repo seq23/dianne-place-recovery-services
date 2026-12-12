@@ -11,7 +11,8 @@
     "validate:legal",
     "validate:protected-client-core",
     "validate:page-seo",
-    "validate:clarity"
+    "test:health-guards",
+    "validate:health-guards"
   ],
   "strongSoftValidators": [],
   "warningValidators": [],
