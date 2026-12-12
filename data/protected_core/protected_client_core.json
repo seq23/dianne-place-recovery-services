@@ -72,7 +72,7 @@
     },
     {
       "path": "app/layout.tsx",
-      "sha256": "838c0e1d18da7908af5e30e53e0e2492bb130af6053ca38a30eeda898c3bb618"
+      "sha256": "58ed4823dee2990c14c6cc3680fedcc7ee08427ce665d19237a6ff90bae87ea9"
     },
     {
       "path": "app/medical-disclaimer/page.tsx",
@@ -255,6 +255,15 @@
         "app/recovery-housing/page.tsx"
       ],
       "change": "Search Readiness c3: the page's Service node (unchanged content: Offer with no price, url = contact page, description \"Contact us for current pricing\") now comes from lib/seo.ts recoveryHousingService(), shared with the homepage, which shows the same \"contact us for current rates\" line. No new claims, no price.",
+      "policy_note": "Byte-identity was deliberately re-baselined, not bypassed. The guard still fails on any further drift."
+    },
+    {
+      "date": "2026-12-12",
+      "files": [
+        "app/layout.tsx"
+      ],
+      "change": "Legal call R-CLI-06 (risk-gap pass, 12 Dec 2026; privacy counsel, personal counsel last): the Microsoft Clarity session recorder is removed from the whole site, the contact form included. layout.tsx only loses the ClarityLoader import and mount; components/ClarityLoader.tsx, public/clarity-consent.js and data/clarity_projects.json are deleted. scripts/validators/health-site-guards.mjs now fails the build if any page with a form loads a recorder or pixel.",
+      "equivalence": "No page copy, legal copy, disclaimer, licensure, admin or publishing behaviour changed; the cookie banner and policies are unchanged.",
       "policy_note": "Byte-identity was deliberately re-baselined, not bypassed. The guard still fails on any further drift."
     }
   ],

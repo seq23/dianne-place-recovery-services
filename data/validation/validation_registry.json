@@ -51,11 +51,11 @@
       "risk": "Pages without their own title/description or a definition paragraph lose snippet and answer-engine eligibility. Lengths over the band are notes; under fails only below 75% of the floor."
     },
     {
-      "id": "clarity",
-      "script": "validate:clarity",
+      "id": "health-site-guards",
+      "script": "validate:health-guards",
       "severity": "hard",
-      "category": "analytics",
-      "risk": "Clarity must be keyed by hostname and load only after analytics consent."
+      "category": "health_privacy_and_claims",
+      "risk": "No session recorder or ad/analytics pixel on a page with a form; no outcome claims (success rates, guaranteed recovery, cure) and no travel, housing or gift inducements. Runs over the built site at the end of npm run build; test:health-guards is its --self-test."
     }
   ]
 }
