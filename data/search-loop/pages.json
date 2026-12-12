@@ -2398,77 +2398,6 @@
       "indexnow_at": "2026-12-02"
     },
     {
-      "slug": "can-you-leave-half-your-house-to-someone-else",
-      "query": "can you leave half your house to someone else",
-      "lane": "can_be_one",
-      "score": 58.4,
-      "scores": {
-        "striking": 30,
-        "can_be_one": 58.4
-      },
-      "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 3",
-        "weak top 10 (0.46): 2 directories, 3 forums, 0 off-target national, 2 thin or old, 0 answer the exact question",
-        "people search it (autocomplete or impressions)"
-      ],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 3,
-          "parts_rows": 9
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0.46,
-          "counts": {
-            "results": 10,
-            "directories": 2,
-            "forums": 3,
-            "off_target_national": 0,
-            "thin_or_old": 2,
-            "exact_answer": 0
-          },
-          "reasons": [
-            "top 10: 2 directories, 3 forums, 0 off-target national, 2 thin or old, 0 answer the exact question"
-          ]
-        }
-      },
-      "rel": "public/questions/can-you-leave-half-your-house-to-someone-else/index.html",
-      "route": "/questions/can-you-leave-half-your-house-to-someone-else/",
-      "url": "https://detoxdenver.org/questions/can-you-leave-half-your-house-to-someone-else/",
-      "published_at": "2026-12-08",
-      "status": "live",
-      "hash": "c8ad24a2ac99bde531753ffcb200c2228fdbd94009cac44123888f1a39e0c873",
-      "model": "free-route",
-      "facts": [
-        "https://www.courts.state.co.us/Self_Help/wills/",
-        "https://www.colorado.gov/pacific/dora/division-real-estate"
-      ],
-      "linked_from": [
-        {
-          "rel": "public/questions/can-you-leave-a-halfway-house-during-the-day/index.html",
-          "route": "/questions/can-you-leave-a-halfway-house-during-the-day/",
-          "before_hash": "ddce77189df0bd908ca48c877a6de02181bb2a9d5c3e32bf1c81b1bc39b1e255",
-          "after_hash": "273a91df6154033f8b4c35bb7e17e86aa58ab6e1d0c399ec5a7c81f25e0c1833"
-        },
-        {
-          "rel": "public/questions/what-happens-if-you-leave-a-halfway-house/index.html",
-          "route": "/questions/what-happens-if-you-leave-a-halfway-house/",
-          "before_hash": "092d12ab3ff343a91c31aba531fe4850fd12367b3b7688f1b4ce0d7330d57e3f",
-          "after_hash": "9e3ae52aaaf1ff5896d26a86de2de3b63d9620b5439733a429a7c43ddf8c730b"
-        }
-      ],
-      "checks": {},
-      "gate_notes": [
-        "b1 title does not put the search first"
-      ],
-      "indexnow_at": "2026-12-09"
-    },
-    {
       "slug": "how-many-federal-halfway-houses-are-there",
       "query": "how many federal halfway houses are there",
       "lane": "can_be_one",
@@ -2963,6 +2892,13 @@
       "gate": 2,
       "reason": [
         "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.bop.gov/inmates/custody_and_care/residential_reentry_centers.jsp (HTTP 404); https://nida.nih.gov/publications/principles-drug-addiction-treatment-research-based-guide-third-edition/drug-addiction-treatment-in-united-states/types-treatment-programs (HTTP 202)"
+      ]
+    },
+    {
+      "query": "can you leave half your house to someone else",
+      "at": "2026-12-12",
+      "reason": [
+        "off-audience: an estate-planning question (leaving a share of a house in a will), not halfway or sober-living housing; removed by hand from the recovery site"
       ]
     }
   ],
