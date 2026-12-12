@@ -379,3 +379,5 @@
 # Legacy /public/questions/<slug> URLs (Ahrefs 404s, 21 Nov 2026) go to the live question page.
 /public/questions/:slug/ https://detoxdenver.org/questions/:slug/ 301
 /public/questions/:slug https://detoxdenver.org/questions/:slug/ 301
+/questions/can-you-leave-half-your-house-to-someone-else/ https://detoxdenver.org/questions/ 301
+/questions/can-you-leave-half-your-house-to-someone-else https://detoxdenver.org/questions/ 301
