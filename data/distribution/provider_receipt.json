@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "receipt_id": "2026-12-12T03-15-45.640Z-48924021656",
-  "attempted_at": "2026-12-12T03:15:45.640Z",
+  "receipt_id": "2026-12-12T06-34-06.131Z-48942205920",
+  "attempted_at": "2026-12-12T06:34:06.131Z",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
@@ -117,7 +117,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-07T20:32:14Z"
+        "last_crawl_time": "2026-12-12T01:01:13Z"
       },
       {
         "url": "https://detoxdenver.org/blog/2026-07-18-community-reintegration/",
@@ -223,7 +223,7 @@
   "durable_receipt": {
     "status": "SUCCESS",
     "latest_path": "data/distribution/provider_receipt.json",
-    "history_path": "data/distribution/receipts/2026-12-12T03-15-45.640Z-48924021656.json"
+    "history_path": "data/distribution/receipts/2026-12-12T06-34-06.131Z-48942205920.json"
   },
   "observation_feedback": {
     "status": "SUCCESS",
