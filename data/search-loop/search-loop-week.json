@@ -2,9 +2,9 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W50",
   "site": "detoxdenver.org",
-  "generated_at": "2026-12-12T06:00:42.319Z",
+  "generated_at": "2026-12-13T04:45:10.337Z",
   "state": "slow",
-  "published": 2,
+  "published": 1,
   "indexed": 16,
   "pace": 3,
   "ai_visitors": 0,
@@ -17,14 +17,14 @@
   "redirected": [],
   "cap": {
     "max_live_pages": 21,
-    "live": 21,
-    "room": 0,
+    "live": 20,
+    "room": 1,
     "why": "up from 19 to 21: Google impressions 806 in the last 28 days beat 42 in the 28 before"
   },
   "notes": [
     "site config lowers the mode to slow",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
-    "BUILD held by the cap: 21 live engine page(s), cap 21 (up from 19 to 21: Google impressions 806 in the last 28 days beat 42 in the 28 before); 3 more page(s) today would have gone over it, those searches stay queued",
+    "BUILD published 0 of quota 1: 4 draft(s) failed the gate and were dropped; 0 got no answer from the free model and stay queued",
     "CHECK runs weekly in mode=slow; last ran 2026-12-08"
   ],
   "lanes": {
@@ -33,7 +33,7 @@
       "striking": 1
     },
     "can_be_one": {
-      "pages": 10,
+      "pages": 9,
       "measured": 5,
       "top3": 0,
       "hit_rate": 0
@@ -69,7 +69,7 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 6
+    "could_not_tell": 7
   },
   "comparison": {
     "pulled": "ok: 0 row(s)",
@@ -77,6 +77,18 @@
     "confirmed": "not read: free-model screen (every $0 lane of kind 4 is out — gemini_free:gemini-3.1-flash-lite: timed out after 90s (skipped this run); gemini_free:gemini-3.8-flash: request refused (HTTP 400) (skipped this run) (gemini_free:gemini-3.6-flash:http_429, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty, all::backoff 5s, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty); nothing was generated and no paid model was tried); no comparison priority this run",
     "queued": []
   },
+  "zero_published": {
+    "runs": 1,
+    "since": "2026-12-13T04:45:10.337Z",
+    "quota": 1,
+    "reasons": [
+      {
+        "reason": "facts: needs at least 2 distinct sources whose URLs answered 200",
+        "count": 4
+      }
+    ],
+    "red": false
+  },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/48939089975"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/49068151049"
 }

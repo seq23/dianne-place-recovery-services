@@ -1,4 +1,19 @@
 {
   "last_check": "2026-12-08",
-  "history": []
+  "history": [],
+  "zero_published": {
+    "since": "2026-12-13T04:45:10.337Z",
+    "runs": 1,
+    "last_at": "2026-12-13T04:45:10.337Z",
+    "quota": 1,
+    "drop_reasons": {
+      "facts: needs at least 2 distinct sources whose URLs answered 200": 4
+    },
+    "reasons": [
+      {
+        "reason": "facts: needs at least 2 distinct sources whose URLs answered 200",
+        "count": 4
+      }
+    ]
+  }
 }

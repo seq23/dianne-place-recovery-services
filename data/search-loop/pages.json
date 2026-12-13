@@ -2900,6 +2900,38 @@
       "reason": [
         "off-audience: an estate-planning question (leaving a share of a house in a will), not halfway or sober-living housing; removed by hand from the recovery site"
       ]
+    },
+    {
+      "query": "are sober living facilities covered by insurance",
+      "at": "2026-12-12",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.huduser.gov/portal/periodicals/em/fall18/highlight2.html (HTTP 404); https://www.cms.gov/marketplace/resources/tips/behavioral-health-care (HTTP 404)"
+      ]
+    },
+    {
+      "query": "does health insurance cover sober living",
+      "at": "2026-12-12",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-and-substance-use-order-parity (HTTP 404); https://www.samhsa.gov/find-help/recovery (HTTP 202)"
+      ]
+    },
+    {
+      "query": "sober living grand haven mi",
+      "at": "2026-12-12",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://www.samhsa.gov/find-help/recovery (HTTP 202)"
+      ]
+    },
+    {
+      "query": "sober living big rapids mi",
+      "at": "2026-12-12",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://www.samhsa.gov/find-help/recovery (HTTP 202)"
+      ]
     }
   ],
   "redirected": [
