@@ -52,7 +52,7 @@
     },
     {
       "path": "app/contact/page.tsx",
-      "sha256": "36ebeb6dab85d6438081e8bd88d11ac95deaee85b7509d1e9205c09d7d1d3b02"
+      "sha256": "783577ebe892fd7510d6e198bc0e043ff5d67861340b9d50ad811e252e0f8de1"
     },
     {
       "path": "app/cookie-policy/page.tsx",
@@ -275,6 +275,15 @@
       ],
       "change": "The cookie banner and both policies now say what the site does. The banner still offered Functional / Analytics and Marketing / Tracking after the only tracker (Clarity) was removed on 12 Dec 2026, so both boxes controlled nothing. It is now a notice with one button; an answer saved on the old banner is deleted and that visitor is not asked again. Cookie Policy and Privacy state that no analytics or marketing script is loaded.",
       "equivalence": "The bar on tracking in healthcare, referral, intake, insurance and contact workflows is kept. No disclaimer, licensure, admin or publishing behaviour changed.",
+      "policy_note": "Byte-identity was deliberately re-baselined, not bypassed. The guard still fails on any further drift."
+    },
+    {
+      "date": "2026-12-13",
+      "files": [
+        "app/contact/page.tsx"
+      ],
+      "change": "The contact form had no destination: Submit reloaded the page, put the name, email and message in the page address, and sent nothing. It now opens the visitor's own email app addressed to the house inbox with the message filled in, says so, and shows the email and phone if nothing opens. Nothing typed is sent to or kept by the site.",
+      "equivalence": "The consent line, the not-an-emergency and not-intake wording, the fields, the disclaimer box and the contact details are unchanged.",
       "policy_note": "Byte-identity was deliberately re-baselined, not bypassed. The guard still fails on any further drift."
     }
   ],
