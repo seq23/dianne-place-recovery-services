@@ -1,3 +1,4 @@
+import { ContactForm } from '@/components/ContactForm';
 import { DisclaimerBox } from '@/components/DisclaimerBox';
 import { SiteImage } from '@/components/media/SiteImage';
 import { PageHero } from '@/components/PageHero';
@@ -38,30 +39,7 @@ export default function ContactPage() {
         </div>
 
         <h2>Send a Message</h2>
-        <form className="form-grid" aria-label="General contact form">
-          <label>
-            Name
-            <input name="name" type="text" autoComplete="name" aria-label="Name" />
-          </label>
-          <label>
-            Email address
-            <input name="email" type="email" autoComplete="email" aria-label="Email address" />
-          </label>
-          <label>
-            Message
-            <textarea name="message" aria-label="Message" />
-          </label>
-          <label>
-            <span>
-              <input type="checkbox" required aria-label="Consent to general contact" /> I consent
-              to being contacted about my inquiry and understand this is not an emergency or clinical
-              intake form.
-            </span>
-          </label>
-          <button className="button primary" type="submit">
-            Submit Form
-          </button>
-        </form>
+        <ContactForm email={site.email} phone={site.phone} phoneHref={site.phoneHref} />
         <DisclaimerBox />
       </section>
       <PageFaq path="/contact/" />

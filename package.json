@@ -22,7 +22,7 @@
     "validate:page-seo": "node scripts/validators/validate_page_seo.mjs",
     "validate:health-guards": "node scripts/validators/health-site-guards.mjs",
     "test:health-guards": "node scripts/validators/health-site-guards.mjs --self-test",
-    "validate:hard": "npm run validate:licensure-mode && npm run test:soft-limit && npm run test:cookie-notice && npm run validate:content && npm run validate:legal && npm run validate:page-seo && npm run test:health-guards && npm run validate:authority-modernization",
+    "validate:hard": "npm run validate:licensure-mode && npm run test:soft-limit && npm run test:cookie-notice && npm run test:contact-form && npm run validate:content && npm run validate:legal && npm run validate:page-seo && npm run test:health-guards && npm run validate:authority-modernization",
     "validate:all": "npm run validate:hard",
     "validate:release": "npm run content:generate-backlog && npm run content:self-produce && npm run release:state && npm run content:build-admin-manifest && npm run content:build-answers && npm run seo:build-sitemap && npm run release:daily-proof && npm run release:self-heal && npm run validate:all",
     "release:daily-proof": "node scripts/content/build_daily_proof_packet.mjs",
@@ -38,7 +38,8 @@
     "test:soft-limit": "node --test scripts/tests/soft-limit.test.mjs",
     "test:zero-paid": "node --test scripts/tests/zero-paid.test.mjs",
     "test:search-ops": "node --test scripts/tests/search-ops.test.mjs",
-    "test:cookie-notice": "node --test scripts/tests/cookie-notice.test.mjs"
+    "test:cookie-notice": "node --test scripts/tests/cookie-notice.test.mjs",
+    "test:contact-form": "node --test scripts/tests/contact-form.test.mjs"
   },
   "dependencies": {
     "next": "14.2.23",
