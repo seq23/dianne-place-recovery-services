@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "receipt_id": "2026-12-12T06-34-06.131Z-48942205920",
-  "attempted_at": "2026-12-12T06:34:06.131Z",
+  "receipt_id": "2026-12-13T05-15-17.247Z-49070650939",
+  "attempted_at": "2026-12-13T05:15:17.247Z",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
@@ -15,14 +15,14 @@
   "sitemap_refresh": {
     "status": "SUCCESS",
     "sitemap_url": "https://detoxdenver.org/sitemap.xml",
-    "sitemap_sha256": "1495c2e4832ac2c397776465359436966d7b0bdc2b769fe8000264c8d294cb89",
-    "url_count": 49
+    "sitemap_sha256": "57f03c55c5ef232a10bd490ec0880f73320ff3da8ddc3e7be126fc7c669c6085",
+    "url_count": 48
   },
   "indexnow": {
     "status": "SUCCESS",
     "attempted": true,
     "http_status": 200,
-    "submitted_urls": 49
+    "submitted_urls": 48
   },
   "gsc_sitemap_submission": {
     "status": "SUCCESS",
@@ -63,7 +63,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-12T02:23:35Z"
+        "last_crawl_time": "2026-12-12T23:46:17Z"
       },
       {
         "url": "https://detoxdenver.org/resources/",
@@ -117,7 +117,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-12T01:01:13Z"
+        "last_crawl_time": "2026-12-13T01:46:13Z"
       },
       {
         "url": "https://detoxdenver.org/blog/2026-07-18-community-reintegration/",
@@ -223,7 +223,7 @@
   "durable_receipt": {
     "status": "SUCCESS",
     "latest_path": "data/distribution/provider_receipt.json",
-    "history_path": "data/distribution/receipts/2026-12-12T06-34-06.131Z-48942205920.json"
+    "history_path": "data/distribution/receipts/2026-12-13T05-15-17.247Z-49070650939.json"
   },
   "observation_feedback": {
     "status": "SUCCESS",
