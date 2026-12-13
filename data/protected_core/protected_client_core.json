@@ -56,7 +56,7 @@
     },
     {
       "path": "app/cookie-policy/page.tsx",
-      "sha256": "19490ee64dde92aaf9976879db961313ae1b52e6445d818dda9fe43ca4ea14a7"
+      "sha256": "6c17de9394a0a7a50b31245003566c9100fc1c70cb8c9fb81e447e2aa0e3cd84"
     },
     {
       "path": "app/diannes-legacy/page.tsx",
@@ -84,7 +84,7 @@
     },
     {
       "path": "app/privacy/page.tsx",
-      "sha256": "f57fee1efd7afc505a9313b77070d70780cabdb96220cc80b56bd28410c8abf1"
+      "sha256": "1fffc6586ebb7aa0f5e2739c36ead41f0736fc91fd7ced8d6d240ec943b46d05"
     },
     {
       "path": "app/recovery-housing/page.tsx",
@@ -104,7 +104,7 @@
     },
     {
       "path": "components/CookieConsent.tsx",
-      "sha256": "5035e6bc8041f258bb93f5a297425d9ec92e5978c480dea0c1fb8116a0600c9b"
+      "sha256": "15d3b6b3dff60695105f8676bb98fb6de02d134b7ed9c5e52b4eabc423abd282"
     },
     {
       "path": "components/CrisisBanner.tsx",
@@ -264,6 +264,17 @@
       ],
       "change": "Legal call R-CLI-06 (risk-gap pass, 12 Dec 2026; privacy counsel, personal counsel last): the Microsoft Clarity session recorder is removed from the whole site, the contact form included. layout.tsx only loses the ClarityLoader import and mount; components/ClarityLoader.tsx, public/clarity-consent.js and data/clarity_projects.json are deleted. scripts/validators/health-site-guards.mjs now fails the build if any page with a form loads a recorder or pixel.",
       "equivalence": "No page copy, legal copy, disclaimer, licensure, admin or publishing behaviour changed; the cookie banner and policies are unchanged.",
+      "policy_note": "Byte-identity was deliberately re-baselined, not bypassed. The guard still fails on any further drift."
+    },
+    {
+      "date": "2026-12-13",
+      "files": [
+        "app/cookie-policy/page.tsx",
+        "app/privacy/page.tsx",
+        "components/CookieConsent.tsx"
+      ],
+      "change": "The cookie banner and both policies now say what the site does. The banner still offered Functional / Analytics and Marketing / Tracking after the only tracker (Clarity) was removed on 12 Dec 2026, so both boxes controlled nothing. It is now a notice with one button; an answer saved on the old banner is deleted and that visitor is not asked again. Cookie Policy and Privacy state that no analytics or marketing script is loaded.",
+      "equivalence": "The bar on tracking in healthcare, referral, intake, insurance and contact workflows is kept. No disclaimer, licensure, admin or publishing behaviour changed.",
       "policy_note": "Byte-identity was deliberately re-baselined, not bypassed. The guard still fails on any further drift."
     }
   ],

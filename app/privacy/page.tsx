@@ -24,9 +24,9 @@ export default function PrivacyPage() {
         </p>
         <h2>Tracking and Cookies</h2>
         <p>
-          Necessary cookies support basic site function. Analytics and marketing technologies are
-          blocked until preferences are saved and remain prohibited on sensitive workflows unless
-          compliance controls permit them.
+          This site loads no analytics or marketing technologies. They remain prohibited on sensitive
+          workflows unless compliance controls permit them. See the{' '}
+          <a href="/cookie-policy/">Cookie Policy</a>.
         </p>
       </section>
       <PageFaq path="/privacy/" />
