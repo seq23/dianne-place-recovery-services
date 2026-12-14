@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "receipt_id": "2026-12-13T05-15-17.247Z-49070650939",
-  "attempted_at": "2026-12-13T05:15:17.247Z",
+  "receipt_id": "2026-12-14T04-25-04.890Z-49212077041",
+  "attempted_at": "2026-12-14T04:25:04.890Z",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
@@ -45,7 +45,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-01T11:49:46Z"
+        "last_crawl_time": "2026-12-13T20:55:34Z"
       },
       {
         "url": "https://detoxdenver.org/recovery-housing/",
@@ -54,7 +54,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-01T05:02:53Z"
+        "last_crawl_time": "2026-12-13T12:23:47Z"
       },
       {
         "url": "https://detoxdenver.org/referrals/",
@@ -90,7 +90,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-11T23:46:13Z"
+        "last_crawl_time": "2026-12-13T13:39:00Z"
       },
       {
         "url": "https://detoxdenver.org/about/",
@@ -108,7 +108,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-11T17:45:58Z"
+        "last_crawl_time": "2026-12-13T13:01:29Z"
       },
       {
         "url": "https://detoxdenver.org/blog/2026-07-31-recovery-housing-readiness/",
@@ -117,7 +117,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-13T01:46:13Z"
+        "last_crawl_time": "2026-12-13T21:33:07Z"
       },
       {
         "url": "https://detoxdenver.org/blog/2026-07-18-community-reintegration/",
@@ -135,7 +135,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-11-07T09:09:47Z"
+        "last_crawl_time": "2026-12-13T22:46:39Z"
       },
       {
         "url": "https://detoxdenver.org/blog/2026-07-16-relapse-prevention/",
@@ -162,7 +162,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-11-12T23:37:31Z"
+        "last_crawl_time": "2026-12-13T21:14:19Z"
       },
       {
         "url": "https://detoxdenver.org/blog/2026-07-13-millennial-recovery/",
@@ -180,7 +180,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-11-12T17:49:40Z"
+        "last_crawl_time": "2026-12-13T23:05:25Z"
       },
       {
         "url": "https://detoxdenver.org/blog/2026-07-11-lgbtq-recovery-support/",
@@ -213,17 +213,17 @@
         "url": "https://detoxdenver.org/blog/2026-07-08-daily-sober-routines/",
         "status": "SUCCESS",
         "http_status": 200,
-        "verdict": "NEUTRAL",
-        "coverage_state": "Crawled - currently not indexed",
+        "verdict": "PASS",
+        "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-10-15T01:05:29Z"
+        "last_crawl_time": "2026-12-13T21:51:52Z"
       }
     ]
   },
   "durable_receipt": {
     "status": "SUCCESS",
     "latest_path": "data/distribution/provider_receipt.json",
-    "history_path": "data/distribution/receipts/2026-12-13T05-15-17.247Z-49070650939.json"
+    "history_path": "data/distribution/receipts/2026-12-14T04-25-04.890Z-49212077041.json"
   },
   "observation_feedback": {
     "status": "SUCCESS",
