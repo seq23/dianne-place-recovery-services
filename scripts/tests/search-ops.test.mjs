@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync, execFileSync } from 'node:child_process';
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -80,4 +80,20 @@ test('scheduled search publisher starts from the release already on main', t => 
   const empty = sync(root, 'true');
   assert.ok(empty.status > 0, 'an empty checkout must fail');
   assert.doesNotMatch(empty.stdout, /OUTPUT 1/);
+});
+
+test('search-loop.config.json declares verified reference sources (v1.24.0) so drafts do not guess dead links', () => {
+  const cfgPath = fileURLToPath(new URL('../../search-loop.config.json', import.meta.url));
+  const cfg = JSON.parse(readFileSync(cfgPath, 'utf8'));
+  assert.ok(Array.isArray(cfg.sources), 'sources array must be declared');
+  assert.ok(cfg.sources.length >= 2 && cfg.sources.length <= 30, `sources must list 2-30 reference pages, got ${cfg.sources.length}`);
+  const urls = new Set();
+  for (const s of cfg.sources) {
+    assert.equal(typeof s?.url, 'string');
+    assert.match(s.url, /^https:\/\/[^\s/]+\.[^\s/]+\/\S*$/, `invalid source url: ${s.url}`);
+    assert.equal(typeof s?.name, 'string');
+    assert.ok(s.name.trim().length > 0, `empty name for ${s.url}`);
+    assert.ok(!urls.has(s.url), `duplicate source url: ${s.url}`);
+    urls.add(s.url);
+  }
 });

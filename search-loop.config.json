@@ -144,5 +144,25 @@
   },
   "llm": {
     "routing_file": "config/llm_routing.json"
-  }
+  },
+  "sources": [
+    { "url": "https://findtreatment.gov/", "name": "SAMHSA: FindTreatment.gov" },
+    { "url": "https://988lifeline.org/", "name": "988 Lifeline: Free 24/7 crisis support" },
+    { "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3057870/", "name": "NIH/PMC: Study on sober living houses (Polcin et al.)" },
+    { "url": "https://www.ncbi.nlm.nih.gov/books/NBK64088/", "name": "NCBI Bookshelf: Substance abuse treatment and family therapy (TIP 39)" },
+    { "url": "https://nida.nih.gov/research-topics/recovery", "name": "NIDA: Recovery" },
+    { "url": "https://nida.nih.gov/research-topics/treatment", "name": "NIDA: Treatment" },
+    { "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/treatment-recovery", "name": "NIDA: Treatment and recovery" },
+    { "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/treatment-alcohol-problems-finding-and-getting-help", "name": "NIAAA: Treatment for alcohol problems" },
+    { "url": "https://medlineplus.gov/druguseandaddiction.html", "name": "MedlinePlus: Drug use and addiction" },
+    { "url": "https://medlineplus.gov/alcoholusedisorderaud.html", "name": "MedlinePlus: Alcohol use disorder (AUD)" },
+    { "url": "https://medlineplus.gov/opioidsandopioidusedisorderoud.html", "name": "MedlinePlus: Opioids and opioid use disorder (OUD)" },
+    { "url": "https://www.cdc.gov/overdose-prevention/treatment/index.html", "name": "CDC: Treatment of substance use disorders" },
+    { "url": "https://www.cdc.gov/alcohol/about-alcohol-use/index.html", "name": "CDC: Alcohol use and your health" },
+    { "url": "https://www.hudexchange.info/programs/rhp/", "name": "HUD Exchange: Recovery Housing Program (RHP)" },
+    { "url": "https://www.bop.gov/inmates/custody_and_care/reentry.jsp", "name": "Federal Bureau of Prisons: Reentry and halfway houses" },
+    { "url": "https://bha.colorado.gov/", "name": "Colorado Behavioral Health Administration (BHA)" },
+    { "url": "https://hcpf.colorado.gov/behavioral-health-services", "name": "Colorado Health First (Medicaid): Behavioral health services" },
+    { "url": "https://narronline.org/glossary/about-narr/", "name": "National Alliance for Recovery Residences (NARR): About recovery residences" }
+  ]
 }
