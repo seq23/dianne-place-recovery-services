@@ -5259,6 +5259,15 @@
   ],
   "strengthen": [
     {
+      "query": "how many federal halfway houses are there in the us",
+      "page": "/questions/how-many-federal-halfway-houses-are-there/",
+      "url": "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/",
+      "score": 40,
+      "from": "distinct-gate",
+      "matched_by": "same wording",
+      "at": "2026-12-13"
+    },
+    {
       "query": "can you leave a halfway house",
       "variants": [
         "can you leave halfway house",

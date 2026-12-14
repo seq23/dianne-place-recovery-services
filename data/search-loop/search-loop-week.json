@@ -2,19 +2,26 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W50",
   "site": "detoxdenver.org",
-  "generated_at": "2026-12-13T04:45:10.337Z",
+  "generated_at": "2026-12-14T03:53:58.107Z",
   "state": "slow",
   "published": 1,
   "indexed": 16,
   "pace": 3,
   "ai_visitors": 0,
-  "ai_bot_hits": 72,
+  "ai_bot_hits": 73,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 11,
-  "redirected": [],
+  "held_by_cap": 8,
+  "redirected": [
+    {
+      "query": "how many federal halfway houses are there in the us",
+      "strengthen": "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/",
+      "matched_by": "same wording",
+      "at": "2026-12-13"
+    }
+  ],
   "cap": {
     "max_live_pages": 21,
     "live": 20,
@@ -24,8 +31,10 @@
   "notes": [
     "site config lowers the mode to slow",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
+    "BUILD distinct gate: 1 search(es) had the same intent as an existing page and became strengthen briefs, not new pages (pages.json \"redirected\")",
     "BUILD published 0 of quota 1: 4 draft(s) failed the gate and were dropped; 0 got no answer from the free model and stay queued",
-    "CHECK runs weekly in mode=slow; last ran 2026-12-08"
+    "CHECK runs weekly in mode=slow; last ran 2026-12-08",
+    "NAMED STOP [ZERO_PUBLISHED] detoxdenver.org: 0 of quota 1 published, run 2 in a row since 2026-12-13; top drop reasons: \"facts: needs at least 2 distinct sources whose URLs answered 200\" x8, \"b2 meta description is 87 chars\" x1. Fix the top reason (the site config or the engine); the ledger of this run is committed and the next run retries."
   ],
   "lanes": {
     "ratio": {
@@ -78,17 +87,21 @@
     "queued": []
   },
   "zero_published": {
-    "runs": 1,
+    "runs": 2,
     "since": "2026-12-13T04:45:10.337Z",
     "quota": 1,
     "reasons": [
       {
         "reason": "facts: needs at least 2 distinct sources whose URLs answered 200",
-        "count": 4
+        "count": 8
+      },
+      {
+        "reason": "b2 meta description is 87 chars",
+        "count": 1
       }
     ],
-    "red": false
+    "red": true
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/49068151049"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/49208464749"
 }

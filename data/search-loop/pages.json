@@ -2457,7 +2457,10 @@
         }
       ],
       "checks": {},
-      "indexnow_at": "2026-12-11"
+      "indexnow_at": "2026-12-11",
+      "extra_queries": [
+        "how many federal halfway houses are there in the us"
+      ]
     }
   ],
   "dropped": [
@@ -2931,6 +2934,39 @@
       "gate": 2,
       "reason": [
         "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://www.samhsa.gov/find-help/recovery (HTTP 202)"
+      ]
+    },
+    {
+      "query": "can you leave half your house to someone else",
+      "at": "2026-12-13",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.investopedia.com/terms/j/joint-tenancy.asp (HTTP 402); https://www.aarp.org/money/investing/info-2020/how-to-write-a-will.html (HTTP 404)"
+      ]
+    },
+    {
+      "query": "how to open a federal halfway house for inmates",
+      "at": "2026-12-13",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://nida.nih.gov/publications/principles-drug-addiction-treatment-research-based-guide-third-edition/principles-effective-treatment (HTTP 202); https://www.bop.gov/inmates/custody_and_care/residential_reentry_management_centers.jsp (HTTP 404)"
+      ]
+    },
+    {
+      "query": "sober living homes near me within 5 mi",
+      "at": "2026-12-13",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.samhsa.gov/sites/default/files/recovery-housing-best-practices-062619.pdf (HTTP 404); https://nida.nih.gov/publications/principles-drug-addiction-treatment-research-based-guide-third-edition/principles-effective-treatment (HTTP 202)"
+      ]
+    },
+    {
+      "query": "sober living homes near me within 20 mi",
+      "at": "2026-12-13",
+      "gate": 2,
+      "reason": [
+        "b2 meta description is 87 chars (aim 120-160)",
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.samhsa.gov/find-help/recovery (HTTP 202); https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/treatment-for-alcohol-problems-finding-and-getting-help (HTTP 404)"
       ]
     }
   ],
@@ -3473,6 +3509,16 @@
       "kind": "engine",
       "matched_by": "high token overlap (0.67 >= 0.5)",
       "matched_text": "how long do you have to stay in sober living",
+      "stage": "search"
+    },
+    {
+      "query": "how many federal halfway houses are there in the us",
+      "at": "2026-12-13",
+      "url": "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/",
+      "route": "/questions/how-many-federal-halfway-houses-are-there/",
+      "kind": "engine",
+      "matched_by": "same wording",
+      "matched_text": "how many federal halfway houses are there",
       "stage": "search"
     }
   ]
