@@ -1,6 +1,6 @@
 # Self-Production Preview
 
-Date: 2026-12-12
+Date: 2026-12-13
 
 Status: BLOCKED_BEFORE_2027
 
