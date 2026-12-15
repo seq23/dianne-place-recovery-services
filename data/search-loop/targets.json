@@ -1,64 +1,64 @@
 {
   "schema": "search-loop-targets-v1",
   "site": "detoxdenver.org",
-  "week": "2026-W50",
-  "generated_at": "2026-12-08T02:24:11.458Z",
+  "week": "2026-W51",
+  "generated_at": "2026-12-15T10:12:30.405Z",
   "sources": {
-    "search_console": "ok: 83 rows",
+    "search_console": "ok: 79 rows",
     "comparison_pull": "ok: 0 row(s)",
     "bing_webmaster": "ok: 0 rows",
-    "easy_wins": "ok: 18 easy win(s) in Search Console",
+    "easy_wins": "ok: 22 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
-    "api.bing.com": "not read: unavailable after 3 failures (last http 204)",
-    "relevance_screen": "not read: every $0 lane of kind 4 is out — gemini_free:gemini-3.1-flash-lite: timed out after 90s (skipped this run); gemini_free:gemini-3.8-flash: request refused (HTTP 400) (skipped this run) (gemini_free:gemini-3.6-flash:http_429, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty, all::backoff 5s, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty); nothing was generated and no paid model was tried (lexical floor only)",
+    "api.bing.com": "ok",
+    "relevance_screen": "ok: kept 47 of 150 (free model)",
     "top10": "ok: 15 top-10 read(s) via brave"
   },
   "targets": [
     {
-      "query": "sober living america clearwater fl",
+      "query": "substance abuse transitional housing program",
       "variants": [],
       "signals": {
         "words": 5,
         "question": false,
-        "google_suggest": true,
+        "bing_suggest": true,
         "neighbour": {
-          "sim": 0.6,
-          "of": "sober living clearwater",
-          "why": "top 2 with 1 impressions"
+          "sim": 0.5,
+          "of": "east tremont transitional housing program photos",
+          "why": "top 3 with 1 impressions"
         },
         "unanswered": {
           "words": 5,
           "covered": 0.4,
-          "parts_best_position": 1,
-          "parts_rows": 11
+          "parts_best_position": 2,
+          "parts_rows": 5
         },
         "top10": {
           "provider": "brave",
-          "weakness": 0.54,
+          "weakness": 0.31,
           "counts": {
             "results": 10,
-            "directories": 2,
-            "forums": 3,
+            "directories": 0,
+            "forums": 0,
             "off_target_national": 0,
-            "thin_or_old": 0,
-            "exact_answer": 4
+            "thin_or_old": 2,
+            "exact_answer": 0
           },
           "reasons": [
-            "top 10: 2 directories, 3 forums, 0 off-target national, 0 thin or old, 4 answer the exact question"
+            "top 10: 0 directories, 0 forums, 0 off-target national, 2 thin or old, 0 answer the exact question"
           ]
         }
       },
       "scores": {
-        "striking": 25,
-        "can_be_one": 82.6
+        "striking": 20,
+        "can_be_one": 68.7
       },
-      "score": 82.6,
+      "score": 68.7,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "easy-win neighbour of \"sober living clearwater\" (top 2 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "weak top 10 (0.54): 2 directories, 3 forums, 0 off-target national, 0 thin or old, 4 answer the exact question",
+        "easy-win neighbour of \"east tremont transitional housing program photos\" (top 3 with 1 impressions)",
+        "no site page answers this 5-word question, and the site holds its parts at position 2",
+        "weak top 10 (0.31): 0 directories, 0 forums, 0 off-target national, 2 thin or old, 0 answer the exact question",
         "people search it (autocomplete or impressions)"
       ]
     },
@@ -68,10 +68,9 @@
       "signals": {
         "words": 8,
         "question": true,
-        "gsc_position": 9.5,
-        "gsc_impressions": 4,
+        "gsc_position": 9.2,
+        "gsc_impressions": 5,
         "gsc_page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
-        "google_suggest": true,
         "neighbour": {
           "sim": 0.5,
           "of": "bop halfway house",
@@ -80,110 +79,110 @@
         "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 76.6,
+        "striking": 63.2,
         "can_be_one": 27.5
       },
-      "score": 76.6,
+      "score": 63.2,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 9.5 in Search Console (4 impressions)",
+        "already ranks 9.2 in Search Console (5 impressions)",
         "can-be-#1 score 27.5 too (taken by the striking lane's turn)"
       ]
     },
     {
-      "query": "keystone sober living ogden utah",
+      "query": "are sober living facilities covered by insurance",
       "variants": [],
       "signals": {
-        "words": 5,
-        "question": false,
+        "words": 7,
+        "question": true,
         "google_suggest": true,
         "neighbour": {
-          "sim": 0.6,
-          "of": "sober living ogden",
+          "sim": 0.8,
+          "of": "are sober living homes covered by insurance",
           "why": "top 3 with 1 impressions"
         },
         "unanswered": {
           "words": 5,
           "covered": 0.4,
-          "parts_best_position": 1,
-          "parts_rows": 11
+          "parts_best_position": 2,
+          "parts_rows": 9
         },
         "top10": {
           "provider": "brave",
-          "weakness": 0.38,
+          "weakness": 0,
           "counts": {
             "results": 10,
             "directories": 0,
-            "forums": 1,
+            "forums": 0,
             "off_target_national": 0,
-            "thin_or_old": 3,
+            "thin_or_old": 0,
             "exact_answer": 0
           },
           "reasons": [
-            "top 10: 0 directories, 1 forums, 0 off-target national, 3 thin or old, 0 answer the exact question"
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
           ]
         }
       },
       "scores": {
-        "striking": 25,
-        "can_be_one": 76.2
+        "striking": 30,
+        "can_be_one": 68
       },
-      "score": 76.2,
+      "score": 68,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "easy-win neighbour of \"sober living ogden\" (top 3 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "weak top 10 (0.38): 0 directories, 1 forums, 0 off-target national, 3 thin or old, 0 answer the exact question",
+        "easy-win neighbour of \"are sober living homes covered by insurance\" (top 3 with 1 impressions)",
+        "no site page answers this 5-word question, and the site holds its parts at position 2",
+        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question",
         "people search it (autocomplete or impressions)"
       ]
     },
     {
-      "query": "u turn sober living ogden utah",
+      "query": "does health insurance cover sober living",
       "variants": [],
       "signals": {
         "words": 6,
-        "question": false,
+        "question": true,
         "google_suggest": true,
         "neighbour": {
-          "sim": 0.5,
-          "of": "sober living ogden",
+          "sim": 0.6,
+          "of": "are sober living homes covered by insurance",
           "why": "top 3 with 1 impressions"
         },
         "unanswered": {
-          "words": 6,
-          "covered": 0.33,
-          "parts_best_position": 1,
-          "parts_rows": 11
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 2,
+          "parts_rows": 9
         },
         "top10": {
           "provider": "brave",
-          "weakness": 0.46,
+          "weakness": 0,
           "counts": {
             "results": 10,
             "directories": 0,
-            "forums": 1,
+            "forums": 0,
             "off_target_national": 0,
-            "thin_or_old": 2,
-            "exact_answer": 0
+            "thin_or_old": 0,
+            "exact_answer": 1
           },
           "reasons": [
-            "top 10: 0 directories, 1 forums, 0 off-target national, 2 thin or old, 0 answer the exact question"
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 1 answer the exact question"
           ]
         }
       },
       "scores": {
-        "striking": 25,
-        "can_be_one": 75.9
+        "striking": 30,
+        "can_be_one": 61
       },
-      "score": 75.9,
+      "score": 61,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "easy-win neighbour of \"sober living ogden\" (top 3 with 1 impressions)",
-        "no site page answers this 6-word question, and the site holds its parts at position 1",
-        "weak top 10 (0.46): 0 directories, 1 forums, 0 off-target national, 2 thin or old, 0 answer the exact question",
+        "easy-win neighbour of \"are sober living homes covered by insurance\" (top 3 with 1 impressions)",
+        "no site page answers this 5-word question, and the site holds its parts at position 2",
+        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 1 answer the exact question",
         "people search it (autocomplete or impressions)"
       ]
     },
@@ -193,115 +192,218 @@
       "signals": {
         "words": 5,
         "question": true,
-        "gsc_position": 8.5,
-        "gsc_impressions": 2,
+        "gsc_position": 8.3,
+        "gsc_impressions": 3,
         "gsc_page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
         "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 60.4,
+        "striking": 62.5,
         "can_be_one": 0
       },
-      "score": 60.4,
+      "score": 62.5,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 8.5 in Search Console (2 impressions)"
+        "already ranks 8.3 in Search Console (3 impressions)"
       ]
     },
     {
-      "query": "sober living grand rapids mi",
+      "query": "3 4 house meaning",
       "variants": [],
       "signals": {
-        "words": 5,
+        "words": 4,
         "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.8,
-          "of": "sober living grand rapids",
-          "why": "top 3 with 1 impressions"
-        },
+        "gsc_position": 9,
+        "gsc_impressions": 1,
+        "gsc_page": "https://detoxdenver.org/questions/levels-of-recovery-housing/",
         "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 1,
-          "parts_rows": 11
+          "words": 4,
+          "covered": 0.33,
+          "parts_best_position": 7,
+          "parts_rows": 2
         },
         "top10": {
           "provider": "brave",
-          "weakness": 0.08,
+          "weakness": 0.46,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 1,
+            "off_target_national": 0,
+            "thin_or_old": 4,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 0 directories, 1 forums, 0 off-target national, 4 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 52.2,
+        "can_be_one": 56.6
+      },
+      "score": 56.6,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 4-word question, and the site holds its parts at position 7",
+        "weak top 10 (0.46): 0 directories, 1 forums, 0 off-target national, 4 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "transitional housing what is transitional housing transitional housing for recovering addicts transitional housing programs",
+      "variants": [],
+      "signals": {
+        "words": 14,
+        "question": false,
+        "gsc_position": 26,
+        "gsc_impressions": 1,
+        "gsc_page": "https://detoxdenver.org/questions/how-does-transitional-housing-work/",
+        "neighbour": {
+          "sim": 0.8,
+          "of": "transitional housing for recovering addicts",
+          "why": "top 2 with 1 impressions"
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.38,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 4,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 4 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 21.3,
+        "can_be_one": 51.7
+      },
+      "score": 51.7,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"transitional housing for recovering addicts\" (top 2 with 1 impressions)",
+        "weak top 10 (0.38): 0 directories, 0 forums, 0 off-target national, 4 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "federal halfway house denver",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 8,
+        "gsc_impressions": 2,
+        "gsc_page": "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/",
+        "neighbour": {
+          "sim": 0.5,
+          "of": "bop halfway house",
+          "why": "top 3 with 1 impressions"
+        },
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 56.3,
+        "can_be_one": 27.5
+      },
+      "score": 56.3,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 8 in Search Console (2 impressions)",
+        "can-be-#1 score 27.5 too (taken by the striking lane's turn)"
+      ]
+    },
+    {
+      "query": "sober living homes near me within 5 mi",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": false,
+        "google_suggest": true,
+        "unanswered": {
+          "words": 7,
+          "covered": 0.43,
+          "parts_best_position": 2,
+          "parts_rows": 10
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.23,
+          "counts": {
+            "results": 10,
+            "directories": 1,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 1,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 1 directories, 0 forums, 0 off-target national, 1 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 48.3
+      },
+      "score": 48.3,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 7-word question, and the site holds its parts at position 2",
+        "weak top 10 (0.23): 1 directories, 0 forums, 0 off-target national, 1 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "sober living homes near me within 20 mi",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": false,
+        "google_suggest": true,
+        "unanswered": {
+          "words": 7,
+          "covered": 0.43,
+          "parts_best_position": 2,
+          "parts_rows": 10
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.15,
           "counts": {
             "results": 10,
             "directories": 0,
             "forums": 0,
             "off_target_national": 0,
             "thin_or_old": 1,
-            "exact_answer": 4
+            "exact_answer": 0
           },
           "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 1 thin or old, 4 answer the exact question"
+            "top 10: 0 directories, 0 forums, 0 off-target national, 1 thin or old, 0 answer the exact question"
           ]
         }
       },
       "scores": {
         "striking": 25,
-        "can_be_one": 71.2
+        "can_be_one": 45.4
       },
-      "score": 71.2,
+      "score": 45.4,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "easy-win neighbour of \"sober living grand rapids\" (top 3 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "weak top 10 (0.08): 0 directories, 0 forums, 0 off-target national, 1 thin or old, 4 answer the exact question",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living grand rapids mn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.8,
-          "of": "sober living grand rapids",
-          "why": "top 3 with 1 impressions"
-        },
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 1,
-          "parts_rows": 11
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0.08,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 1,
-            "off_target_national": 0,
-            "thin_or_old": 0,
-            "exact_answer": 1
-          },
-          "reasons": [
-            "top 10: 0 directories, 1 forums, 0 off-target national, 0 thin or old, 1 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 71.2
-      },
-      "score": 71.2,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living grand rapids\" (top 3 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "weak top 10 (0.08): 0 directories, 1 forums, 0 off-target national, 0 thin or old, 1 answer the exact question",
+        "no site page answers this 7-word question, and the site holds its parts at position 2",
+        "weak top 10 (0.15): 0 directories, 0 forums, 0 off-target national, 1 thin or old, 0 answer the exact question",
         "people search it (autocomplete or impressions)"
       ]
     },
@@ -334,22 +436,59 @@
       ]
     },
     {
-      "query": "are sober living facilities covered by insurance",
+      "query": "sober living homes near me",
       "variants": [],
       "signals": {
-        "words": 7,
-        "question": true,
+        "words": 5,
+        "question": false,
         "google_suggest": true,
+        "bing_suggest": true,
         "neighbour": {
-          "sim": 0.8,
-          "of": "are sober living homes covered by insurance",
+          "sim": 0.75,
+          "of": "are sober living homes profitable",
           "why": "top 3 with 1 impressions"
         },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.23,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 3,
+            "exact_answer": 1
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 3 thin or old, 1 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 40,
+        "can_be_one": 44.5
+      },
+      "score": 44.5,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
+        "weak top 10 (0.23): 0 directories, 0 forums, 0 off-target national, 3 thin or old, 1 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "sober living programs new hampshire",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "bing_suggest": true,
         "unanswered": {
           "words": 5,
           "covered": 0.4,
-          "parts_best_position": 1,
-          "parts_rows": 11
+          "parts_best_position": 2,
+          "parts_rows": 9
         },
         "top10": {
           "provider": "brave",
@@ -368,36 +507,114 @@
         }
       },
       "scores": {
-        "striking": 30,
-        "can_be_one": 68
+        "striking": 20,
+        "can_be_one": 40
       },
-      "score": 68,
+      "score": 40,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "easy-win neighbour of \"are sober living homes covered by insurance\" (top 3 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
+        "no site page answers this 5-word question, and the site holds its parts at position 2",
         "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question",
         "people search it (autocomplete or impressions)"
       ]
     },
     {
-      "query": "does health insurance cover sober living",
+      "query": "how to find sober living homes",
       "variants": [],
       "signals": {
         "words": 6,
         "question": true,
         "google_suggest": true,
+        "bing_suggest": true,
         "neighbour": {
-          "sim": 0.6,
-          "of": "are sober living homes covered by insurance",
+          "sim": 0.75,
+          "of": "are sober living homes profitable",
           "why": "top 3 with 1 impressions"
         },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 3
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 3 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 45,
+        "can_be_one": 36.3
+      },
+      "score": 45,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)",
+        "can-be-#1 score 36.3 too (taken by the striking lane's turn)"
+      ]
+    },
+    {
+      "query": "sober living rules and regulations california",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "google_suggest": true,
+        "bing_suggest": true,
         "unanswered": {
           "words": 5,
           "covered": 0.4,
-          "parts_best_position": 1,
-          "parts_rows": 11
+          "parts_best_position": 2,
+          "parts_rows": 9
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 40,
+        "can_be_one": 40
+      },
+      "score": 40,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 5-word question, and the site holds its parts at position 2",
+        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "womens transitional housing near me",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.75,
+          "of": "womens transitional housing",
+          "why": "top 2 with 1 impressions"
         },
         "top10": {
           "provider": "brave",
@@ -408,24 +625,448 @@
             "forums": 0,
             "off_target_national": 0,
             "thin_or_old": 1,
-            "exact_answer": 1
+            "exact_answer": 0
           },
           "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 1 thin or old, 1 answer the exact question"
+            "top 10: 0 directories, 0 forums, 0 off-target national, 1 thin or old, 0 answer the exact question"
           ]
         }
       },
       "scores": {
-        "striking": 30,
-        "can_be_one": 64.2
+        "striking": 40,
+        "can_be_one": 39.1
       },
-      "score": 64.2,
+      "score": 39.1,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"womens transitional housing\" (top 2 with 1 impressions)",
+        "weak top 10 (0.08): 0 directories, 0 forums, 0 off-target national, 1 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "how to find a good sober living house",
+      "variants": [
+        "how to find a sober living house"
+      ],
+      "signals": {
+        "words": 8,
+        "question": true,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 45,
+        "can_be_one": 0
+      },
+      "score": 45,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "sober living homes that accept insurance",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.8,
+          "of": "are sober living homes covered by insurance",
+          "why": "top 3 with 1 impressions"
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 20,
+        "can_be_one": 38
+      },
+      "score": 38,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
         "easy-win neighbour of \"are sober living homes covered by insurance\" (top 3 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "weak top 10 (0.08): 0 directories, 0 forums, 0 off-target national, 1 thin or old, 1 answer the exact question",
+        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "are sober living homes free",
+      "variants": [
+        "free sober living homes"
+      ],
+      "signals": {
+        "words": 5,
+        "question": true,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.75,
+          "of": "are sober living homes profitable",
+          "why": "top 3 with 1 impressions"
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 36.3
+      },
+      "score": 36.3,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
+        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "how to support someone in recovery",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": true,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 45,
+        "can_be_one": 0
+      },
+      "score": 45,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "sober living homes for individuals",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.75,
+          "of": "are sober living homes profitable",
+          "why": "top 3 with 1 impressions"
+        },
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 20,
+        "can_be_one": 36.3
+      },
+      "score": 36.3,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "sober living homes cost",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.75,
+          "of": "are sober living homes profitable",
+          "why": "top 3 with 1 impressions"
+        },
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 20,
+        "can_be_one": 36.3
+      },
+      "score": 36.3,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "how to help someone in recovery",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": true,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 45,
+        "can_be_one": 0
+      },
+      "score": 45,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "private sober living homes",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.75,
+          "of": "are sober living homes profitable",
+          "why": "top 3 with 1 impressions"
+        },
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 20,
+        "can_be_one": 36.3
+      },
+      "score": 36.3,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "womens transitional housing programs",
+      "variants": [
+        "womens transitional housing program"
+      ],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.75,
+          "of": "womens transitional housing",
+          "why": "top 2 with 1 impressions"
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 2
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 2 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 40,
+        "can_be_one": 36.3
+      },
+      "score": 36.3,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"womens transitional housing\" (top 2 with 1 impressions)",
+        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 2 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "how to support someone in alcohol recovery",
+      "variants": [],
+      "signals": {
+        "words": 7,
+        "question": true,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 45,
+        "can_be_one": 0
+      },
+      "score": 45,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "what to bring to sober living",
+      "variants": [
+        "what can you bring to sober living"
+      ],
+      "signals": {
+        "words": 6,
+        "question": true,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.67,
+          "of": "rbh sober living",
+          "why": "top 3 with 1 impressions"
+        },
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 45,
+        "can_be_one": 33.5
+      },
+      "score": 33.5,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"rbh sober living\" (top 3 with 1 impressions)",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "transitional housing near me",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.67,
+          "of": "range transitional housing",
+          "why": "top 3 with 1 impressions"
+        },
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 40,
+        "can_be_one": 33.5
+      },
+      "score": 33.5,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"range transitional housing\" (top 3 with 1 impressions)",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "is relapse a part of recovery",
+      "variants": [
+        "relapse as a part of recovery"
+      ],
+      "signals": {
+        "words": 6,
+        "question": true,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 45,
+        "can_be_one": 0
+      },
+      "score": 45,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "how does a sober house work",
+      "variants": [
+        "how does sober house work"
+      ],
+      "signals": {
+        "words": 6,
+        "question": true,
+        "google_suggest": true,
+        "neighbour": {
+          "sim": 0.67,
+          "of": "how does a halfway house work",
+          "why": "top 3 with 1 impressions"
+        },
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 33.5
+      },
+      "score": 33.5,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"how does a halfway house work\" (top 3 with 1 impressions)",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "how much is transitional housing",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": true,
+        "google_suggest": true,
+        "neighbour": {
+          "sim": 0.67,
+          "of": "range transitional housing",
+          "why": "top 3 with 1 impressions"
+        },
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 33.5
+      },
+      "score": 33.5,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"range transitional housing\" (top 3 with 1 impressions)",
         "people search it (autocomplete or impressions)"
       ]
     },
@@ -452,98 +1093,56 @@
       ]
     },
     {
-      "query": "sober living grand haven mi",
+      "query": "womens transitional housing",
       "variants": [],
       "signals": {
-        "words": 5,
+        "words": 3,
         "question": false,
         "google_suggest": true,
+        "bing_suggest": true,
         "neighbour": {
-          "sim": 0.6,
-          "of": "sober living grand rapids",
+          "sim": 0.67,
+          "of": "range transitional housing",
           "why": "top 3 with 1 impressions"
         },
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 1,
-          "parts_rows": 11
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0.08,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 0,
-            "off_target_national": 0,
-            "thin_or_old": 1,
-            "exact_answer": 3
-          },
-          "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 1 thin or old, 3 answer the exact question"
-          ]
-        }
+        "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 25,
-        "can_be_one": 64.2
+        "striking": 30,
+        "can_be_one": 33.5
       },
-      "score": 64.2,
+      "score": 33.5,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "easy-win neighbour of \"sober living grand rapids\" (top 3 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "weak top 10 (0.08): 0 directories, 0 forums, 0 off-target national, 1 thin or old, 3 answer the exact question",
+        "easy-win neighbour of \"range transitional housing\" (top 3 with 1 impressions)",
         "people search it (autocomplete or impressions)"
       ]
     },
     {
-      "query": "rbh sober living los angeles",
+      "query": "sober living rules",
       "variants": [],
       "signals": {
-        "words": 5,
+        "words": 3,
         "question": false,
         "google_suggest": true,
+        "bing_suggest": true,
         "neighbour": {
-          "sim": 0.6,
+          "sim": 0.67,
           "of": "rbh sober living",
           "why": "top 3 with 1 impressions"
         },
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 1,
-          "parts_rows": 11
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 0,
-            "off_target_national": 0,
-            "thin_or_old": 0,
-            "exact_answer": 0
-          },
-          "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
-          ]
-        }
+        "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 25,
-        "can_be_one": 61
+        "striking": 30,
+        "can_be_one": 33.5
       },
-      "score": 61,
+      "score": 33.5,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
         "easy-win neighbour of \"rbh sober living\" (top 3 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question",
         "people search it (autocomplete or impressions)"
       ]
     },
@@ -570,102 +1169,6 @@
       ]
     },
     {
-      "query": "clearwater sober living lexington ky",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "sober living clearwater",
-          "why": "top 2 with 1 impressions"
-        },
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 1,
-          "parts_rows": 11
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 0,
-            "off_target_national": 0,
-            "thin_or_old": 0,
-            "exact_answer": 0
-          },
-          "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 61
-      },
-      "score": 61,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living clearwater\" (top 2 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living big rapids mi",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "sober living grand rapids",
-          "why": "top 3 with 1 impressions"
-        },
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 1,
-          "parts_rows": 11
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 0,
-            "off_target_national": 0,
-            "thin_or_old": 0,
-            "exact_answer": 1
-          },
-          "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 1 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 61
-      },
-      "score": 61,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living grand rapids\" (top 3 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 1 answer the exact question",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
       "query": "are sober living homes covered by insurance",
       "variants": [],
       "signals": {
@@ -683,95 +1186,11 @@
         "striking": 30,
         "can_be_one": 31
       },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 31 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "can you leave half your house to someone else",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 3,
-          "parts_rows": 9
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0.46,
-          "counts": {
-            "results": 10,
-            "directories": 2,
-            "forums": 3,
-            "off_target_national": 0,
-            "thin_or_old": 2,
-            "exact_answer": 0
-          },
-          "reasons": [
-            "top 10: 2 directories, 3 forums, 0 off-target national, 2 thin or old, 0 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 58.4
-      },
-      "score": 58.4,
+      "score": 31,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 3",
-        "weak top 10 (0.46): 2 directories, 3 forums, 0 off-target national, 2 thin or old, 0 answer the exact question",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to open a federal halfway house for inmates",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 1,
-          "parts_rows": 14
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0.08,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 0,
-            "off_target_national": 0,
-            "thin_or_old": 1,
-            "exact_answer": 0
-          },
-          "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 1 thin or old, 0 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 43.2
-      },
-      "score": 43.2,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "weak top 10 (0.08): 0 directories, 0 forums, 0 off-target national, 1 thin or old, 0 answer the exact question",
+        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
         "people search it (autocomplete or impressions)"
       ]
     },
@@ -793,96 +1212,39 @@
         "striking": 30,
         "can_be_one": 31
       },
-      "score": 30,
+      "score": 31,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"are sober living homes covered by insurance\" (top 3 with 1 impressions)",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "transitional housing for recovering addicts",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.5,
+          "of": "range transitional housing",
+          "why": "top 3 with 1 impressions"
+        },
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 40,
+        "can_be_one": 27.5
+      },
+      "score": 40,
       "kind": "new",
       "lane": "striking",
       "reasons": [
         "autocomplete demand (google/bing)",
-        "can-be-#1 score 31 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "how many federal halfway houses are there in the us",
-      "variants": [],
-      "signals": {
-        "words": 10,
-        "question": true,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 6,
-          "covered": 0.33,
-          "parts_best_position": 8.5,
-          "parts_rows": 1
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 0,
-            "off_target_national": 0,
-            "thin_or_old": 0,
-            "exact_answer": 0
-          },
-          "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 6-word question, and the site holds its parts at position 8.5",
-        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how many federal halfway houses are there",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 8.5,
-          "parts_rows": 1
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 0,
-            "off_target_national": 0,
-            "thin_or_old": 0,
-            "exact_answer": 0
-          },
-          "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 8.5",
-        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question",
-        "people search it (autocomplete or impressions)"
+        "can-be-#1 score 27.5 too (taken by the striking lane's turn)"
       ]
     },
     {
@@ -903,635 +1265,61 @@
         "striking": 30,
         "can_be_one": 31
       },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 31 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "sober living homes near me within 5 mi",
-      "variants": [],
-      "signals": {
-        "words": 8,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 7,
-          "covered": 0.43,
-          "parts_best_position": 1,
-          "parts_rows": 13
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
+      "score": 31,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "no site page answers this 7-word question, and the site holds its parts at position 1",
+        "easy-win neighbour of \"are sober living homes covered by insurance\" (top 3 with 1 impressions)",
         "people search it (autocomplete or impressions)"
       ]
     },
     {
-      "query": "sober living homes near me within 20 mi",
-      "variants": [],
-      "signals": {
-        "words": 8,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 7,
-          "covered": 0.43,
-          "parts_best_position": 1,
-          "parts_rows": 13
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 7-word question, and the site holds its parts at position 1",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "are sober living homes profitable",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "are sober living homes covered by insurance",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 31
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 31 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "recovery homes near me after surgery",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 3,
-          "parts_rows": 1
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 3",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living rules and regulations california",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 1,
-          "parts_rows": 11
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "are sober living facilities profitable",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 36.3
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 36.3 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "is owning a sober living homes profitable",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.8,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 38
-      },
-      "score": 38,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "is running a sober living homes profitable",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.8,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 38
-      },
-      "score": 38,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "are sober living houses profitable",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 36.3
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 36.3 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "how long can you stay in a sober living house",
-      "variants": [
-        "how long do you stay in a sober living house"
-      ],
-      "signals": {
-        "words": 10,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.8,
-          "of": "how long can you stay in sober living",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 38
-      },
-      "score": 38,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"how long can you stay in sober living\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how long can you stay in a sober living facility",
-      "variants": [],
-      "signals": {
-        "words": 10,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.8,
-          "of": "how long can you stay in sober living",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 38
-      },
-      "score": 38,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"how long can you stay in sober living\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how much do sober living homes make",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "are sober living homes covered by insurance",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 31
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 31 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "sober living homes grand rapids",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.8,
-          "of": "sober living grand rapids",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 38
-      },
-      "score": 38,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living grand rapids\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to find sober living homes",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how do sober living homes make money",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "are sober living homes covered by insurance",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 31
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 31 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "bop halfway house locations",
+      "query": "sober living denver medicaid",
       "variants": [],
       "signals": {
         "words": 4,
         "question": false,
         "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "bop halfway house near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how long can you stay in transitional housing near me",
-      "variants": [],
-      "signals": {
-        "words": 10,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "bop halfway house handbook",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "bop halfway house rules",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is a halfway house like",
-      "variants": [
-        "what is halfway house like"
-      ],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 33.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "bop halfway house houston",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "bop halfway house policy",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is a halfway house after prison",
-      "variants": [
-        "what is halfway house after prison"
-      ],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
+        "bing_suggest": true,
         "neighbour": {
           "sim": 0.5,
-          "of": "bop halfway house",
+          "of": "are sober living homes profitable",
           "why": "top 3 with 1 impressions"
         },
         "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 30,
+        "striking": 40,
         "can_be_one": 27.5
       },
-      "score": 30,
+      "score": 27.5,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "sober living denver colorado",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.5,
+          "of": "are sober living homes profitable",
+          "why": "top 3 with 1 impressions"
+        },
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 40,
+        "can_be_one": 27.5
+      },
+      "score": 40,
       "kind": "new",
       "lane": "striking",
       "reasons": [
@@ -1540,598 +1328,30 @@
       ]
     },
     {
-      "query": "bop halfway house chicago",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "bop halfway house news",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is a halfway house in america",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 33.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "neelyville mo halfway house",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "neelyville halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"neelyville halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "rbh sober living near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "rbh sober living",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"rbh sober living\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is a halfway house jail",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 33.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "sober houses near me for men",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "sober houses near me",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober houses near me\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living clearwater fl",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "sober living clearwater",
-          "why": "top 2 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living clearwater\" (top 2 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is a halfway house used for",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 33.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "arc sober living clearwater",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "sober living clearwater",
-          "why": "top 2 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living clearwater\" (top 2 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober housing grand rapids",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "sober living grand rapids",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living grand rapids\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is a halfway house uk",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 33.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "sober living grand junction",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "sober living grand rapids",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living grand rapids\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living grand haven",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "sober living grand rapids",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living grand rapids\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is a halfway house for inmates",
+      "query": "how does a sober living house work",
       "variants": [
-        "how to start a halfway house for inmates"
+        "how does sober living house work"
       ],
       "signals": {
         "words": 7,
         "question": true,
         "google_suggest": true,
         "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 33.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "sober living ogden utah",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "sober living ogden",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living ogden\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living homes near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
+          "sim": 0.5,
           "of": "are sober living homes profitable",
           "why": "top 3 with 1 impressions"
         },
         "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
+        "striking": 30,
+        "can_be_one": 27.5
       },
-      "score": 36.3,
+      "score": 27.5,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
         "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is a halfway house transfer",
-      "variants": [
-        "what is halfway house transfer"
-      ],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 33.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "clean and sober houses near me",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "sober houses near me",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober houses near me\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is a halfway house in golf",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is needed to start a sober living home",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "how to find sober housing",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "sober houses near me",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober houses near me\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what to bring to sober living",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "rbh sober living",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"rbh sober living\" (top 3 with 1 impressions)",
         "people search it (autocomplete or impressions)"
       ]
     },
@@ -2153,64 +1373,33 @@
         "striking": 30,
         "can_be_one": 27.5
       },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 27.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "how to qualify for sober living",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "rbh sober living",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
+      "score": 27.5,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "easy-win neighbour of \"rbh sober living\" (top 3 with 1 impressions)",
+        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
         "people search it (autocomplete or impressions)"
       ]
     },
     {
-      "query": "is halfway house mandatory",
+      "query": "recovery housing near me",
       "variants": [],
       "signals": {
         "words": 4,
-        "question": true,
+        "question": false,
         "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
+        "bing_suggest": true,
         "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
+        "striking": 40,
+        "can_be_one": 0
       },
-      "score": 33.5,
+      "score": 40,
       "kind": "new",
-      "lane": "can_be_one",
+      "lane": "striking",
       "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
+        "autocomplete demand (google/bing)"
       ]
     },
     {
@@ -2231,3025 +1420,51 @@
         "striking": 30,
         "can_be_one": 27.5
       },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 27.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "how to run a halfway house",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to open halfway house",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to find sober living tenants",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 27.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "what does halfway house mean",
-      "variants": [
-        "what is halfway house mean"
-      ],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is halfway house singapore",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to get sober living clients",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 27.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "what is halfway house ou",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is halfway house usa",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to find someone in sober living",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 27.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "what is sober living mean",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "rbh sober living",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"rbh sober living\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "halfway house near me",
-      "variants": [
-        "what is a halfway house near me"
-      ],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to find a good sober living house",
-      "variants": [],
-      "signals": {
-        "words": 8,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "halfway houses near me",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "sober houses near me",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober houses near me\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "recovery houses near me",
-      "variants": [
-        "recovery housing near me"
-      ],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "sober houses near me",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober houses near me\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to get a sober living house started",
-      "variants": [],
-      "signals": {
-        "words": 8,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "bop halfway house",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "halfway house",
-          "why": "top 1 with 2 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"halfway house\" (top 1 with 2 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "federal halfway house",
-      "variants": [
-        "how to start a federal halfway house",
-        "what is federal halfway house"
-      ],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how long does it take to get transitional housing",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "halfway house restaurant",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "halfway house cafe",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to support someone in recovery from addiction",
-      "variants": [],
-      "signals": {
-        "words": 8,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "halfway house prison",
-      "variants": [
-        "what is a halfway house for prisoners",
-        "what is halfway house prison"
-      ],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "halfway house tavern",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to support someone in recovery",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "halfway house chicago",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "neelyville halfway house",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to help someone in recovery",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "rbh sober living",
-      "variants": [
-        "rbh vs sober living"
-      ],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "sober living clearwater",
-          "why": "top 2 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living clearwater\" (top 2 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober houses florida",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "sober houses near me",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober houses near me\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to help someone in recovery from addiction",
-      "variants": [],
-      "signals": {
-        "words": 8,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober houses nyc",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "sober houses near me",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober houses near me\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living clearwater",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "rbh sober living",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"rbh sober living\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to support people in recovery",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober living ogden",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "rbh sober living",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"rbh sober living\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living rules",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "rbh sober living",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"rbh sober living\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to support someone in alcohol recovery",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober housing rules",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "sober houses near me",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober houses near me\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living license",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "rbh sober living",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"rbh sober living\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to support someone in early recovery",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober living regulations",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "rbh sober living",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"rbh sober living\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living guidelines",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "rbh sober living",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"rbh sober living\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to support someone in anorexia recovery",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "halfway house rules",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "are there grants for sober living homes",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "are sober living homes covered by insurance",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 31
-      },
-      "score": 31,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes covered by insurance\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to support someone in drug recovery",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "oxford house sober living okc",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "oxford house okc",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 31
-      },
-      "score": 31,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"oxford house okc\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living houses clearwater fl",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "sober living clearwater",
-          "why": "top 2 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 31
-      },
-      "score": 31,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living clearwater\" (top 2 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to support someone in ed recovery",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "real recovery sober living clearwater",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "sober living clearwater",
-          "why": "top 2 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 31
-      },
-      "score": 31,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living clearwater\" (top 2 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living grand junction colorado",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "sober living grand rapids",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 31
-      },
-      "score": 31,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living grand rapids\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how do you get into a sober living house",
-      "variants": [
-        "how to get into a sober living house"
-      ],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober living homes near me for women",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "are sober living homes covered by insurance",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 31
-      },
-      "score": 31,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes covered by insurance\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "house rules for sober living homes",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "are sober living homes covered by insurance",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 31
-      },
-      "score": 31,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes covered by insurance\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "is relapse a part of recovery",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "find sober living homes near me",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "are sober living homes covered by insurance",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 31
-      },
-      "score": 31,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes covered by insurance\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "do sober houses provide meals",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "sober houses near me",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober houses near me\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "do sober living houses provide meals",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "what is a sober living house like",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
       "score": 27.5,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
         "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
         "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "can you leave a halfway house early",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "do sober living houses provide food",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "can you leave a sober living house",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "can people leave a halfway house",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "do sober living facilities provide food",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "can i turn my house into a halfway house",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how long can you stay in a halfway house",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is a transitional living house",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "can you visit someone in a halfway house",
-      "variants": [],
-      "signals": {
-        "words": 8,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to open a federal halfway house",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is needed to open a sober living house",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "how to find halfway houses near me",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "sober houses near me",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober houses near me\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to get into sober living",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "can you leave a halfway house whenever you want",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "how to get funding for sober living",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is a federal halfway house like",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what happens if you leave a halfway house in ohio",
-      "variants": [],
-      "signals": {
-        "words": 10,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "how to stop a halfway house in your neighborhood",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "gsc_position": 26,
-        "gsc_impressions": 1,
-        "gsc_page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
-        "neighbour": {
-          "sim": 0.5,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 26.3,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "halfway house elizabeth holmes",
-      "variants": [
-        "what is a halfway house elizabeth holmes",
-        "what is halfway house elizabeth holmes"
-      ],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "can you leave a sober house",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "halfway house near me for men",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober houses near me within 5 mi",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "sober houses near me",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober houses near me\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what happens if you leave a halfway house in texas",
-      "variants": [],
-      "signals": {
-        "words": 10,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober houses near me within 20 mi",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "sober houses near me",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober houses near me\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "real recovery sober living clearwater reviews",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "sober living clearwater",
-          "why": "top 2 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living clearwater\" (top 2 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to get into a sober house",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "real recovery sober living clearwater photos",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "sober living clearwater",
-          "why": "top 2 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living clearwater\" (top 2 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "oxford house sober living clearwater fl",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "sober living clearwater",
-          "why": "top 2 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"sober living clearwater\" (top 2 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to get patrick sober in house party",
-      "variants": [
-        "how to sober patrick house party"
-      ],
-      "signals": {
-        "words": 8,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober living grand rapids",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living of america near me",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how long can you live in transitional housing",
-      "variants": [],
-      "signals": {
-        "words": 8,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober living homes near me open now",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes covered by insurance",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes covered by insurance\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living denver medicaid",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how do federal halfway houses work",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober living denver colorado",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living denver area",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to start a halfway house with no money",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober living denver men",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living denver metro",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how do halfway houses work",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober living denver free",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living denver cost",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to find a halfway point between two addresses",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "whats a sober living house",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living license requirements",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to start transitional housing program",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober living license arizona",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living house rules",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to open transitional housing",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober living house laws",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "halfway house visiting rules",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living denver medicaid accepted",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "halfway house visiting hours",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"bop halfway house\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "sober living programs near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"are sober living homes profitable\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "recovery housing assistance fund",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "recovery housing initiative colorado",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "recovery housing assistance program",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "recovery housing program rhp",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "recovery housing for men",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "transitional housing after rehab",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober living house rules pdf",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "sober living house rules and regulations",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "oxford sober living house rules",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "oxford house sober living rules and regulations",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "steps to recovery rehab",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "transitional rehab centers near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
       ]
     },
     {
       "query": "recovery housing program",
-      "variants": [],
+      "variants": [
+        "recovery housing programs"
+      ],
       "signals": {
         "words": 3,
         "question": false,
         "google_suggest": true,
+        "bing_suggest": true,
         "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 15,
+        "striking": 30,
         "can_be_one": 0
       },
-      "score": 15,
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "how to find sober housing",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
       "kind": "new",
       "lane": "striking",
       "reasons": [
@@ -5259,19 +1474,45 @@
   ],
   "strengthen": [
     {
-      "query": "how many federal halfway houses are there in the us",
-      "page": "/questions/how-many-federal-halfway-houses-are-there/",
-      "url": "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/",
+      "query": "womens transitional housing near me",
+      "page": "/questions/sober-living-houses-near-me-for-women/",
+      "url": "https://detoxdenver.org/questions/sober-living-houses-near-me-for-women/",
+      "score": 39.1,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-15"
+    },
+    {
+      "query": "sober living programs new hampshire",
+      "page": "/questions/free-sober-living-scholarships-colorado/",
+      "url": "https://detoxdenver.org/questions/free-sober-living-scholarships-colorado/",
       "score": 40,
       "from": "distinct-gate",
-      "matched_by": "same wording",
-      "at": "2026-12-13"
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-15"
+    },
+    {
+      "query": "sober living homes near me",
+      "page": "/questions/do-sober-living-homes-provide-meals/",
+      "url": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "score": 44.5,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-15"
+    },
+    {
+      "query": "transitional housing what is transitional housing transitional housing for recovering addicts transitional housing programs",
+      "page": "/questions/how-does-transitional-housing-work/",
+      "url": "https://detoxdenver.org/questions/how-does-transitional-housing-work/",
+      "score": 51.7,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.80 >= 0.5)",
+      "at": "2026-12-15"
     },
     {
       "query": "can you leave a halfway house",
       "variants": [
-        "can you leave halfway house",
-        "halfway house can you leave"
+        "can you leave halfway house"
       ],
       "signals": {
         "words": 6,
@@ -5280,6 +1521,7 @@
         "gsc_impressions": 1,
         "gsc_page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
         "google_suggest": true,
+        "bing_suggest": true,
         "neighbour": {
           "sim": 0.67,
           "of": "bop halfway house",
@@ -5287,11 +1529,102 @@
         }
       },
       "scores": {
-        "striking": 74,
+        "striking": 89,
         "can_be_one": 33.5
       },
-      "score": 74,
+      "score": 89,
       "page": "/questions/can-you-leave-a-halfway-house-during-the-day/"
+    },
+    {
+      "query": "what are sober living homes",
+      "variants": [
+        "sober living homes",
+        "what sober living homes"
+      ],
+      "signals": {
+        "words": 5,
+        "question": true,
+        "bing_suggest": true,
+        "google_suggest": true,
+        "neighbour": {
+          "sim": 0.75,
+          "of": "are sober living homes profitable",
+          "why": "top 3 with 1 impressions"
+        }
+      },
+      "scores": {
+        "striking": 45,
+        "can_be_one": 36.3
+      },
+      "score": 45,
+      "page": "/questions/do-sober-living-homes-provide-meals/"
+    },
+    {
+      "query": "how does a halfway house work",
+      "variants": [
+        "good works halfway house",
+        "how does halfway house work",
+        "what is a halfway house and how does it work"
+      ],
+      "signals": {
+        "words": 6,
+        "question": true,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 1,
+          "of": "how does halfway house work",
+          "why": "top 2 with 1 impressions"
+        }
+      },
+      "scores": {
+        "striking": 45,
+        "can_be_one": 45
+      },
+      "score": 45,
+      "page": "/questions/can-halfway-house-residents-work/"
+    },
+    {
+      "query": "how to get sober living",
+      "variants": [
+        "how to start sober living",
+        "what is sober living"
+      ],
+      "signals": {
+        "words": 5,
+        "question": true,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.67,
+          "of": "rbh sober living",
+          "why": "top 3 with 1 impressions"
+        }
+      },
+      "scores": {
+        "striking": 45,
+        "can_be_one": 33.5
+      },
+      "score": 45,
+      "page": "/questions/can-you-leave-a-sober-living-home/"
+    },
+    {
+      "query": "what is a relapse in recovery",
+      "variants": [
+        "how to deal with relapse in recovery"
+      ],
+      "signals": {
+        "words": 6,
+        "question": true,
+        "google_suggest": true,
+        "bing_suggest": true
+      },
+      "scores": {
+        "striking": 45,
+        "can_be_one": 0
+      },
+      "score": 45,
+      "page": "/questions/what-happens-if-you-relapse-in-sober-living/"
     },
     {
       "query": "scholarships for sober living",
@@ -5299,9 +1632,10 @@
       "signals": {
         "words": 4,
         "question": false,
-        "gsc_position": 17.5,
-        "gsc_impressions": 2,
+        "gsc_position": 19,
+        "gsc_impressions": 1,
         "gsc_page": "https://detoxdenver.org/questions/free-sober-living-scholarships-colorado/",
+        "bing_suggest": true,
         "neighbour": {
           "sim": 0.67,
           "of": "rbh sober living",
@@ -5309,62 +1643,44 @@
         }
       },
       "scores": {
-        "striking": 39.1,
+        "striking": 44,
         "can_be_one": 33.5
       },
-      "score": 39.1,
+      "score": 44,
       "page": "/questions/free-sober-living-scholarships-colorado/"
     },
     {
-      "query": "how long can you stay in sober living",
+      "query": "halfway house",
       "variants": [
-        "how long do you stay in sober living",
-        "how long should you stay in sober living"
+        "halfway house meaning",
+        "what is a halfway house"
       ],
       "signals": {
-        "words": 8,
-        "question": true,
+        "words": 2,
+        "question": false,
         "google_suggest": true,
+        "bing_suggest": true,
         "neighbour": {
-          "sim": 0.5,
-          "of": "are sober living homes profitable",
+          "sim": 1,
+          "of": "what is a halfway house",
           "why": "top 3 with 1 impressions"
         }
       },
       "scores": {
         "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 30,
-      "page": "/questions/how-long-do-you-have-to-stay-in-sober-living/"
-    },
-    {
-      "query": "what is a halfway house and how does it work",
-      "variants": [],
-      "signals": {
-        "words": 10,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "bop halfway house",
-          "why": "top 3 with 1 impressions"
-        }
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
+        "can_be_one": 45
       },
       "score": 30,
       "page": "/questions/can-halfway-house-residents-work/"
     },
     {
-      "query": "how to get sober living",
+      "query": "sober living denver",
       "variants": [],
       "signals": {
-        "words": 5,
-        "question": true,
+        "words": 3,
+        "question": false,
         "google_suggest": true,
+        "bing_suggest": true,
         "neighbour": {
           "sim": 0.67,
           "of": "rbh sober living",
@@ -5376,22 +1692,23 @@
         "can_be_one": 33.5
       },
       "score": 30,
-      "page": "/questions/can-you-leave-a-sober-living-home/"
+      "page": "/questions/sober-living-houses-near-me-for-women/"
     },
     {
-      "query": "what is a relapse in recovery",
+      "query": "recovery housing",
       "variants": [],
       "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true
+        "words": 2,
+        "question": false,
+        "google_suggest": true,
+        "bing_suggest": true
       },
       "scores": {
         "striking": 30,
         "can_be_one": 0
       },
       "score": 30,
-      "page": "/questions/what-happens-if-you-relapse-in-sober-living/"
+      "page": "/questions/how-does-transitional-housing-work/"
     },
     {
       "query": "is sober living free",
@@ -5414,30 +1731,8 @@
       "page": "/questions/free-sober-living-scholarships-colorado/"
     },
     {
-      "query": "what sober living homes",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "are sober living homes profitable",
-          "why": "top 3 with 1 impressions"
-        }
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 36.3
-      },
-      "score": 30,
-      "page": "/questions/do-sober-living-homes-provide-meals/"
-    },
-    {
       "query": "what is a sober house",
-      "variants": [
-        "how to start a sober house"
-      ],
+      "variants": [],
       "signals": {
         "words": 5,
         "question": true,
@@ -5445,7 +1740,7 @@
         "neighbour": {
           "sim": 0.5,
           "of": "halfway house",
-          "why": "top 1 with 2 impressions"
+          "why": "top 1 with 3 impressions"
         }
       },
       "scores": {
@@ -5456,69 +1751,15 @@
       "page": "/questions/how-much-does-it-cost-to-live-in-a-sober-house/"
     },
     {
-      "query": "how to pay for sober living",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "rbh sober living",
-          "why": "top 3 with 1 impressions"
-        }
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 33.5
-      },
-      "score": 30,
-      "page": "/questions/who-pays-for-sober-living-homes/"
-    },
-    {
-      "query": "sober houses near me",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "page": "/questions/sober-living-houses-near-me-for-women/"
-    },
-    {
-      "query": "sober houses near me for women",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "sober houses near me",
-          "why": "top 3 with 1 impressions"
-        }
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 25,
-      "page": "/questions/sober-living-houses-near-me-for-women/"
-    },
-    {
-      "query": "sober living near me",
+      "query": "what are sober living houses",
       "variants": [
-        "what is sober living near me"
+        "what is sober living housing",
+        "sober living houses"
       ],
       "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
+        "words": 5,
+        "question": true,
+        "bing_suggest": true,
         "neighbour": {
           "sim": 0.67,
           "of": "rbh sober living",
@@ -5530,7 +1771,27 @@
         "can_be_one": 33.5
       },
       "score": 25,
-      "page": "/questions/sober-living-houses-near-me-for-women/"
+      "page": "/questions/how-many-federal-halfway-houses-are-there/"
+    },
+    {
+      "query": "what are halfway houses for",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": true,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.5,
+          "of": "halfway house",
+          "why": "top 1 with 3 impressions"
+        }
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 27.5
+      },
+      "score": 25,
+      "page": "/questions/how-effective-are-halfway-houses/"
     },
     {
       "query": "sober living denver women",
@@ -5573,52 +1834,27 @@
       "page": "/questions/what-happens-if-you-relapse-in-sober-living/"
     },
     {
-      "query": "steps to recovery homes",
+      "query": "what is a sober home",
       "variants": [],
       "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true
+        "words": 5,
+        "question": true,
+        "bing_suggest": true
       },
       "scores": {
         "striking": 25,
         "can_be_one": 0
       },
       "score": 25,
-      "page": "/questions/do-sober-living-homes-provide-meals/"
+      "page": "/questions/can-you-leave-a-sober-living-home/"
     },
     {
-      "query": "halfway house",
-      "variants": [
-        "halfway house meaning",
-        "what is a halfway house",
-        "how to start halfway house",
-        "what is halfway house"
-      ],
-      "signals": {
-        "words": 2,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 1,
-          "of": "what is a halfway house",
-          "why": "top 3 with 1 impressions"
-        }
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 45
-      },
-      "score": 15,
-      "page": "/questions/can-halfway-house-residents-work/"
-    },
-    {
-      "query": "sober living denver",
+      "query": "cost of sober living",
       "variants": [],
       "signals": {
-        "words": 3,
+        "words": 4,
         "question": false,
-        "google_suggest": true,
+        "bing_suggest": true,
         "neighbour": {
           "sim": 0.67,
           "of": "rbh sober living",
@@ -5626,28 +1862,168 @@
         }
       },
       "scores": {
-        "striking": 15,
+        "striking": 20,
         "can_be_one": 33.5
       },
-      "score": 15,
+      "score": 20,
+      "page": "/questions/how-much-does-it-cost-to-live-in-a-sober-house/"
+    },
+    {
+      "query": "sober living vs recovery house",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.5,
+          "of": "are sober living homes profitable",
+          "why": "top 3 with 1 impressions"
+        }
+      },
+      "scores": {
+        "striking": 20,
+        "can_be_one": 27.5
+      },
+      "score": 20,
+      "page": "/questions/what-is-a-sober-living-house/"
+    },
+    {
+      "query": "sober houses near me",
+      "variants": [
+        "sober housing near me"
+      ],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "bing_suggest": true
+      },
+      "scores": {
+        "striking": 20,
+        "can_be_one": 0
+      },
+      "score": 20,
       "page": "/questions/sober-living-houses-near-me-for-women/"
     },
     {
-      "query": "recovery housing",
-      "variants": [
-        "what is recovery housing"
-      ],
+      "query": "sober living houses near me",
+      "variants": [],
       "signals": {
-        "words": 2,
+        "words": 5,
         "question": false,
-        "google_suggest": true
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.5,
+          "of": "are sober living homes profitable",
+          "why": "top 3 with 1 impressions"
+        }
       },
       "scores": {
-        "striking": 15,
-        "can_be_one": 0
+        "striking": 20,
+        "can_be_one": 27.5
       },
-      "score": 15,
-      "page": "/questions/how-does-transitional-housing-work/"
+      "score": 20,
+      "page": "/questions/sober-living-houses-near-me-for-women/"
+    },
+    {
+      "query": "sober houses for women near me",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.5,
+          "of": "womens transitional housing",
+          "why": "top 2 with 1 impressions"
+        }
+      },
+      "scores": {
+        "striking": 20,
+        "can_be_one": 27.5
+      },
+      "score": 20,
+      "page": "/questions/sober-living-houses-near-me-for-women/"
+    },
+    {
+      "query": "sober living sober tips",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.67,
+          "of": "rbh sober living",
+          "why": "top 3 with 1 impressions"
+        }
+      },
+      "scores": {
+        "striking": 20,
+        "can_be_one": 33.5
+      },
+      "score": 20,
+      "page": "/questions/can-you-leave-a-sober-living-home/"
+    },
+    {
+      "query": "sober living near me",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.67,
+          "of": "rbh sober living",
+          "why": "top 3 with 1 impressions"
+        }
+      },
+      "scores": {
+        "striking": 20,
+        "can_be_one": 33.5
+      },
+      "score": 20,
+      "page": "/questions/sober-living-houses-near-me-for-women/"
+    },
+    {
+      "query": "sober living recovery homes",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.75,
+          "of": "are sober living homes profitable",
+          "why": "top 3 with 1 impressions"
+        }
+      },
+      "scores": {
+        "striking": 20,
+        "can_be_one": 36.3
+      },
+      "score": 20,
+      "page": "/questions/do-sober-living-homes-provide-meals/"
+    },
+    {
+      "query": "sober living in colorado",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.67,
+          "of": "rbh sober living",
+          "why": "top 3 with 1 impressions"
+        }
+      },
+      "scores": {
+        "striking": 20,
+        "can_be_one": 33.5
+      },
+      "score": 20,
+      "page": "/questions/free-sober-living-scholarships-colorado/"
     }
   ]
 }

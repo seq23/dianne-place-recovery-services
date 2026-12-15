@@ -1,24 +1,4 @@
 {
-  "last_check": "2026-12-08",
-  "history": [],
-  "zero_published": {
-    "since": "2026-12-13T04:45:10.337Z",
-    "runs": 2,
-    "last_at": "2026-12-14T03:53:58.107Z",
-    "quota": 1,
-    "drop_reasons": {
-      "b2 meta description is 87 chars": 1,
-      "facts: needs at least 2 distinct sources whose URLs answered 200": 8
-    },
-    "reasons": [
-      {
-        "reason": "facts: needs at least 2 distinct sources whose URLs answered 200",
-        "count": 8
-      },
-      {
-        "reason": "b2 meta description is 87 chars",
-        "count": 1
-      }
-    ]
-  }
+  "last_check": "2026-12-15",
+  "history": []
 }

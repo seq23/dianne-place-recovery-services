@@ -1,16 +1,16 @@
 {
   "schema": "search-loop-week-v1",
-  "week": "2026-W50",
+  "week": "2026-W51",
   "site": "detoxdenver.org",
-  "generated_at": "2026-12-14T03:53:58.107Z",
+  "generated_at": "2026-12-15T10:12:30.405Z",
   "state": "slow",
-  "published": 1,
-  "indexed": 16,
+  "published": 4,
+  "indexed": 19,
   "pace": 3,
   "ai_visitors": 0,
-  "ai_bot_hits": 73,
+  "ai_bot_hits": 60,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
-  "wins": 0,
+  "wins": 3,
   "undone": 0,
   "merged": 0,
   "held_by_cap": 8,
@@ -20,21 +20,48 @@
       "strengthen": "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/",
       "matched_by": "same wording",
       "at": "2026-12-13"
+    },
+    {
+      "query": "transitional housing what is transitional housing transitional housing for recovering addicts transitional housing programs",
+      "strengthen": "https://detoxdenver.org/questions/how-does-transitional-housing-work/",
+      "matched_by": "high token overlap (0.80 >= 0.5)",
+      "at": "2026-12-15"
+    },
+    {
+      "query": "sober living homes near me",
+      "strengthen": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-15"
+    },
+    {
+      "query": "sober living programs new hampshire",
+      "strengthen": "https://detoxdenver.org/questions/free-sober-living-scholarships-colorado/",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-15"
+    },
+    {
+      "query": "womens transitional housing near me",
+      "strengthen": "https://detoxdenver.org/questions/sober-living-houses-near-me-for-women/",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-15"
     }
   ],
   "cap": {
-    "max_live_pages": 21,
-    "live": 20,
+    "max_live_pages": 24,
+    "live": 23,
     "room": 1,
-    "why": "up from 19 to 21: Google impressions 806 in the last 28 days beat 42 in the 28 before"
+    "why": "up from 21 to 24: Google impressions 935 in the last 28 days beat 156 in the 28 before"
   },
   "notes": [
     "site config lowers the mode to slow",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
-    "BUILD distinct gate: 1 search(es) had the same intent as an existing page and became strengthen briefs, not new pages (pages.json \"redirected\")",
-    "BUILD published 0 of quota 1: 4 draft(s) failed the gate and were dropped; 0 got no answer from the free model and stay queued",
-    "CHECK runs weekly in mode=slow; last ran 2026-12-08",
-    "NAMED STOP [ZERO_PUBLISHED] detoxdenver.org: 0 of quota 1 published, run 2 in a row since 2026-12-13; top drop reasons: \"facts: needs at least 2 distinct sources whose URLs answered 200\" x8, \"b2 meta description is 87 chars\" x1. Fix the top reason (the site config or the engine); the ledger of this run is committed and the next run retries."
+    "cap: up from 21 to 24: Google impressions 935 in the last 28 days beat 156 in the 28 before",
+    "BUILD distinct gate: 4 search(es) had the same intent as an existing page and became strengthen briefs, not new pages (pages.json \"redirected\")",
+    "BUILD gate notes (not blocking): 1 published page(s) are outside a length or style aim; each is listed under gate_notes in pages.json",
+    "IndexNow: 3 new page(s) not live yet; submitted when they answer 200",
+    "NAMED NOTE [REFRESH_NOTHING_CHANGED] 12 page(s) due, 1 checked, 0 changed",
+    "CHECK learning: can-be-#1 weight \"unanswered\" 30 -> 27 (0% of 5 can-be-#1 pages picked on it reached the top 3)",
+    "CHECK learning: can-be-#1 weight \"weak_top10\" 36 -> 32.4 (0% of 8 can-be-#1 pages picked on it reached the top 3)"
   ],
   "lanes": {
     "ratio": {
@@ -42,8 +69,8 @@
       "striking": 1
     },
     "can_be_one": {
-      "pages": 9,
-      "measured": 5,
+      "pages": 12,
+      "measured": 8,
       "top3": 0,
       "hit_rate": 0
     },
@@ -55,8 +82,8 @@
     },
     "weights": {
       "neighbour": 35,
-      "unanswered": 30,
-      "weak_top10": 36,
+      "unanswered": 27,
+      "weak_top10": 32.4,
       "demand": 10
     },
     "weight_changes": [
@@ -66,6 +93,20 @@
         "from": 40,
         "to": 36,
         "why": "0% of 5 can-be-#1 pages picked on it reached the top 3"
+      },
+      {
+        "week": "2026-W51",
+        "signal": "unanswered",
+        "from": 30,
+        "to": 27,
+        "why": "0% of 5 can-be-#1 pages picked on it reached the top 3"
+      },
+      {
+        "week": "2026-W51",
+        "signal": "weak_top10",
+        "from": 36,
+        "to": 32.4,
+        "why": "0% of 8 can-be-#1 pages picked on it reached the top 3"
       }
     ],
     "competition": "ok: 15 top-10 read(s) via brave"
@@ -78,30 +119,14 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 7
+    "could_not_tell": 6
   },
   "comparison": {
     "pulled": "ok: 0 row(s)",
     "candidates": 0,
-    "confirmed": "not read: free-model screen (every $0 lane of kind 4 is out — gemini_free:gemini-3.1-flash-lite: timed out after 90s (skipped this run); gemini_free:gemini-3.8-flash: request refused (HTTP 400) (skipped this run) (gemini_free:gemini-3.6-flash:http_429, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty, all::backoff 5s, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty); nothing was generated and no paid model was tried); no comparison priority this run",
+    "confirmed": 0,
     "queued": []
   },
-  "zero_published": {
-    "runs": 2,
-    "since": "2026-12-13T04:45:10.337Z",
-    "quota": 1,
-    "reasons": [
-      {
-        "reason": "facts: needs at least 2 distinct sources whose URLs answered 200",
-        "count": 8
-      },
-      {
-        "reason": "b2 meta description is 87 chars",
-        "count": 1
-      }
-    ],
-    "red": true
-  },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/49208464749"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/49515933520"
 }

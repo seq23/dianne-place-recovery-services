@@ -1,8 +1,8 @@
 {
   "schema": "search-loop-discovery-v1",
   "site": "detoxdenver.org",
-  "week": "2026-W50",
-  "generated_at": "2026-12-08T02:24:11.458Z",
+  "week": "2026-W51",
+  "generated_at": "2026-12-15T10:12:30.405Z",
   "paid_calls": 0,
   "cost_usd": 0,
   "hosts": {
@@ -19,15 +19,15 @@
       "cost_usd": 0
     },
     "suggestqueries.google.com": {
-      "calls": 77,
-      "ok": 77,
+      "calls": 40,
+      "ok": 40,
       "failed": 0,
       "cost_usd": 0
     },
     "api.bing.com": {
-      "calls": 3,
-      "ok": 0,
-      "failed": 3,
+      "calls": 40,
+      "ok": 40,
+      "failed": 0,
       "cost_usd": 0
     },
     "api.search.brave.com": {
@@ -38,31 +38,31 @@
     }
   },
   "sources": {
-    "search_console": "ok: 83 rows",
+    "search_console": "ok: 79 rows",
     "comparison_pull": "ok: 0 row(s)",
     "bing_webmaster": "ok: 0 rows",
-    "easy_wins": "ok: 18 easy win(s) in Search Console",
+    "easy_wins": "ok: 22 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
-    "api.bing.com": "not read: unavailable after 3 failures (last http 204)",
-    "relevance_screen": "not read: every $0 lane of kind 4 is out — gemini_free:gemini-3.1-flash-lite: timed out after 90s (skipped this run); gemini_free:gemini-3.8-flash: request refused (HTTP 400) (skipped this run) (gemini_free:gemini-3.6-flash:http_429, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty, all::backoff 5s, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty); nothing was generated and no paid model was tried (lexical floor only)",
+    "api.bing.com": "ok",
+    "relevance_screen": "ok: kept 47 of 150 (free model)",
     "top10": "ok: 15 top-10 read(s) via brave"
   },
   "seeds": {
-    "planned": 200,
-    "asked": 77,
+    "planned": 215,
+    "asked": 40,
     "topics": 12,
     "topics_asked": 12,
     "priority_topics": 0,
     "priority_targets": 0
   },
   "notes": [
-    "autocomplete stopped at its budget of 80 calls (77 of 200 planned questions asked)"
+    "autocomplete stopped at its budget of 80 calls (40 of 215 planned questions asked)"
   ],
   "competition": "ok: 15 top-10 read(s) via brave",
   "comparison": {
     "pulled": "ok: 0 row(s)",
     "candidates": 0,
-    "confirmed": "not read: free-model screen (every $0 lane of kind 4 is out — gemini_free:gemini-3.1-flash-lite: timed out after 90s (skipped this run); gemini_free:gemini-3.8-flash: request refused (HTTP 400) (skipped this run) (gemini_free:gemini-3.6-flash:http_429, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty, all::backoff 5s, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty); nothing was generated and no paid model was tried); no comparison priority this run",
+    "confirmed": 0,
     "queued": []
   },
   "lanes": {
@@ -70,19 +70,19 @@
       "can_be_one": 2,
       "striking": 1
     },
-    "can_be_one": 125,
-    "striking": 79,
+    "can_be_one": 30,
+    "striking": 17,
     "weights": {
       "neighbour": 35,
       "unanswered": 30,
-      "weak_top10": 40,
+      "weak_top10": 36,
       "demand": 10
     }
   },
   "counts": {
-    "candidates": 246,
-    "targets": 204,
-    "strengthen_candidates": 19,
+    "candidates": 539,
+    "targets": 47,
+    "strengthen_candidates": 25,
     "dropped_shared_audience": 0
   }
 }

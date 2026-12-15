@@ -1,0 +1,87 @@
+{
+  "h1": "Understanding Sober Living Rules and Regulations",
+  "title_lead": "Sober Living Rules",
+  "meta_description": "Learn how sober living rules provide structure for recovery. Discover how these guidelines support your transition to independent, substance-free living.",
+  "direct_answer": "Sober living is a structured, substance-free residence designed to support individuals in early recovery. While rules vary by location, they generally focus on maintaining a safe, alcohol-free, and drug-free environment. These regulations help residents build healthy daily habits, foster accountability, and strengthen their commitment to a stable, independent life.",
+  "sections": [
+    {
+      "heading": "Why do sober living homes have rules?",
+      "paragraphs": [
+        "Recovery is a process that benefits from consistency and a supportive environment. Rules in a sober living home are not meant to restrict your freedom, but to create a predictable space where you can focus on your goals. When everyone in a home follows the same set of expectations, it builds trust and safety for the entire community. These guidelines often cover daily chores, quiet hours, and expectations for participation in house meetings.",
+        "Living in a structured environment helps you practice the skills needed for long-term stability. By following a routine, you learn how to manage your time and responsibilities without the stress of external triggers. This structure serves as a bridge between a highly supervised treatment setting and living on your own. It allows you to build a foundation of habits that support your well-being every single day. You can learn more about the purpose of these homes at https://detoxdenver.org/what-is-a-sober-living-house/."
+      ],
+      "bullets": [
+        "Maintaining a substance-free living space",
+        "Participating in regular house meetings",
+        "Contributing to shared household chores",
+        "Respecting established quiet hours"
+      ]
+    },
+    {
+      "heading": "How do rules support your daily life?",
+      "paragraphs": [
+        "Consistency is a key part of the recovery journey. When you know what to expect from your living situation, you can put more energy into your personal growth. Rules regarding visitors, curfews, and house chores create a rhythm that helps you stay grounded. These expectations are designed to keep the home a neutral, safe space where you can focus on your health and your next steps.",
+        "Having clear boundaries helps you navigate your daily responsibilities. Whether you are working, attending school, or focusing on personal development, a structured home provides a reliable place to return to each evening. This stability is helpful for anyone navigating the early stages of recovery. If you are wondering about your daily schedule, you can read more at https://detoxdenver.org/can-you-work-while-in-sober-living/."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What if you need to leave?",
+      "paragraphs": [
+        "Sober living is a voluntary choice. You are there because you want to build a stable life in a supportive community. While there are rules to follow while you reside in the home, you always have the right to discuss your living arrangements. It is important to understand the expectations of a house before you move in, as this helps ensure the environment is a good fit for your specific needs.",
+        "If you find that your needs have changed, you can talk to the house management about your transition. Clear communication is a vital part of the recovery process. You can find more information about the nature of these stays at https://detoxdenver.org/can-you-leave-a-sober-living-home/."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Building a path forward",
+      "paragraphs": [
+        "Dianne's Place provides recovery housing that focuses on structure and a substance-free environment. We offer referral support for families and treatment providers to help you find the right fit for your situation. Our goal is to provide a calm, dignified space where you can focus on your recovery without the distractions of the outside world. We offer plain-language recovery resources to help you understand your options and feel confident in your choices.",
+        "Recovery is a personal journey, and having the right support system makes a difference. We are here to help you navigate the transition to independent living with clarity and purpose. If you have questions about our approach or how our structure can support your goals, please reach out to us. Contact Dianne's Place about availability and fit."
+      ],
+      "bullets": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are sober living homes the same as treatment centers?",
+      "a": "No, they are different. Sober living homes are not medical facilities, detox centers, or clinical treatment programs. Instead, they provide residential environments focused on structure and peer support. You should look elsewhere if you need professional medical care or clinical therapy services, as those are not offered in these homes."
+    },
+    {
+      "q": "Can I have visitors in a sober living home?",
+      "a": "Most sober living homes have specific policies about visitors to protect the safety and privacy of all residents. You will learn about these rules during the intake process. It is important to discuss these guidelines before you move in so that you fully understand what is expected of your guests."
+    },
+    {
+      "q": "What happens if I break a house rule?",
+      "a": "Rules are in place to keep the home safe for everyone. If a rule is broken, house management will typically address it through a pre-established process. This is intended to maintain the integrity of the living environment and support the recovery of all residents."
+    },
+    {
+      "q": "Who can help me find a sober living home?",
+      "a": "Families, treatment providers, and individuals can contact recovery residences directly. You may also consult with local behavioral health agencies to get guidance. Another option is to search through national directories. These resources help you find programs that align with your specific needs and your personal goals for long-term recovery."
+    }
+  ],
+  "facts_heading": "Helpful information for your transition",
+  "facts": [
+    {
+      "claim": "Recovery residences provide alcohol- and drug-free living environments that promote recovery through peer support and community living.",
+      "source_url": "https://narronline.org/glossary/about-narr/",
+      "source_name": "National Alliance for Recovery Residences",
+      "verified": true,
+      "checked_status": 200
+    },
+    {
+      "claim": "Effective recovery support includes access to stable housing, which is a key component of a successful, long-term recovery plan.",
+      "source_url": "https://nida.nih.gov/research-topics/recovery",
+      "source_name": "National Institute on Drug Abuse",
+      "verified": false,
+      "checked_status": 202
+    },
+    {
+      "claim": "If you or a loved one are in immediate danger, call 911 or visit the nearest emergency room.",
+      "source_url": "https://988lifeline.org/",
+      "source_name": "988 Lifeline",
+      "verified": true,
+      "checked_status": 200
+    }
+  ]
+}
