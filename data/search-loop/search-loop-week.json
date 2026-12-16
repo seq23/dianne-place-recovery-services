@@ -2,7 +2,7 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W51",
   "site": "detoxdenver.org",
-  "generated_at": "2026-12-16T06:01:49.334Z",
+  "generated_at": "2026-12-16T21:18:29.120Z",
   "state": "slow",
   "published": 4,
   "indexed": 19,
@@ -13,7 +13,7 @@
   "wins": 3,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 8,
+  "held_by_cap": 10,
   "redirected": [
     {
       "query": "how many federal halfway houses are there in the us",
@@ -80,8 +80,6 @@
     "site config lowers the mode to slow",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
     "BUILD held by the cap: 24 live engine page(s), cap 24 (up from 21 to 24: Google impressions 935 in the last 28 days beat 156 in the 28 before); 2 more page(s) today would have gone over it, those searches stay queued",
-    "BUILD distinct gate: 4 search(es) had the same intent as an existing page and became strengthen briefs, not new pages (pages.json \"redirected\")",
-    "BUILD gate notes (not blocking): 1 published page(s) are outside a length or style aim; each is listed under gate_notes in pages.json",
     "CHECK runs weekly in mode=slow; last ran 2026-12-15"
   ],
   "lanes": {
@@ -140,7 +138,7 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 6
+    "could_not_tell": 7
   },
   "comparison": {
     "pulled": "ok: 0 row(s)",
@@ -149,5 +147,5 @@
     "queued": []
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/49731240872"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/49907047365"
 }
