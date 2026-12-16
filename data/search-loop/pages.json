@@ -1526,7 +1526,11 @@
       "extra_queries": [
         "what is sober living homes",
         "are sober living homes coed",
-        "sober living homes near me"
+        "sober living homes near me",
+        "are sober living homes free",
+        "sober living homes for individuals",
+        "sober living homes cost",
+        "private sober living homes"
       ],
       "indexnow_at": "2026-11-10",
       "inspected_at": "2026-11-25",
@@ -2642,7 +2646,8 @@
       "checks": {},
       "gate_notes": [
         "b5 FAQ answer is 37 words (aim 40-60): \"What if I am in a crisis?\""
-      ]
+      ],
+      "indexnow_at": "2026-12-16"
     },
     {
       "slug": "sober-living-rules-and-regulations-california",
@@ -2704,7 +2709,8 @@
           "after_hash": "ff06bbdf4db876b7e6ed30f6e3fa86e8508b35b35b7f4badd61e2751f96b1d74"
         }
       ],
-      "checks": {}
+      "checks": {},
+      "indexnow_at": "2026-12-16"
     },
     {
       "slug": "sober-living-homes-that-accept-insurance",
@@ -2764,7 +2770,78 @@
           "after_hash": "e9c5362bf0dc47465feb0942050fdead987e1a0efdc1a725bf362aea60eeaab5"
         }
       ],
-      "checks": {}
+      "checks": {},
+      "indexnow_at": "2026-12-16"
+    },
+    {
+      "slug": "womens-transitional-housing-programs",
+      "query": "womens transitional housing programs",
+      "lane": "can_be_one",
+      "score": 36.3,
+      "scores": {
+        "striking": 40,
+        "can_be_one": 36.3
+      },
+      "reasons": [
+        "easy-win neighbour of \"womens transitional housing\" (top 2 with 1 impressions)",
+        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 2 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "neighbour": {
+          "sim": 0.75,
+          "of": "womens transitional housing",
+          "why": "top 2 with 1 impressions"
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 2
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 2 answer the exact question"
+          ]
+        }
+      },
+      "rel": "public/questions/womens-transitional-housing-programs/index.html",
+      "route": "/questions/womens-transitional-housing-programs/",
+      "url": "https://detoxdenver.org/questions/womens-transitional-housing-programs/",
+      "published_at": "2026-12-16",
+      "status": "live",
+      "hash": "3d069bcbc0b666c1902a44901f2af52c5db3f7f3dcef16cb411da69f94b05fa5",
+      "model": "free-route",
+      "facts": [
+        "https://988lifeline.org/",
+        "https://narronline.org/glossary/about-narr/"
+      ],
+      "linked_from": [
+        {
+          "rel": "public/questions/how-does-transitional-housing-work/index.html",
+          "route": "/questions/how-does-transitional-housing-work/",
+          "before_hash": "4b702859e700053f896faf0b02e3c12ed77aa197e1bdf30e6d751ab26f44fc91",
+          "after_hash": "8c58f944526dd2807f50a8610c67072fb3f081061f22dbae6247fd78384857c9"
+        },
+        {
+          "rel": "public/questions/how-long-can-you-stay-in-transitional-housing/index.html",
+          "route": "/questions/how-long-can-you-stay-in-transitional-housing/",
+          "before_hash": "bd5b3d52f85d13c54b8369b0e77bbf0970ca5bac6cf5b6462b0a45d99a248ea0",
+          "after_hash": "9a48d80e12d3c1535722432f520932ab9626fbb4a820d4cbecbb81db49443bd3"
+        }
+      ],
+      "checks": {},
+      "gate_notes": [
+        "b5 FAQ answer is 35 words (aim 40-60): \"What should I do if I am in immediate danger?\""
+      ]
     }
   ],
   "dropped": [
@@ -3276,6 +3353,14 @@
     {
       "query": "substance abuse transitional housing program",
       "at": "2026-12-15",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://nida.nih.gov/research-topics/recovery (HTTP 202)"
+      ]
+    },
+    {
+      "query": "sober living homes near me within 5 mi",
+      "at": "2026-12-16",
       "gate": 2,
       "reason": [
         "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://nida.nih.gov/research-topics/recovery (HTTP 202)"
@@ -3871,6 +3956,46 @@
       "kind": "engine",
       "matched_by": "high token overlap (0.50 >= 0.5)",
       "matched_text": "sober living houses near me for women",
+      "stage": "search"
+    },
+    {
+      "query": "are sober living homes free",
+      "at": "2026-12-16",
+      "url": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "route": "/questions/do-sober-living-homes-provide-meals/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "matched_text": "do sober living homes provide meals",
+      "stage": "search"
+    },
+    {
+      "query": "sober living homes for individuals",
+      "at": "2026-12-16",
+      "url": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "route": "/questions/do-sober-living-homes-provide-meals/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "matched_text": "do sober living homes provide meals",
+      "stage": "search"
+    },
+    {
+      "query": "sober living homes cost",
+      "at": "2026-12-16",
+      "url": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "route": "/questions/do-sober-living-homes-provide-meals/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "matched_text": "do sober living homes provide meals",
+      "stage": "search"
+    },
+    {
+      "query": "private sober living homes",
+      "at": "2026-12-16",
+      "url": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "route": "/questions/do-sober-living-homes-provide-meals/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "matched_text": "do sober living homes provide meals",
       "stage": "search"
     }
   ]

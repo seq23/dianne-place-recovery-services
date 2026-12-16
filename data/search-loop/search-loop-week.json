@@ -2,13 +2,13 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W51",
   "site": "detoxdenver.org",
-  "generated_at": "2026-12-15T10:12:30.405Z",
+  "generated_at": "2026-12-16T06:01:49.334Z",
   "state": "slow",
   "published": 4,
   "indexed": 19,
   "pace": 3,
   "ai_visitors": 0,
-  "ai_bot_hits": 60,
+  "ai_bot_hits": 57,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 3,
   "undone": 0,
@@ -44,24 +44,45 @@
       "strengthen": "https://detoxdenver.org/questions/sober-living-houses-near-me-for-women/",
       "matched_by": "high token overlap (0.50 >= 0.5)",
       "at": "2026-12-15"
+    },
+    {
+      "query": "are sober living homes free",
+      "strengthen": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-16"
+    },
+    {
+      "query": "sober living homes for individuals",
+      "strengthen": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-16"
+    },
+    {
+      "query": "sober living homes cost",
+      "strengthen": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-16"
+    },
+    {
+      "query": "private sober living homes",
+      "strengthen": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-16"
     }
   ],
   "cap": {
     "max_live_pages": 24,
-    "live": 23,
-    "room": 1,
+    "live": 24,
+    "room": 0,
     "why": "up from 21 to 24: Google impressions 935 in the last 28 days beat 156 in the 28 before"
   },
   "notes": [
     "site config lowers the mode to slow",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
-    "cap: up from 21 to 24: Google impressions 935 in the last 28 days beat 156 in the 28 before",
+    "BUILD held by the cap: 24 live engine page(s), cap 24 (up from 21 to 24: Google impressions 935 in the last 28 days beat 156 in the 28 before); 2 more page(s) today would have gone over it, those searches stay queued",
     "BUILD distinct gate: 4 search(es) had the same intent as an existing page and became strengthen briefs, not new pages (pages.json \"redirected\")",
     "BUILD gate notes (not blocking): 1 published page(s) are outside a length or style aim; each is listed under gate_notes in pages.json",
-    "IndexNow: 3 new page(s) not live yet; submitted when they answer 200",
-    "NAMED NOTE [REFRESH_NOTHING_CHANGED] 12 page(s) due, 1 checked, 0 changed",
-    "CHECK learning: can-be-#1 weight \"unanswered\" 30 -> 27 (0% of 5 can-be-#1 pages picked on it reached the top 3)",
-    "CHECK learning: can-be-#1 weight \"weak_top10\" 36 -> 32.4 (0% of 8 can-be-#1 pages picked on it reached the top 3)"
+    "CHECK runs weekly in mode=slow; last ran 2026-12-15"
   ],
   "lanes": {
     "ratio": {
@@ -69,7 +90,7 @@
       "striking": 1
     },
     "can_be_one": {
-      "pages": 12,
+      "pages": 13,
       "measured": 8,
       "top3": 0,
       "hit_rate": 0
@@ -128,5 +149,5 @@
     "queued": []
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/49515933520"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/49731240872"
 }

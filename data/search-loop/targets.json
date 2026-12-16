@@ -1474,6 +1474,42 @@
   ],
   "strengthen": [
     {
+      "query": "private sober living homes",
+      "page": "/questions/do-sober-living-homes-provide-meals/",
+      "url": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "score": 36.3,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-16"
+    },
+    {
+      "query": "sober living homes cost",
+      "page": "/questions/do-sober-living-homes-provide-meals/",
+      "url": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "score": 36.3,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-16"
+    },
+    {
+      "query": "sober living homes for individuals",
+      "page": "/questions/do-sober-living-homes-provide-meals/",
+      "url": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "score": 36.3,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-16"
+    },
+    {
+      "query": "are sober living homes free",
+      "page": "/questions/do-sober-living-homes-provide-meals/",
+      "url": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
+      "score": 36.3,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.50 >= 0.5)",
+      "at": "2026-12-16"
+    },
+    {
       "query": "womens transitional housing near me",
       "page": "/questions/sober-living-houses-near-me-for-women/",
       "url": "https://detoxdenver.org/questions/sober-living-houses-near-me-for-women/",
