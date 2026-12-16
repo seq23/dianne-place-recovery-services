@@ -1,26 +1,26 @@
 {
   "schema": "gsc-truth-v1",
   "property": "sc-domain:detoxdenver.org",
-  "start_date": "2026-11-13",
-  "end_date": "2026-12-10",
-  "collected_at": "2026-12-12T14:55:57.458Z",
+  "start_date": "2026-11-17",
+  "end_date": "2026-12-14",
+  "collected_at": "2026-12-16T06:00:27.537Z",
   "totals": {
-    "clicks": 5,
-    "impressions": 940,
-    "ctr": 0.005319148936170213,
-    "position": 9.685106382978724
+    "clicks": 4,
+    "impressions": 926,
+    "ctr": 0.004319654427645789,
+    "position": 10.390928725701944
   },
-  "queries_in_window": 64,
-  "queries_known": 84,
+  "queries_in_window": 67,
+  "queries_known": 97,
   "query_history": [
     {
       "query": "can you leave a halfway house during the day",
       "first_seen": "2026-11-14",
       "max_impressions_28d": 58,
       "best_position": 9.142857142857142,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
-      "impressions_28d": 58,
+      "impressions_28d": 55,
       "clicks_28d": 0,
       "pages": [
         "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
@@ -31,14 +31,15 @@
     {
       "query": "can you leave a halfway house",
       "first_seen": "2026-11-17",
-      "max_impressions_28d": 36,
+      "max_impressions_28d": 37,
       "best_position": 4.4,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
-      "impressions_28d": 36,
+      "impressions_28d": 37,
       "clicks_28d": 1,
       "pages": [
         "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
+        "https://detoxdenver.org/questions/can-you-leave-half-your-house-to-someone-else/",
         "https://detoxdenver.org/questions/what-happens-if-you-leave-a-halfway-house/"
       ]
     },
@@ -46,10 +47,10 @@
       "query": "do sober living homes provide meals",
       "first_seen": "2026-11-12",
       "max_impressions_28d": 14,
-      "best_position": 3.4285714285714284,
-      "last_seen": "2026-12-12",
+      "best_position": 3.4166666666666665,
+      "last_seen": "2026-12-16",
       "in_window": true,
-      "impressions_28d": 14,
+      "impressions_28d": 12,
       "clicks_28d": 1,
       "pages": [
         "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/"
@@ -60,13 +61,12 @@
       "first_seen": "2026-11-08",
       "max_impressions_28d": 14,
       "best_position": 2.75,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
-      "impressions_28d": 13,
+      "impressions_28d": 12,
       "clicks_28d": 0,
       "pages": [
-        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
-        "https://detoxdenver.org/questions/what-exactly-is-a-halfway-house/"
+        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/"
       ]
     },
     {
@@ -75,7 +75,7 @@
       "max_impressions_28d": 13,
       "best_position": 84.2,
       "last_seen": "2026-12-12",
-      "in_window": true,
+      "in_window": false,
       "impressions_28d": 5,
       "clicks_28d": 0,
       "pages": [
@@ -88,7 +88,7 @@
       "max_impressions_28d": 12,
       "best_position": 7.666666666666667,
       "last_seen": "2026-12-12",
-      "in_window": true,
+      "in_window": false,
       "impressions_28d": 3,
       "clicks_28d": 0,
       "pages": [
@@ -100,7 +100,7 @@
       "first_seen": "2026-12-12",
       "max_impressions_28d": 10,
       "best_position": 56,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 10,
       "clicks_28d": 0,
@@ -115,7 +115,7 @@
       "first_seen": "2026-12-12",
       "max_impressions_28d": 6,
       "best_position": 64.66666666666666,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 6,
       "clicks_28d": 0,
@@ -128,7 +128,7 @@
       "first_seen": "2026-11-20",
       "max_impressions_28d": 6,
       "best_position": 7,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 6,
       "clicks_28d": 0,
@@ -142,7 +142,7 @@
       "first_seen": "2026-11-22",
       "max_impressions_28d": 6,
       "best_position": 1,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 6,
       "clicks_28d": 0,
@@ -155,7 +155,7 @@
       "first_seen": "2026-11-08",
       "max_impressions_28d": 5,
       "best_position": 76,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 3,
       "clicks_28d": 0,
@@ -164,13 +164,26 @@
       ]
     },
     {
+      "query": "list of federal halfway houses",
+      "first_seen": "2026-12-16",
+      "max_impressions_28d": 4,
+      "best_position": 59.5,
+      "last_seen": "2026-12-16",
+      "in_window": true,
+      "impressions_28d": 4,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/"
+      ]
+    },
+    {
       "query": "sober living house rules",
       "first_seen": "2026-11-17",
       "max_impressions_28d": 4,
       "best_position": 58,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
-      "impressions_28d": 4,
+      "impressions_28d": 3,
       "clicks_28d": 0,
       "pages": [
         "https://detoxdenver.org/questions/sober-living-rules-and-regulations/"
@@ -181,7 +194,7 @@
       "first_seen": "2026-12-02",
       "max_impressions_28d": 4,
       "best_position": 8.5,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 4,
       "clicks_28d": 0,
@@ -208,7 +221,7 @@
       "first_seen": "2026-12-08",
       "max_impressions_28d": 3,
       "best_position": 8.333333333333332,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 3,
       "clicks_28d": 0,
@@ -217,11 +230,63 @@
       ]
     },
     {
+      "query": "federal halfway house denver",
+      "first_seen": "2026-12-16",
+      "max_impressions_28d": 3,
+      "best_position": 9.333333333333334,
+      "last_seen": "2026-12-16",
+      "in_window": true,
+      "impressions_28d": 3,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/"
+      ]
+    },
+    {
+      "query": "federal halfway house locations",
+      "first_seen": "2026-12-16",
+      "max_impressions_28d": 3,
+      "best_position": 56.333333333333336,
+      "last_seen": "2026-12-16",
+      "in_window": true,
+      "impressions_28d": 3,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/"
+      ]
+    },
+    {
+      "query": "federal halfway house locator",
+      "first_seen": "2026-12-16",
+      "max_impressions_28d": 3,
+      "best_position": 72.66666666666667,
+      "last_seen": "2026-12-16",
+      "in_window": true,
+      "impressions_28d": 3,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/"
+      ]
+    },
+    {
+      "query": "halfway house",
+      "first_seen": "2026-12-02",
+      "max_impressions_28d": 3,
+      "best_position": 1,
+      "last_seen": "2026-12-16",
+      "in_window": true,
+      "impressions_28d": 3,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/"
+      ]
+    },
+    {
       "query": "halfway house can you leave",
       "first_seen": "2026-12-02",
       "max_impressions_28d": 3,
       "best_position": 5.5,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 3,
       "clicks_28d": 0,
@@ -234,7 +299,7 @@
       "first_seen": "2026-12-08",
       "max_impressions_28d": 3,
       "best_position": 83,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 3,
       "clicks_28d": 0,
@@ -260,7 +325,7 @@
       "first_seen": "2026-12-08",
       "max_impressions_28d": 3,
       "best_position": 55.333333333333336,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 3,
       "clicks_28d": 0,
@@ -274,11 +339,24 @@
       "max_impressions_28d": 3,
       "best_position": 26,
       "last_seen": "2026-12-12",
-      "in_window": true,
+      "in_window": false,
       "impressions_28d": 1,
       "clicks_28d": 0,
       "pages": [
         "https://detoxdenver.org/questions/how-does-transitional-housing-work/"
+      ]
+    },
+    {
+      "query": "federal halfway house",
+      "first_seen": "2026-12-16",
+      "max_impressions_28d": 2,
+      "best_position": 40,
+      "last_seen": "2026-12-16",
+      "in_window": true,
+      "impressions_28d": 2,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/"
       ]
     },
     {
@@ -296,16 +374,16 @@
       ]
     },
     {
-      "query": "halfway house",
-      "first_seen": "2026-12-02",
+      "query": "halfway house for federal inmates near me",
+      "first_seen": "2026-12-16",
       "max_impressions_28d": 2,
-      "best_position": 1,
-      "last_seen": "2026-12-12",
+      "best_position": 73.5,
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 2,
       "clicks_28d": 0,
       "pages": [
-        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/"
+        "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/"
       ]
     },
     {
@@ -313,7 +391,7 @@
       "first_seen": "2026-12-08",
       "max_impressions_28d": 2,
       "best_position": 89,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 2,
       "clicks_28d": 0,
@@ -335,12 +413,25 @@
       ]
     },
     {
+      "query": "how long can you stay in transitional care",
+      "first_seen": "2026-12-16",
+      "max_impressions_28d": 2,
+      "best_position": 10,
+      "last_seen": "2026-12-16",
+      "in_window": true,
+      "impressions_28d": 2,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/how-long-can-you-stay-in-transitional-housing/"
+      ]
+    },
+    {
       "query": "scholarships for sober living",
       "first_seen": "2026-11-15",
       "max_impressions_28d": 2,
       "best_position": 16,
       "last_seen": "2026-12-12",
-      "in_window": true,
+      "in_window": false,
       "impressions_28d": 2,
       "clicks_28d": 1,
       "pages": [
@@ -352,7 +443,7 @@
       "first_seen": "2026-12-08",
       "max_impressions_28d": 2,
       "best_position": 9.5,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 2,
       "clicks_28d": 0,
@@ -365,7 +456,7 @@
       "first_seen": "2026-12-02",
       "max_impressions_28d": 1,
       "best_position": 11,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -378,7 +469,7 @@
       "first_seen": "2026-11-21",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -391,7 +482,7 @@
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -404,7 +495,7 @@
       "first_seen": "2026-12-08",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -417,7 +508,7 @@
       "first_seen": "2026-12-02",
       "max_impressions_28d": 1,
       "best_position": 8,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -452,11 +543,24 @@
       ]
     },
     {
+      "query": "colorado halfway houses",
+      "first_seen": "2026-12-16",
+      "max_impressions_28d": 1,
+      "best_position": 11,
+      "last_seen": "2026-12-16",
+      "in_window": true,
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/"
+      ]
+    },
+    {
       "query": "darren place",
       "first_seen": "2026-12-08",
       "max_impressions_28d": 1,
       "best_position": 9,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -465,11 +569,24 @@
       ]
     },
     {
+      "query": "denver halfway house",
+      "first_seen": "2026-12-16",
+      "max_impressions_28d": 1,
+      "best_position": 92,
+      "last_seen": "2026-12-16",
+      "in_window": true,
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/"
+      ]
+    },
+    {
       "query": "do they pay for food",
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 2,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -482,7 +599,7 @@
       "first_seen": "2026-12-12",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -521,7 +638,7 @@
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 5,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -530,11 +647,24 @@
       ]
     },
     {
+      "query": "halfway house rules",
+      "first_seen": "2026-12-16",
+      "max_impressions_28d": 1,
+      "best_position": 71,
+      "last_seen": "2026-12-16",
+      "in_window": true,
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/can-halfway-house-residents-leave/"
+      ]
+    },
+    {
       "query": "home sober living manchester nh",
       "first_seen": "2026-12-12",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -560,7 +690,20 @@
       "first_seen": "2026-12-12",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
+      "in_window": true,
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/can-you-leave-a-halfway-house-during-the-day/"
+      ]
+    },
+    {
+      "query": "how does halfway house work",
+      "first_seen": "2026-12-16",
+      "max_impressions_28d": 1,
+      "best_position": 2,
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -586,7 +729,7 @@
       "first_seen": "2026-12-02",
       "max_impressions_28d": 1,
       "best_position": 99,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -599,7 +742,7 @@
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 87,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -612,7 +755,7 @@
       "first_seen": "2026-12-08",
       "max_impressions_28d": 1,
       "best_position": 26,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -625,7 +768,7 @@
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 4,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -638,7 +781,7 @@
       "first_seen": "2026-12-08",
       "max_impressions_28d": 1,
       "best_position": 8,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -664,7 +807,7 @@
       "first_seen": "2026-11-24",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -677,7 +820,7 @@
       "first_seen": "2026-11-21",
       "max_impressions_28d": 1,
       "best_position": 6,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -691,7 +834,7 @@
       "max_impressions_28d": 1,
       "best_position": 2,
       "last_seen": "2026-12-12",
-      "in_window": true,
+      "in_window": false,
       "impressions_28d": 1,
       "clicks_28d": 0,
       "pages": [
@@ -703,7 +846,7 @@
       "first_seen": "2026-11-22",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -716,7 +859,7 @@
       "first_seen": "2026-12-12",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -729,7 +872,7 @@
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -742,7 +885,7 @@
       "first_seen": "2026-11-19",
       "max_impressions_28d": 1,
       "best_position": 84,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -756,7 +899,7 @@
       "max_impressions_28d": 1,
       "best_position": 65,
       "last_seen": "2026-12-12",
-      "in_window": true,
+      "in_window": false,
       "impressions_28d": 1,
       "clicks_28d": 0,
       "pages": [
@@ -777,6 +920,19 @@
       ]
     },
     {
+      "query": "sober independent living program",
+      "first_seen": "2026-12-16",
+      "max_impressions_28d": 1,
+      "best_position": 55,
+      "last_seen": "2026-12-16",
+      "in_window": true,
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/what-is-a-sober-living-home/"
+      ]
+    },
+    {
       "query": "sober living calm environment",
       "first_seen": "2026-11-07",
       "max_impressions_28d": 1,
@@ -794,7 +950,7 @@
       "first_seen": "2026-11-20",
       "max_impressions_28d": 1,
       "best_position": 2,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -807,7 +963,7 @@
       "first_seen": "2026-11-19",
       "max_impressions_28d": 1,
       "best_position": 46,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -820,7 +976,7 @@
       "first_seen": "2026-12-02",
       "max_impressions_28d": 1,
       "best_position": 34,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -846,7 +1002,7 @@
       "first_seen": "2026-12-02",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -860,7 +1016,7 @@
       "max_impressions_28d": 1,
       "best_position": 69,
       "last_seen": "2026-12-12",
-      "in_window": true,
+      "in_window": false,
       "impressions_28d": 1,
       "clicks_28d": 0,
       "pages": [
@@ -873,7 +1029,7 @@
       "max_impressions_28d": 1,
       "best_position": 3,
       "last_seen": "2026-12-12",
-      "in_window": true,
+      "in_window": false,
       "impressions_28d": 1,
       "clicks_28d": 0,
       "pages": [
@@ -898,7 +1054,7 @@
       "first_seen": "2026-11-19",
       "max_impressions_28d": 1,
       "best_position": 94,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -912,7 +1068,7 @@
       "max_impressions_28d": 1,
       "best_position": 98,
       "last_seen": "2026-12-12",
-      "in_window": true,
+      "in_window": false,
       "impressions_28d": 1,
       "clicks_28d": 0,
       "pages": [
@@ -937,12 +1093,25 @@
       "first_seen": "2026-11-22",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
       "pages": [
         "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/"
+      ]
+    },
+    {
+      "query": "transition house santa barbara",
+      "first_seen": "2026-12-16",
+      "max_impressions_28d": 1,
+      "best_position": 3,
+      "last_seen": "2026-12-16",
+      "in_window": true,
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "pages": [
+        "https://detoxdenver.org/questions/how-long-can-you-stay-in-transitional-housing/"
       ]
     },
     {
@@ -963,7 +1132,7 @@
       "first_seen": "2026-12-12",
       "max_impressions_28d": 1,
       "best_position": 2,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -976,7 +1145,7 @@
       "first_seen": "2026-12-08",
       "max_impressions_28d": 1,
       "best_position": 63,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -990,7 +1159,7 @@
       "max_impressions_28d": 1,
       "best_position": 7,
       "last_seen": "2026-12-12",
-      "in_window": true,
+      "in_window": false,
       "impressions_28d": 1,
       "clicks_28d": 0,
       "pages": [
@@ -1002,7 +1171,7 @@
       "first_seen": "2026-12-08",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -1028,7 +1197,7 @@
       "first_seen": "2026-12-08",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -1054,7 +1223,7 @@
       "first_seen": "2026-11-19",
       "max_impressions_28d": 1,
       "best_position": 61,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -1067,7 +1236,7 @@
       "first_seen": "2026-11-22",
       "max_impressions_28d": 1,
       "best_position": 63,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -1080,7 +1249,7 @@
       "first_seen": "2026-12-02",
       "max_impressions_28d": 1,
       "best_position": 3,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -1093,7 +1262,7 @@
       "first_seen": "2026-12-12",
       "max_impressions_28d": 1,
       "best_position": 2,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-16",
       "in_window": true,
       "impressions_28d": 1,
       "clicks_28d": 0,
@@ -1160,6 +1329,15 @@
       "impressions": 940,
       "position": 9.685106382978724,
       "queries_in_window": 64
+    },
+    {
+      "week": "2026-W51",
+      "end_date": "2026-12-14",
+      "collected_at": "2026-12-16T06:00:27.537Z",
+      "clicks": 4,
+      "impressions": 926,
+      "position": 10.390928725701944,
+      "queries_in_window": 67
     }
   ]
 }

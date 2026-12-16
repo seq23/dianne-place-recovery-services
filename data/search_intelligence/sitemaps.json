@@ -1,21 +1,21 @@
 {
   "property": "sc-domain:detoxdenver.org",
-  "checked_at": "2026-12-12T14:55:57.635Z",
+  "checked_at": "2026-12-16T06:00:27.758Z",
   "submitted_this_run": null,
   "sitemaps": [
     {
       "path": "https://detoxdenver.org/sitemap.xml",
-      "lastSubmitted": "2026-12-12T06:34:07.079Z",
+      "lastSubmitted": "2026-12-15T10:49:40.592Z",
       "isPending": false,
       "isSitemapsIndex": false,
       "type": "sitemap",
-      "lastDownloaded": "2026-12-12T06:34:09.766Z",
+      "lastDownloaded": "2026-12-15T10:49:42.561Z",
       "warnings": "0",
       "errors": "0",
       "contents": [
         {
           "type": "web",
-          "submitted": "49",
+          "submitted": "51",
           "indexed": "0"
         }
       ]
