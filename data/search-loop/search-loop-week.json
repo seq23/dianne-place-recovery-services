@@ -2,13 +2,14 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W51",
   "site": "detoxdenver.org",
-  "generated_at": "2026-12-18T17:46:32.220Z",
+  "tier": "friend",
+  "generated_at": "2026-12-19T17:13:30.389Z",
   "state": "slow",
   "published": 4,
   "indexed": 19,
   "pace": 3,
   "ai_visitors": 0,
-  "ai_bot_hits": 110,
+  "ai_bot_hits": 132,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 3,
   "undone": 0,
@@ -138,7 +139,7 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 8
+    "could_not_tell": 7
   },
   "comparison": {
     "pulled": "ok: 0 row(s)",
@@ -147,5 +148,5 @@
     "queued": []
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/50353035219"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/50515801160"
 }
