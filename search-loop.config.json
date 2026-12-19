@@ -49,6 +49,7 @@
     "https://detoxdenver.org",
     "https://988lifeline.org"
   ],
+  "tier": "friend",
   "mode": "slow",
   "menu_pages_need_approval": false,
   "health_gate": "health",
