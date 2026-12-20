@@ -3,25 +3,19 @@
   "week": "2026-W51",
   "site": "detoxdenver.org",
   "tier": "friend",
-  "generated_at": "2026-12-19T17:13:30.389Z",
+  "generated_at": "2026-12-20T17:26:12.315Z",
   "state": "slow",
   "published": 4,
   "indexed": 19,
   "pace": 3,
   "ai_visitors": 0,
-  "ai_bot_hits": 132,
+  "ai_bot_hits": 130,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 3,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 13,
+  "held_by_cap": 16,
   "redirected": [
-    {
-      "query": "how many federal halfway houses are there in the us",
-      "strengthen": "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/",
-      "matched_by": "same wording",
-      "at": "2026-12-13"
-    },
     {
       "query": "transitional housing what is transitional housing transitional housing for recovering addicts transitional housing programs",
       "strengthen": "https://detoxdenver.org/questions/how-does-transitional-housing-work/",
@@ -148,5 +142,5 @@
     "queued": []
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/50515801160"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/50656547930"
 }
