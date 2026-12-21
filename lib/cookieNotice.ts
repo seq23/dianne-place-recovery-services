@@ -20,7 +20,7 @@ export function shouldShowNotice(store: () => Store): boolean {
   try {
     const s = store();
     if (s.getItem(OLD_CHOICE_KEY) !== null) {
-      s.setItem(NOTICE_KEY, 'read');
+      markNoticeRead(() => s);
       s.removeItem(OLD_CHOICE_KEY);
     }
     return s.getItem(NOTICE_KEY) === null;
