@@ -1318,7 +1318,11 @@
       ],
       "inspected_at": "2026-11-25",
       "indexed": true,
-      "indexed_at": "2026-11-25"
+      "indexed_at": "2026-11-25",
+      "refreshed": {
+        "at": "2026-12-21",
+        "changes": []
+      }
     },
     {
       "slug": "how-effective-are-halfway-houses",
@@ -2232,6 +2236,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "can_be_one",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-12-21",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 1,
+          "position": 99,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "can_be_one",
           "top3": false
         }
@@ -3365,6 +3381,70 @@
       "gate": 2,
       "reason": [
         "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://nida.nih.gov/research-topics/recovery (HTTP 202)"
+      ]
+    },
+    {
+      "query": "range transitional housing inc photos",
+      "at": "2026-12-21",
+      "gate": 2,
+      "reason": [
+        "off-audience: This search asks for photos of Range Transitional Housing Inc, a different organization; Dianne's Place Recovery Service"
+      ]
+    },
+    {
+      "query": "adira sober living manchester nh",
+      "at": "2026-12-21",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search asks about Adira Sober Living in Manchester, NH, which is a different provider in a different state, not Dian"
+      ]
+    },
+    {
+      "query": "helping hands sober living manchester nh",
+      "at": "2026-12-21",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search is for a different provider (Helping Hands) in Manchester, NH, not Dianne's Place in Denver, CO, so it does n"
+      ]
+    },
+    {
+      "query": "hope sober living manchester nh",
+      "at": "2026-12-21",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search is for Hope Sober Living in Manchester, NH, a different location and likely a different brand than Dianne's P"
+      ]
+    },
+    {
+      "query": "rjm sober living manchester nh",
+      "at": "2026-12-21",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search asks about RJM Sober Living in Manchester, NH, which is a different provider's brand in a different state; Di"
+      ]
+    },
+    {
+      "query": "resilience sober living manchester nh",
+      "at": "2026-12-21",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search is for a sober living home in Manchester, NH, not Dianne's Place in Denver, CO, and references a different lo"
+      ]
+    },
+    {
+      "query": "milestone sober living manchester nh",
+      "at": "2026-12-21",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search is for Milestone Sober Living in Manchester, NH, which is a different organization and location than Dianne's"
+      ]
+    },
+    {
+      "query": "grand rapids michigan sober living",
+      "at": "2026-12-21",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search is for Grand Rapids, Michigan, but Dianne's Place Recovery Services serves the Denver, Colorado area, so this"
       ]
     }
   ],

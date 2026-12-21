@@ -1,8 +1,8 @@
 {
   "schema": "search-loop-discovery-v1",
   "site": "detoxdenver.org",
-  "week": "2026-W51",
-  "generated_at": "2026-12-15T10:12:30.405Z",
+  "week": "2026-W52",
+  "generated_at": "2026-12-21T21:13:13.318Z",
   "paid_calls": 0,
   "cost_usd": 0,
   "hosts": {
@@ -38,17 +38,17 @@
     }
   },
   "sources": {
-    "search_console": "ok: 79 rows",
+    "search_console": "ok: 61 rows",
     "comparison_pull": "ok: 0 row(s)",
     "bing_webmaster": "ok: 0 rows",
-    "easy_wins": "ok: 22 easy win(s) in Search Console",
+    "easy_wins": "ok: 17 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
     "api.bing.com": "ok",
-    "relevance_screen": "ok: kept 47 of 150 (free model)",
+    "relevance_screen": "not read: every $0 lane of kind 4 is out — workers_ai_cf2: Workers AI daily allowance used (AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers ) (openrouter_free:nemotron-3-ultra-550b-a55b:free:http_404, openrouter_free:nemotron-3.5-super-vl:free:empty, workers_ai_cf2:llama-3.3-70b-instruct-fp8-fast:allowance used); nothing was generated and no paid model was tried (lexical floor only)",
     "top10": "ok: 15 top-10 read(s) via brave"
   },
   "seeds": {
-    "planned": 215,
+    "planned": 212,
     "asked": 40,
     "topics": 12,
     "topics_asked": 12,
@@ -56,13 +56,13 @@
     "priority_targets": 0
   },
   "notes": [
-    "autocomplete stopped at its budget of 80 calls (40 of 215 planned questions asked)"
+    "autocomplete stopped at its budget of 80 calls (40 of 212 planned questions asked)"
   ],
   "competition": "ok: 15 top-10 read(s) via brave",
   "comparison": {
     "pulled": "ok: 0 row(s)",
     "candidates": 0,
-    "confirmed": 0,
+    "confirmed": "not read: free-model screen (every $0 lane of kind 4 is out — workers_ai_cf2: Workers AI daily allowance used (AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers ) (openrouter_free:nemotron-3-ultra-550b-a55b:free:http_404, openrouter_free:nemotron-3.5-super-vl:free:empty, workers_ai_cf2:llama-3.3-70b-instruct-fp8-fast:allowance used); nothing was generated and no paid model was tried); no comparison priority this run",
     "queued": []
   },
   "lanes": {
@@ -70,19 +70,19 @@
       "can_be_one": 2,
       "striking": 1
     },
-    "can_be_one": 30,
-    "striking": 17,
+    "can_be_one": 248,
+    "striking": 229,
     "weights": {
       "neighbour": 35,
-      "unanswered": 30,
-      "weak_top10": 36,
+      "unanswered": 27,
+      "weak_top10": 32.4,
       "demand": 10
     }
   },
   "counts": {
-    "candidates": 539,
-    "targets": 47,
-    "strengthen_candidates": 25,
+    "candidates": 542,
+    "targets": 477,
+    "strengthen_candidates": 31,
     "dropped_shared_audience": 0
   }
 }

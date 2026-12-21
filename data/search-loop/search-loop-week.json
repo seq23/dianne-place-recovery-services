@@ -1,15 +1,15 @@
 {
   "schema": "search-loop-week-v1",
-  "week": "2026-W51",
+  "week": "2026-W52",
   "site": "detoxdenver.org",
   "tier": "friend",
-  "generated_at": "2026-12-20T17:26:12.315Z",
+  "generated_at": "2026-12-21T21:13:13.318Z",
   "state": "slow",
   "published": 4,
   "indexed": 19,
   "pace": 3,
   "ai_visitors": 0,
-  "ai_bot_hits": 130,
+  "ai_bot_hits": 132,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 3,
   "undone": 0,
@@ -66,16 +66,20 @@
     }
   ],
   "cap": {
-    "max_live_pages": 24,
+    "max_live_pages": 27,
     "live": 24,
-    "room": 0,
-    "why": "up from 21 to 24: Google impressions 935 in the last 28 days beat 156 in the 28 before"
+    "room": 3,
+    "why": "up from 24 to 27: Google impressions 832 in the last 28 days beat 319 in the 28 before"
   },
   "notes": [
     "site config lowers the mode to slow",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
-    "BUILD held by the cap: 24 live engine page(s), cap 24 (up from 21 to 24: Google impressions 935 in the last 28 days beat 156 in the 28 before); 3 more page(s) today would have gone over it, those searches stay queued",
-    "CHECK runs weekly in mode=slow; last ran 2026-12-15"
+    "FIND relevance_screen: not read: every $0 lane of kind 4 is out — workers_ai_cf2: Workers AI daily allowance used (AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers ) (openrouter_free:nemotron-3-ultra-550b-a55b:free:http_404, openrouter_free:nemotron-3.5-super-vl:free:empty, workers_ai_cf2:llama-3.3-70b-instruct-fp8-fast:allowance used); nothing was generated and no paid model was tried (lexical floor only)",
+    "cap: up from 24 to 27: Google impressions 832 in the last 28 days beat 319 in the 28 before",
+    "BUILD published 0 of quota 3: 8 draft(s) failed the gate and were dropped; 0 got no answer from the free model and stay queued",
+    "NAMED NOTE [REFRESH_NOTHING_CHANGED] 13 page(s) due, 1 checked, 0 changed",
+    "CHECK learning: can-be-#1 weight \"unanswered\" 27 -> 24.3 (0% of 5 can-be-#1 pages picked on it reached the top 3)",
+    "CHECK learning: can-be-#1 weight \"weak_top10\" 32.4 -> 29.2 (0% of 8 can-be-#1 pages picked on it reached the top 3)"
   ],
   "lanes": {
     "ratio": {
@@ -96,8 +100,8 @@
     },
     "weights": {
       "neighbour": 35,
-      "unanswered": 27,
-      "weak_top10": 32.4,
+      "unanswered": 24.3,
+      "weak_top10": 29.2,
       "demand": 10
     },
     "weight_changes": [
@@ -121,6 +125,20 @@
         "from": 36,
         "to": 32.4,
         "why": "0% of 8 can-be-#1 pages picked on it reached the top 3"
+      },
+      {
+        "week": "2026-W52",
+        "signal": "unanswered",
+        "from": 27,
+        "to": 24.3,
+        "why": "0% of 5 can-be-#1 pages picked on it reached the top 3"
+      },
+      {
+        "week": "2026-W52",
+        "signal": "weak_top10",
+        "from": 32.4,
+        "to": 29.2,
+        "why": "0% of 8 can-be-#1 pages picked on it reached the top 3"
       }
     ],
     "competition": "ok: 15 top-10 read(s) via brave"
@@ -133,14 +151,34 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 7
+    "could_not_tell": 8
   },
   "comparison": {
     "pulled": "ok: 0 row(s)",
     "candidates": 0,
-    "confirmed": 0,
+    "confirmed": "not read: free-model screen (every $0 lane of kind 4 is out — workers_ai_cf2: Workers AI daily allowance used (AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers ) (openrouter_free:nemotron-3-ultra-550b-a55b:free:http_404, openrouter_free:nemotron-3.5-super-vl:free:empty, workers_ai_cf2:llama-3.3-70b-instruct-fp8-fast:allowance used); nothing was generated and no paid model was tried); no comparison priority this run",
     "queued": []
   },
+  "zero_published": {
+    "runs": 1,
+    "since": "2026-12-21T21:13:13.318Z",
+    "quota": 3,
+    "reasons": [
+      {
+        "reason": "off-audience: The search asks about Adira Sober Living in Manchester, NH, which is a different provi",
+        "count": 1
+      },
+      {
+        "reason": "off-audience: The search asks about RJM Sober Living in Manchester, NH, which is a different provide",
+        "count": 1
+      },
+      {
+        "reason": "off-audience: The search is for a different provider",
+        "count": 1
+      }
+    ],
+    "red": false
+  },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/50656547930"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/50900163188"
 }

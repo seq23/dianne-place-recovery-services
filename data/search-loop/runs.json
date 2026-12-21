@@ -1,4 +1,34 @@
 {
-  "last_check": "2026-12-15",
-  "history": []
+  "last_check": "2026-12-21",
+  "history": [],
+  "zero_published": {
+    "since": "2026-12-21T21:13:13.318Z",
+    "runs": 1,
+    "last_at": "2026-12-21T21:13:13.318Z",
+    "quota": 3,
+    "drop_reasons": {
+      "off-audience: This search asks for photos of Range Transitional Housing Inc, a different organizatio": 1,
+      "off-audience: The search asks about Adira Sober Living in Manchester, NH, which is a different provi": 1,
+      "off-audience: The search is for a different provider": 1,
+      "off-audience: The search is for Hope Sober Living in Manchester, NH, a different location and likely": 1,
+      "off-audience: The search asks about RJM Sober Living in Manchester, NH, which is a different provide": 1,
+      "off-audience: The search is for a sober living home in Manchester, NH, not Dianne's Place in Denver,": 1,
+      "off-audience: The search is for Milestone Sober Living in Manchester, NH, which is a different organ": 1,
+      "off-audience: The search is for Grand Rapids, Michigan, but Dianne's Place Recovery Services serves": 1
+    },
+    "reasons": [
+      {
+        "reason": "off-audience: The search asks about Adira Sober Living in Manchester, NH, which is a different provi",
+        "count": 1
+      },
+      {
+        "reason": "off-audience: The search asks about RJM Sober Living in Manchester, NH, which is a different provide",
+        "count": 1
+      },
+      {
+        "reason": "off-audience: The search is for a different provider",
+        "count": 1
+      }
+    ]
+  }
 }
