@@ -53,6 +53,35 @@ for (const [name, saved] of [
   });
 }
 
+test('a failed acknowledgement write still deletes the old answer', () => {
+  const s = store({ [OLD_CHOICE_KEY]: '{"marketing":true}' });
+  s.setItem = () => {
+    throw new Error('QuotaExceededError');
+  };
+  assert.equal(shouldShowNotice(() => s), true);
+  assert.equal(s.getItem(OLD_CHOICE_KEY), null, 'no stale consent is left behind');
+});
+
+test('a failed storage read shows the notice', () => {
+  const s = store();
+  s.getItem = () => {
+    throw new Error('SecurityError');
+  };
+  assert.equal(shouldShowNotice(() => s), true);
+});
+
+test('a failed removal is retried the next time the notice is checked', () => {
+  const s = store({ [OLD_CHOICE_KEY]: '{"marketing":true}' });
+  const removeItem = s.removeItem;
+  s.removeItem = () => {
+    throw new Error('SecurityError');
+  };
+  assert.equal(shouldShowNotice(() => s), true);
+  s.removeItem = removeItem;
+  assert.equal(shouldShowNotice(() => s), false);
+  assert.equal(s.getItem(OLD_CHOICE_KEY), null);
+});
+
 test('a browser that blocks storage shows the notice and can still close it', () => {
   const blocked = () => {
     throw new Error('SecurityError');
