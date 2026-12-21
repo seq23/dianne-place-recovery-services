@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "receipt_id": "2026-12-20T18-35-04.143Z-50663906434",
-  "attempted_at": "2026-12-20T18:35:04.143Z",
+  "receipt_id": "2026-12-21T22-23-32.131Z-50913615837",
+  "attempted_at": "2026-12-21T22:23:32.131Z",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
@@ -72,7 +72,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-14T19:13:16Z"
+        "last_crawl_time": "2026-12-21T01:57:56Z"
       },
       {
         "url": "https://detoxdenver.org/answers/",
@@ -223,7 +223,7 @@
   "durable_receipt": {
     "status": "SUCCESS",
     "latest_path": "data/distribution/provider_receipt.json",
-    "history_path": "data/distribution/receipts/2026-12-20T18-35-04.143Z-50663906434.json"
+    "history_path": "data/distribution/receipts/2026-12-21T22-23-32.131Z-50913615837.json"
   },
   "observation_feedback": {
     "status": "SUCCESS",
