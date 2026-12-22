@@ -1,35 +1,42 @@
 {
   "property": "sc-domain:detoxdenver.org",
-  "start_date": "2026-11-17",
-  "end_date": "2026-12-14",
-  "collected_at": "2026-12-16T06:00:27.537Z",
+  "start_date": "2026-11-23",
+  "end_date": "2026-12-20",
+  "collected_at": "2026-12-22T19:28:08.346Z",
   "totals": {
     "clicks": 4,
-    "impressions": 926,
-    "ctr": 0.004319654427645789,
-    "position": 10.390928725701944
+    "impressions": 789,
+    "ctr": 0.005069708491761723,
+    "position": 10.55893536121673
   },
   "pages": [
     {
       "page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
-      "clicks": 3,
-      "impressions": 399,
-      "ctr": 0.007518796992481203,
-      "position": 7.456140350877193
+      "clicks": 2,
+      "impressions": 330,
+      "ctr": 0.006060606060606061,
+      "position": 7.651515151515151
     },
     {
       "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
       "clicks": 1,
-      "impressions": 306,
-      "ctr": 0.0032679738562091504,
-      "position": 5.071895424836601
+      "impressions": 255,
+      "ctr": 0.00392156862745098,
+      "position": 5.2784313725490195
+    },
+    {
+      "page": "https://detoxdenver.org/questions/free-sober-living-scholarships-colorado/",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 5
     },
     {
       "page": "https://detoxdenver.org/",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 22.11111111111111
+      "position": 24.75
     },
     {
       "page": "https://detoxdenver.org/about/",
@@ -69,23 +76,23 @@
     {
       "page": "https://detoxdenver.org/contact/",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 44.22222222222222
+      "position": 49.125
     },
     {
       "page": "https://detoxdenver.org/diannes-legacy/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6
+      "position": 6.333333333333333
     },
     {
       "page": "https://detoxdenver.org/questions/can-halfway-house-residents-work/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 5.5
+      "position": 1
     },
     {
       "page": "https://detoxdenver.org/questions/can-you-leave-a-halfway-house-during-the-day/",
@@ -116,18 +123,11 @@
       "position": 5.5
     },
     {
-      "page": "https://detoxdenver.org/questions/free-sober-living-scholarships-colorado/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
-    },
-    {
       "page": "https://detoxdenver.org/questions/how-long-can-you-stay-in-transitional-housing/",
       "clicks": 0,
-      "impressions": 59,
+      "impressions": 51,
       "ctr": 0,
-      "position": 8.627118644067796
+      "position": 8.666666666666668
     },
     {
       "page": "https://detoxdenver.org/questions/how-long-do-you-have-to-stay-in-sober-living/",
@@ -139,16 +139,9 @@
     {
       "page": "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 31,
       "ctr": 0,
-      "position": 49.625
-    },
-    {
-      "page": "https://detoxdenver.org/questions/how-much-does-it-cost-to-live-in-a-sober-house/",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 73.6
+      "position": 49.74193548387097
     },
     {
       "page": "https://detoxdenver.org/questions/how-to-get-into-a-halfway-house/",
@@ -172,13 +165,6 @@
       "position": 5.5
     },
     {
-      "page": "https://detoxdenver.org/questions/sober-living-rules-and-regulations/",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 69
-    },
-    {
       "page": "https://detoxdenver.org/questions/what-does-a-sober-living-house-look-like/",
       "clicks": 0,
       "impressions": 2,
@@ -195,9 +181,9 @@
     {
       "page": "https://detoxdenver.org/questions/what-is-a-halfway-house-after-jail/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5.666666666666667
+      "position": 51.5
     },
     {
       "page": "https://detoxdenver.org/questions/what-is-a-sober-living-home/",
@@ -214,25 +200,11 @@
       "position": 5
     },
     {
-      "page": "https://detoxdenver.org/questions/what-is-sober-housing/",
+      "page": "https://detoxdenver.org/questions/what-is-transitional-living-home/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 6
-    },
-    {
-      "page": "https://detoxdenver.org/questions/what-is-transitional-living-home/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 62.333333333333336
-    },
-    {
-      "page": "https://detoxdenver.org/questions/who-pays-for-sober-living-homes/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 76
+      "position": 63
     },
     {
       "page": "https://detoxdenver.org/recovery-housing/",
@@ -254,17 +226,17 @@
       "query": "can you leave a halfway house",
       "page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
       "clicks": 1,
-      "impressions": 29,
-      "ctr": 0.034482758620689655,
-      "position": 9.517241379310345
+      "impressions": 27,
+      "ctr": 0.037037037037037035,
+      "position": 9.444444444444445
     },
     {
       "query": "do sober living homes provide meals",
       "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
       "clicks": 1,
-      "impressions": 12,
-      "ctr": 0.08333333333333333,
-      "position": 3.4166666666666665
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 3.3
     },
     {
       "query": "4800 alpine place",
@@ -283,28 +255,12 @@
       "position": 11
     },
     {
-      "query": "are sober living homes covered by insurance",
-      "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
-    },
-    {
-      "query": "are sober living homes profitable",
-      "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
-    },
-    {
       "query": "are you allowed to leave a halfway house",
       "page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9.2
+      "position": 9.666666666666666
     },
     {
       "query": "are you allowed to leave a halfway house",
@@ -342,9 +298,9 @@
       "query": "can you leave a halfway house during the day",
       "page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
       "clicks": 0,
-      "impressions": 39,
+      "impressions": 35,
       "ctr": 0,
-      "position": 11.64102564102564
+      "position": 12.057142857142857
     },
     {
       "query": "can you leave a halfway house during the day",
@@ -427,14 +383,6 @@
       "position": 8.333333333333332
     },
     {
-      "query": "do they pay for food",
-      "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2
-    },
-    {
       "query": "east tremont transitional housing program photos",
       "page": "https://detoxdenver.org/questions/how-long-can-you-stay-in-transitional-housing/",
       "clicks": 0,
@@ -446,9 +394,9 @@
       "query": "federal halfway house",
       "page": "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0,
-      "position": 40
+      "position": 56.25
     },
     {
       "query": "federal halfway house denver",
@@ -457,6 +405,14 @@
       "impressions": 3,
       "ctr": 0,
       "position": 9.333333333333334
+    },
+    {
+      "query": "federal halfway house list",
+      "page": "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 41.2
     },
     {
       "query": "federal halfway house locations",
@@ -473,14 +429,6 @@
       "impressions": 3,
       "ctr": 0,
       "position": 72.66666666666667
-    },
-    {
-      "query": "grit grounds sober living",
-      "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 5
     },
     {
       "query": "halfway house",
@@ -566,9 +514,9 @@
       "query": "how long can you stay in transitional housing",
       "page": "https://detoxdenver.org/questions/how-long-can-you-stay-in-transitional-housing/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0,
-      "position": 8.666666666666668
+      "position": 10
     },
     {
       "query": "how long do you live in a sober house",
@@ -577,14 +525,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 99
-    },
-    {
-      "query": "how much does it cost to live in a sober house",
-      "page": "https://detoxdenver.org/questions/how-much-does-it-cost-to-live-in-a-sober-house/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 87
     },
     {
       "query": "how to stop a halfway house in your neighborhood",
@@ -603,44 +543,12 @@
       "position": 59.5
     },
     {
-      "query": "malcolm's place sober living",
-      "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4
-    },
-    {
       "query": "mccleary manor",
       "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 8
-    },
-    {
-      "query": "neelyville halfway house",
-      "page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
-    },
-    {
-      "query": "ottumwa iowa halfway house",
-      "page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "query": "oxford house okc",
-      "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
     },
     {
       "query": "range transitional housing",
@@ -651,44 +559,12 @@
       "position": 3
     },
     {
-      "query": "rbh sober living",
-      "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
-    },
-    {
-      "query": "sober house cost",
-      "page": "https://detoxdenver.org/questions/how-much-does-it-cost-to-live-in-a-sober-house/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 84
-    },
-    {
       "query": "sober independent living program",
       "page": "https://detoxdenver.org/questions/what-is-a-sober-living-home/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 55
-    },
-    {
-      "query": "sober living clearwater",
-      "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2
-    },
-    {
-      "query": "sober living cost",
-      "page": "https://detoxdenver.org/questions/how-much-does-it-cost-to-live-in-a-sober-house/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 46
     },
     {
       "query": "sober living denver",
@@ -700,30 +576,6 @@
     },
     {
       "query": "sober living grand rapids",
-      "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
-    },
-    {
-      "query": "sober living house rules",
-      "page": "https://detoxdenver.org/questions/sober-living-rules-and-regulations/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 60.666666666666664
-    },
-    {
-      "query": "sober living rules",
-      "page": "https://detoxdenver.org/questions/sober-living-rules-and-regulations/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 94
-    },
-    {
-      "query": "sobriety homes near me",
       "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
       "clicks": 0,
       "impressions": 1,
@@ -798,9 +650,9 @@
       "query": "what is a halfway house",
       "page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 10,
       "ctr": 0,
-      "position": 2.75
+      "position": 2.7
     },
     {
       "query": "what is a halfway house?",
@@ -811,36 +663,12 @@
       "position": 3
     },
     {
-      "query": "what is a transition home",
-      "page": "https://detoxdenver.org/questions/what-is-transitional-living-home/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 61
-    },
-    {
-      "query": "what is a transitional home",
-      "page": "https://detoxdenver.org/questions/what-is-transitional-living-home/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 63
-    },
-    {
       "query": "whats a half way house",
       "page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 3
-    },
-    {
-      "query": "who pays for sober living homes",
-      "page": "https://detoxdenver.org/questions/who-pays-for-sober-living-homes/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 76
     },
     {
       "query": "women's transitional housing",
