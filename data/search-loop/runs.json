@@ -3,8 +3,8 @@
   "history": [],
   "zero_published": {
     "since": "2026-12-21T21:13:13.318Z",
-    "runs": 1,
-    "last_at": "2026-12-21T21:13:13.318Z",
+    "runs": 2,
+    "last_at": "2026-12-22T19:30:25.798Z",
     "quota": 3,
     "drop_reasons": {
       "off-audience: This search asks for photos of Range Transitional Housing Inc, a different organizatio": 1,
@@ -14,19 +14,27 @@
       "off-audience: The search asks about RJM Sober Living in Manchester, NH, which is a different provide": 1,
       "off-audience: The search is for a sober living home in Manchester, NH, not Dianne's Place in Denver,": 1,
       "off-audience: The search is for Milestone Sober Living in Manchester, NH, which is a different organ": 1,
-      "off-audience: The search is for Grand Rapids, Michigan, but Dianne's Place Recovery Services serves": 1
+      "off-audience: The search is for Grand Rapids, Michigan, but Dianne's Place Recovery Services serves": 1,
+      "off-audience: Search is for a specific sober living facility in Manchester, New Hampshire, not relat": 1,
+      "off-audience: Search is for a specific sober living facility": 1,
+      "off-audience: Search is for a specific transitional housing provider in Hibbing, Minnesota, which is": 1,
+      "off-audience: The search is for sober living in Grand Haven, Michigan, but Dianne's Place Recovery S": 1,
+      "off-audience: The search is for transitional housing in Virginia, Minnesota, which is outside the De": 1,
+      "off-audience: Search is for a federal halfway house in Neelyville, Missouri, which is outside the De": 1,
+      "off-audience: The search asks about transitional housing in Hibbing, Minnesota. Dianne's Place Recov": 1,
+      "off-audience: The search asks about a specific sober living home in Grand Rapids, Michigan. Dianne's": 1
     },
     "reasons": [
       {
-        "reason": "off-audience: The search asks about Adira Sober Living in Manchester, NH, which is a different provi",
+        "reason": "off-audience: Search is for a federal halfway house in Neelyville, Missouri, which is outside the De",
         "count": 1
       },
       {
-        "reason": "off-audience: The search asks about RJM Sober Living in Manchester, NH, which is a different provide",
+        "reason": "off-audience: Search is for a specific sober living facility",
         "count": 1
       },
       {
-        "reason": "off-audience: The search is for a different provider",
+        "reason": "off-audience: Search is for a specific sober living facility in Manchester, New Hampshire, not relat",
         "count": 1
       }
     ]

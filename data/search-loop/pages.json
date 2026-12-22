@@ -3446,6 +3446,70 @@
       "reason": [
         "off-audience: The search is for Grand Rapids, Michigan, but Dianne's Place Recovery Services serves the Denver, Colorado area, so this"
       ]
+    },
+    {
+      "query": "starting point sober living manchester nh",
+      "at": "2026-12-22",
+      "gate": 2,
+      "reason": [
+        "off-audience: Search is for a specific sober living facility in Manchester, New Hampshire, not related to Dianne's Place Recovery Serv"
+      ]
+    },
+    {
+      "query": "st christophers sober living manchester nh",
+      "at": "2026-12-22",
+      "gate": 2,
+      "reason": [
+        "off-audience: Search is for a specific sober living facility (St. Christopher's) in Manchester, New Hampshire. Dianne's Place Recovery"
+      ]
+    },
+    {
+      "query": "range transitional housing inc hibbing",
+      "at": "2026-12-22",
+      "gate": 2,
+      "reason": [
+        "off-audience: Search is for a specific transitional housing provider in Hibbing, Minnesota, which is outside the Denver service area a"
+      ]
+    },
+    {
+      "query": "sober living grand haven mi",
+      "at": "2026-12-22",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search is for sober living in Grand Haven, Michigan, but Dianne's Place Recovery Services only serves the Denver, Co"
+      ]
+    },
+    {
+      "query": "range transitional housing virginia mn",
+      "at": "2026-12-22",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search is for transitional housing in Virginia, Minnesota, which is outside the Denver service area of Dianne's Plac"
+      ]
+    },
+    {
+      "query": "neelyville mo federal halfway house",
+      "at": "2026-12-22",
+      "gate": 2,
+      "reason": [
+        "off-audience: Search is for a federal halfway house in Neelyville, Missouri, which is outside the Denver service area and not a servic"
+      ]
+    },
+    {
+      "query": "range transitional housing hibbing mn",
+      "at": "2026-12-22",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search asks about transitional housing in Hibbing, Minnesota. Dianne's Place Recovery Services operates only in the "
+      ]
+    },
+    {
+      "query": "comfort home sober living grand rapids mi",
+      "at": "2026-12-22",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search asks about a specific sober living home in Grand Rapids, Michigan. Dianne's Place Recovery Services serves th"
+      ]
     }
   ],
   "redirected": [
