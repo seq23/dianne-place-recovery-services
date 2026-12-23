@@ -45,7 +45,7 @@ jobs:
       # The workflow run may have been queued before Content Publish updated the sitemap.
       setup_command: bash .github/scripts/sync-search-publisher.sh
       # Owner ruling 3 Nov 2026: distinct pages only, under a cap that grows with
-      # results. search-loop.config.json sets mode slow (<=3/day), cap 10 and the
+      # results. search-loop.config.json sets the mode, cap 10 and the
       # distinct gate over public/sitemap.xml, so template fan-out cannot return.
       stage: ${{ github.event_name == 'pull_request' && 'validate' || inputs.stage || 'auto' }}
       # New pages join public/sitemap.xml (the push then fires the IndexNow ping
