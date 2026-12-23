@@ -50,7 +50,8 @@
     "https://988lifeline.org"
   ],
   "tier": "friend",
-  "mode": "slow",
+  "mode": "off",
+  "mode_reason": "Paused 22 Dec 2026: search views fell, so no new question pages while the cause is checked. To resume: set mode back to slow and delete mode_reason.",
   "menu_pages_need_approval": false,
   "health_gate": "health",
   "health": {
