@@ -3,44 +3,19 @@
   "week": "2026-W52",
   "site": "detoxdenver.org",
   "tier": "friend",
-  "generated_at": "2026-12-22T19:30:25.798Z",
-  "state": "slow",
-  "published": 1,
-  "indexed": 19,
-  "pace": 3,
+  "generated_at": "2026-12-23T19:19:24.502Z",
+  "state": "off",
+  "published": 0,
+  "indexed": 20,
+  "pace": 0,
   "ai_visitors": 0,
-  "ai_bot_hits": 137,
+  "ai_bot_hits": 133,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 16,
-  "redirected": [
-    {
-      "query": "are sober living homes free",
-      "strengthen": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "matched_by": "high token overlap (0.50 >= 0.5)",
-      "at": "2026-12-16"
-    },
-    {
-      "query": "sober living homes for individuals",
-      "strengthen": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "matched_by": "high token overlap (0.50 >= 0.5)",
-      "at": "2026-12-16"
-    },
-    {
-      "query": "sober living homes cost",
-      "strengthen": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "matched_by": "high token overlap (0.50 >= 0.5)",
-      "at": "2026-12-16"
-    },
-    {
-      "query": "private sober living homes",
-      "strengthen": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "matched_by": "high token overlap (0.50 >= 0.5)",
-      "at": "2026-12-16"
-    }
-  ],
+  "held_by_cap": 12,
+  "redirected": [],
   "cap": {
     "max_live_pages": 27,
     "live": 24,
@@ -48,11 +23,11 @@
     "why": "up from 24 to 27: Google impressions 832 in the last 28 days beat 319 in the 28 before"
   },
   "notes": [
-    "site config lowers the mode to slow",
+    "Search loop is switched off (mode=off)",
+    "site config lowers the mode to off",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
-    "BUILD published 0 of quota 3: 8 draft(s) failed the gate and were dropped; 0 got no answer from the free model and stay queued",
-    "CHECK runs weekly in mode=slow; last ran 2026-12-21",
-    "NAMED STOP [ZERO_PUBLISHED] detoxdenver.org: 0 of quota 3 published, run 2 in a row since 2026-12-21; top drop reasons: \"off-audience: Search is for a federal halfway house in Neelyville, Missouri, which is outside the De\" x1, \"off-audience: Search is for a specific sober living facility\" x1, \"off-audience: Search is for a specific sober living facility in Manchester, New Hampshire, not relat\" x1. Fix the top reason (the site config or the engine); the ledger of this run is committed and the next run retries."
+    "BUILD skipped: mode=off",
+    "NAMED NOTE [REFRESH_NOTHING_CHANGED] 13 page(s) due, 1 checked, 0 changed"
   ],
   "lanes": {
     "ratio": {
@@ -61,7 +36,7 @@
     },
     "can_be_one": {
       "pages": 13,
-      "measured": 8,
+      "measured": 9,
       "top3": 0,
       "hit_rate": 0
     },
@@ -124,7 +99,7 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 8
+    "could_not_tell": 7
   },
   "comparison": {
     "pulled": "ok: 0 row(s)",
@@ -153,5 +128,5 @@
     "red": true
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/51149583952"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/51415649163"
 }

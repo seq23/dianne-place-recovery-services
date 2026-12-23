@@ -1252,7 +1252,11 @@
       "indexnow_at": "2026-11-08",
       "inspected_at": "2026-11-25",
       "indexed": true,
-      "indexed_at": "2026-11-25"
+      "indexed_at": "2026-11-25",
+      "refreshed": {
+        "at": "2026-12-23",
+        "changes": []
+      }
     },
     {
       "slug": "can-you-work-while-in-sober-living",
@@ -2344,6 +2348,18 @@
           "checkpoint": "w2",
           "lane": "can_be_one",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-23",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 5.5,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "can_be_one",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -2599,11 +2615,27 @@
           "after_hash": "c59ce7bc2a0c12e8b80ce32bd313de96c3dc37c7d16529cec02ca0b39bea9ed7"
         }
       ],
-      "checks": {},
+      "checks": {
+        "w2": {
+          "at": "2026-12-23",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 31,
+          "position": 49.7,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w2",
+          "lane": "can_be_one",
+          "top3": false
+        }
+      },
       "indexnow_at": "2026-12-11",
       "extra_queries": [
         "how many federal halfway houses are there in the us"
-      ]
+      ],
+      "inspected_at": "2026-12-23",
+      "indexed": true,
+      "indexed_at": "2026-12-23"
     },
     {
       "slug": "3-4-house-meaning",
