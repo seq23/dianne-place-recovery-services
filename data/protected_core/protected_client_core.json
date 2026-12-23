@@ -42,7 +42,7 @@
     },
     {
       "path": "app/blog/[slug]/page.tsx",
-      "sha256": "f4b60dfabf0674b23d531efd76cbed728537f55ac385a7583ab1e265b64827dc",
+      "sha256": "df24576a2a64ef3dc224af472bb64e0a68607e978d4cfb64a39bd5136b4e7b3f",
       "revision_note": "Re-recorded 2026-11-04 under explicit owner authorization to consolidate generated template content. Reviewed publication inventory replaces date-only fan-out; generated blog copy follows the requested page shape. Internal editorial identities, operational pages and all safety checks remain protected. See docs/reviews/PAGE_QUALITY_2026-11-04.md."
     },
     {
@@ -284,6 +284,15 @@
       ],
       "change": "The contact form had no destination: Submit reloaded the page, put the name, email and message in the page address, and sent nothing. It now opens the visitor's own email app addressed to the house inbox with the message filled in, says so, and shows the email and phone if nothing opens. Nothing typed is sent to or kept by the site.",
       "equivalence": "The consent line, the not-an-emergency and not-intake wording, the fields, the disclaimer box and the contact details are unchanged.",
+      "policy_note": "Byte-identity was deliberately re-baselined, not bypassed. The guard still fails on any further drift."
+    },
+    {
+      "date": "2026-12-23",
+      "files": [
+        "app/blog/[slug]/page.tsx"
+      ],
+      "change": "A guide section can carry a list, so three things a reader asks a recovery home about are shown as a list instead of one run of prose (search check, page shape).",
+      "equivalence": "The words shown are the same. Sections without a list render exactly as before.",
       "policy_note": "Byte-identity was deliberately re-baselined, not bypassed. The guard still fails on any further drift."
     }
   ],

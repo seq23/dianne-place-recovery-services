@@ -126,7 +126,9 @@
       "sections": [
         {
           "heading": "What should you ask about privacy and personal safety?",
-          "body": "Ask how bedrooms and bathrooms are assigned, whether belongings can be secured and how visitors enter the building. Find out who receives a complaint about another resident or staff member and whether there is an alternative contact if that person is involved. You can ask these questions without describing a past traumatic experience. A tour should help you understand the arrangements, not pressure you to share personal history to justify a concern."
+          "lead": "Ask:",
+          "list": ["How bedrooms and bathrooms are assigned", "Whether belongings can be secured", "How visitors enter the building"],
+          "body": "Find out who receives a complaint about another resident or staff member and whether there is an alternative contact if that person is involved. You can ask these questions without describing a past traumatic experience. A tour should help you understand the arrangements, not pressure you to share personal history to justify a concern."
         },
         {
           "heading": "How do parenting and caregiving affect the choice?",

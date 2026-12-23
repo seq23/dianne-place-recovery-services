@@ -37,7 +37,9 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     <section className="content-section">
       <article className="post-body">
         {guide.sections.map((section) => <section className="post-section" key={section.heading}>
-          <h2>{section.heading}</h2><p>{section.body}</p>
+          <h2>{section.heading}</h2>
+          {'list' in section && <><p>{section.lead}</p><ul>{section.list?.map((entry) => <li key={entry}>{entry}</li>)}</ul></>}
+          <p>{section.body}</p>
         </section>)}
         <h2>What can you check now?</h2>
         <ul>{guide.steps.map((step) => <li key={step}>{step}</li>)}</ul>
