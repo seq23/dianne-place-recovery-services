@@ -57,6 +57,14 @@ test('reviewed inventory controls rendering, sitemap, feeds and direct one-hop r
     assert.ok(llms.includes(route), `kept guide missing from llms.txt: ${route}`);
   }
   for (const from of Object.keys(pageQuality.redirects)) assert.ok(!fs.existsSync(`out${from}index.html`), `retired body still built: ${from}`);
+  // A section that carries a list in the data is built as a list, so the things
+  // a reader has to ask about never fold back into one run of prose.
+  const listed = pageQuality.guides.flatMap((guide) => guide.sections.filter((section) => section.list).map((section) => ({ guide, section })));
+  assert.ok(listed.length >= 1, 'the women-in-recovery questions are a list');
+  for (const { guide, section } of listed) {
+    const html = fs.readFileSync(`out${guide.route}index.html`, 'utf8');
+    for (const entry of section.list) assert.ok(html.includes(`<li>${entry}</li>`), `${guide.route} lost the list item: ${entry}`);
+  }
 });
 
 // Search Readiness b10/f6 (7 Nov 2026): every built page's title names the site by
