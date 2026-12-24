@@ -1,6 +1,6 @@
 {
   "property": "sc-domain:detoxdenver.org",
-  "collected_at": "2026-12-22T19:28:54.439Z",
+  "collected_at": "2026-12-24T16:29:49.499Z",
   "sitemap_url_count": 52,
   "inspected_this_run": 52,
   "daily_cap": 150,
@@ -8,13 +8,13 @@
   "counts_by_coverage_state": {
     "Submitted and indexed": 47,
     "Duplicate, Google chose different canonical than user": 1,
-    "Discovered - currently not indexed": 2,
-    "URL is unknown to Google": 2
+    "Discovered - currently not indexed": 3,
+    "URL is unknown to Google": 1
   },
   "results": [
     {
       "url": "https://detoxdenver.org/",
-      "inspected_at": "2026-12-22T19:28:27.939Z",
+      "inspected_at": "2026-12-24T16:29:24.760Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -26,7 +26,7 @@
     },
     {
       "url": "https://detoxdenver.org/about/",
-      "inspected_at": "2026-12-22T19:28:41.457Z",
+      "inspected_at": "2026-12-24T16:29:37.168Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -38,7 +38,7 @@
     },
     {
       "url": "https://detoxdenver.org/diannes-legacy/",
-      "inspected_at": "2026-12-22T19:28:27.927Z",
+      "inspected_at": "2026-12-24T16:29:24.747Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -50,7 +50,7 @@
     },
     {
       "url": "https://detoxdenver.org/recovery-housing/",
-      "inspected_at": "2026-12-22T19:28:15.170Z",
+      "inspected_at": "2026-12-24T16:29:11.357Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -62,7 +62,7 @@
     },
     {
       "url": "https://detoxdenver.org/future-services/",
-      "inspected_at": "2026-12-22T19:28:41.646Z",
+      "inspected_at": "2026-12-24T16:29:37.179Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -74,19 +74,19 @@
     },
     {
       "url": "https://detoxdenver.org/referrals/",
-      "inspected_at": "2026-12-22T19:28:41.549Z",
+      "inspected_at": "2026-12-24T16:29:37.171Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexingState": "INDEXING_ALLOWED",
       "googleCanonical": "https://detoxdenver.org/referrals/",
       "userCanonical": "https://detoxdenver.org/referrals/",
-      "lastCrawlTime": "2026-12-12T23:46:17Z",
+      "lastCrawlTime": "2026-12-24T03:05:24Z",
       "pageFetchState": "SUCCESSFUL"
     },
     {
       "url": "https://detoxdenver.org/resources/",
-      "inspected_at": "2026-12-22T19:28:48.056Z",
+      "inspected_at": "2026-12-24T16:29:43.338Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -98,7 +98,7 @@
     },
     {
       "url": "https://detoxdenver.org/answers/",
-      "inspected_at": "2026-12-22T19:28:48.087Z",
+      "inspected_at": "2026-12-24T16:29:43.334Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -110,7 +110,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/",
-      "inspected_at": "2026-12-22T19:28:41.840Z",
+      "inspected_at": "2026-12-24T16:29:37.180Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -122,7 +122,7 @@
     },
     {
       "url": "https://detoxdenver.org/blog/",
-      "inspected_at": "2026-12-22T19:28:41.535Z",
+      "inspected_at": "2026-12-24T16:29:37.161Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -134,7 +134,7 @@
     },
     {
       "url": "https://detoxdenver.org/contact/",
-      "inspected_at": "2026-12-22T19:28:41.481Z",
+      "inspected_at": "2026-12-24T16:29:37.162Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -146,19 +146,19 @@
     },
     {
       "url": "https://detoxdenver.org/privacy/",
-      "inspected_at": "2026-12-22T19:28:27.939Z",
+      "inspected_at": "2026-12-24T16:29:24.881Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexingState": "INDEXING_ALLOWED",
       "googleCanonical": "https://detoxdenver.org/privacy/",
       "userCanonical": "https://detoxdenver.org/privacy/",
-      "lastCrawlTime": "2026-12-14T15:34:59Z",
+      "lastCrawlTime": "2026-12-23T17:19:52Z",
       "pageFetchState": "SUCCESSFUL"
     },
     {
       "url": "https://detoxdenver.org/terms/",
-      "inspected_at": "2026-12-22T19:28:48.039Z",
+      "inspected_at": "2026-12-24T16:29:43.371Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -170,7 +170,7 @@
     },
     {
       "url": "https://detoxdenver.org/medical-disclaimer/",
-      "inspected_at": "2026-12-22T19:28:35.300Z",
+      "inspected_at": "2026-12-24T16:29:31.046Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -182,7 +182,7 @@
     },
     {
       "url": "https://detoxdenver.org/outcomes-disclaimer/",
-      "inspected_at": "2026-12-22T19:28:34.246Z",
+      "inspected_at": "2026-12-24T16:29:31.035Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -194,7 +194,7 @@
     },
     {
       "url": "https://detoxdenver.org/cookie-policy/",
-      "inspected_at": "2026-12-22T19:28:34.219Z",
+      "inspected_at": "2026-12-24T16:29:31.036Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -206,7 +206,7 @@
     },
     {
       "url": "https://detoxdenver.org/blog/2026-07-08-daily-sober-routines/",
-      "inspected_at": "2026-12-22T19:28:54.361Z",
+      "inspected_at": "2026-12-24T16:29:49.464Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -218,7 +218,7 @@
     },
     {
       "url": "https://detoxdenver.org/blog/2026-07-09-family-support/",
-      "inspected_at": "2026-12-22T19:28:54.439Z",
+      "inspected_at": "2026-12-24T16:29:49.469Z",
       "http_status": 200,
       "verdict": "NEUTRAL",
       "coverageState": "Duplicate, Google chose different canonical than user",
@@ -230,19 +230,19 @@
     },
     {
       "url": "https://detoxdenver.org/blog/2026-07-10-women-in-recovery/",
-      "inspected_at": "2026-12-22T19:28:34.219Z",
+      "inspected_at": "2026-12-24T16:29:31.068Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexingState": "INDEXING_ALLOWED",
       "googleCanonical": "https://detoxdenver.org/blog/2026-07-10-women-in-recovery/",
       "userCanonical": "https://detoxdenver.org/blog/2026-07-10-women-in-recovery/",
-      "lastCrawlTime": "2026-12-14T16:31:17Z",
+      "lastCrawlTime": "2026-12-23T23:57:29Z",
       "pageFetchState": "SUCCESSFUL"
     },
     {
       "url": "https://detoxdenver.org/blog/2026-07-11-lgbtq-recovery-support/",
-      "inspected_at": "2026-12-22T19:28:48.156Z",
+      "inspected_at": "2026-12-24T16:29:43.330Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -254,7 +254,7 @@
     },
     {
       "url": "https://detoxdenver.org/blog/2026-07-12-minority-recovery-support/",
-      "inspected_at": "2026-12-22T19:28:54.323Z",
+      "inspected_at": "2026-12-24T16:29:49.499Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -266,19 +266,19 @@
     },
     {
       "url": "https://detoxdenver.org/blog/2026-07-13-millennial-recovery/",
-      "inspected_at": "2026-12-22T19:28:48.180Z",
+      "inspected_at": "2026-12-24T16:29:43.356Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexingState": "INDEXING_ALLOWED",
       "googleCanonical": "https://detoxdenver.org/blog/2026-07-13-millennial-recovery/",
       "userCanonical": "https://detoxdenver.org/blog/2026-07-13-millennial-recovery/",
-      "lastCrawlTime": "2026-12-14T08:41:54Z",
+      "lastCrawlTime": "2026-12-23T23:19:59Z",
       "pageFetchState": "SUCCESSFUL"
     },
     {
       "url": "https://detoxdenver.org/blog/2026-07-14-gen-z-recovery/",
-      "inspected_at": "2026-12-22T19:28:48.106Z",
+      "inspected_at": "2026-12-24T16:29:43.335Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -290,7 +290,7 @@
     },
     {
       "url": "https://detoxdenver.org/blog/2026-07-15-referral-guidance/",
-      "inspected_at": "2026-12-22T19:28:34.232Z",
+      "inspected_at": "2026-12-24T16:29:31.003Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -302,7 +302,7 @@
     },
     {
       "url": "https://detoxdenver.org/blog/2026-07-16-relapse-prevention/",
-      "inspected_at": "2026-12-22T19:28:48.052Z",
+      "inspected_at": "2026-12-24T16:29:43.363Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -314,7 +314,7 @@
     },
     {
       "url": "https://detoxdenver.org/blog/2026-07-17-employment-and-education/",
-      "inspected_at": "2026-12-22T19:28:48.026Z",
+      "inspected_at": "2026-12-24T16:29:43.278Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -326,7 +326,7 @@
     },
     {
       "url": "https://detoxdenver.org/blog/2026-07-18-community-reintegration/",
-      "inspected_at": "2026-12-22T19:28:41.450Z",
+      "inspected_at": "2026-12-24T16:29:37.161Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -338,7 +338,7 @@
     },
     {
       "url": "https://detoxdenver.org/blog/2026-07-31-recovery-housing-readiness/",
-      "inspected_at": "2026-12-22T19:28:54.386Z",
+      "inspected_at": "2026-12-24T16:29:49.480Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -350,7 +350,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/womens-transitional-housing-programs/",
-      "inspected_at": "2026-12-22T19:28:15.034Z",
+      "inspected_at": "2026-12-24T16:29:11.398Z",
       "http_status": 200,
       "verdict": "NEUTRAL",
       "coverageState": "Discovered - currently not indexed",
@@ -362,31 +362,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/3-4-house-meaning/",
-      "inspected_at": "2026-12-22T19:28:15.018Z",
-      "http_status": 200,
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
-      "lastCrawlTime": null,
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
-    },
-    {
-      "url": "https://detoxdenver.org/questions/sober-living-homes-that-accept-insurance/",
-      "inspected_at": "2026-12-22T19:28:15.059Z",
-      "http_status": 200,
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
-      "lastCrawlTime": null,
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
-    },
-    {
-      "url": "https://detoxdenver.org/questions/sober-living-rules-and-regulations-california/",
-      "inspected_at": "2026-12-22T19:28:21.469Z",
+      "inspected_at": "2026-12-24T16:29:11.337Z",
       "http_status": 200,
       "verdict": "NEUTRAL",
       "coverageState": "Discovered - currently not indexed",
@@ -397,8 +373,32 @@
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
     },
     {
+      "url": "https://detoxdenver.org/questions/sober-living-homes-that-accept-insurance/",
+      "inspected_at": "2026-12-24T16:29:11.362Z",
+      "http_status": 200,
+      "verdict": "NEUTRAL",
+      "coverageState": "Discovered - currently not indexed",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "lastCrawlTime": null,
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://detoxdenver.org/questions/sober-living-rules-and-regulations-california/",
+      "inspected_at": "2026-12-24T16:29:18.641Z",
+      "http_status": 200,
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "lastCrawlTime": null,
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+    },
+    {
       "url": "https://detoxdenver.org/questions/how-many-federal-halfway-houses-are-there/",
-      "inspected_at": "2026-12-22T19:28:15.267Z",
+      "inspected_at": "2026-12-24T16:29:11.404Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -410,7 +410,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/can-you-leave-a-halfway-house-during-the-day/",
-      "inspected_at": "2026-12-22T19:28:21.510Z",
+      "inspected_at": "2026-12-24T16:29:18.549Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -422,7 +422,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/what-happens-if-you-leave-a-halfway-house/",
-      "inspected_at": "2026-12-22T19:28:15.023Z",
+      "inspected_at": "2026-12-24T16:29:11.376Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -434,7 +434,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/sober-living-houses-near-me-for-women/",
-      "inspected_at": "2026-12-22T19:28:15.081Z",
+      "inspected_at": "2026-12-24T16:29:11.359Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -446,7 +446,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/how-long-do-you-have-to-stay-in-sober-living/",
-      "inspected_at": "2026-12-22T19:28:21.728Z",
+      "inspected_at": "2026-12-24T16:29:18.554Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -458,7 +458,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/how-long-can-you-stay-in-transitional-housing/",
-      "inspected_at": "2026-12-22T19:28:34.213Z",
+      "inspected_at": "2026-12-24T16:29:31.042Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -470,7 +470,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/what-happens-if-you-relapse-in-sober-living/",
-      "inspected_at": "2026-12-22T19:28:27.915Z",
+      "inspected_at": "2026-12-24T16:29:24.825Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -482,7 +482,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/how-much-does-it-cost-to-live-in-a-sober-house/",
-      "inspected_at": "2026-12-22T19:28:21.458Z",
+      "inspected_at": "2026-12-24T16:29:18.638Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -494,7 +494,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/what-is-transitional-living-home/",
-      "inspected_at": "2026-12-22T19:28:21.495Z",
+      "inspected_at": "2026-12-24T16:29:18.564Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -506,7 +506,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/who-pays-for-sober-living-homes/",
-      "inspected_at": "2026-12-22T19:28:27.973Z",
+      "inspected_at": "2026-12-24T16:29:24.832Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -518,7 +518,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/can-you-leave-a-sober-living-home/",
-      "inspected_at": "2026-12-22T19:28:15.033Z",
+      "inspected_at": "2026-12-24T16:29:12.427Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -530,7 +530,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/free-sober-living-scholarships-colorado/",
-      "inspected_at": "2026-12-22T19:28:34.181Z",
+      "inspected_at": "2026-12-24T16:29:31.040Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -542,7 +542,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
-      "inspected_at": "2026-12-22T19:28:21.462Z",
+      "inspected_at": "2026-12-24T16:29:18.627Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -554,7 +554,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/can-halfway-house-residents-work/",
-      "inspected_at": "2026-12-22T19:28:21.493Z",
+      "inspected_at": "2026-12-24T16:29:18.610Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -566,7 +566,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/how-effective-are-halfway-houses/",
-      "inspected_at": "2026-12-22T19:28:28.015Z",
+      "inspected_at": "2026-12-24T16:29:24.739Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -578,7 +578,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/can-you-work-while-in-sober-living/",
-      "inspected_at": "2026-12-22T19:28:21.563Z",
+      "inspected_at": "2026-12-24T16:29:18.638Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -590,7 +590,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/what-is-a-recovery-residence/",
-      "inspected_at": "2026-12-22T19:28:41.434Z",
+      "inspected_at": "2026-12-24T16:29:37.179Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -602,7 +602,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/what-is-a-sober-living-house/",
-      "inspected_at": "2026-12-22T19:28:34.227Z",
+      "inspected_at": "2026-12-24T16:29:31.040Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -614,7 +614,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/how-does-transitional-housing-work/",
-      "inspected_at": "2026-12-22T19:28:27.866Z",
+      "inspected_at": "2026-12-24T16:29:24.741Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -626,7 +626,7 @@
     },
     {
       "url": "https://detoxdenver.org/questions/when-should-discharge-planning-be-initiated/",
-      "inspected_at": "2026-12-22T19:28:27.944Z",
+      "inspected_at": "2026-12-24T16:29:24.825Z",
       "http_status": 200,
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",

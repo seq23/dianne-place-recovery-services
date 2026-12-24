@@ -144,7 +144,9 @@
         },
         {
           "heading": "How do parenting and caregiving affect the choice?",
-          "body": "Ask directly whether children may live in or visit the home; do not assume a women’s residence offers either arrangement. Check transport, school or childcare logistics, visitor hours and any requirements that might conflict with caregiving. If legal custody or safety restrictions apply, seek qualified advice rather than relying on a housing website. Confirm what support is offered on site and what would require an outside provider. This guide does not claim that Dianne’s Place provides childcare or a women-only program."
+          "lead": "Ask directly whether children may live in or visit the home (do not assume a women’s residence offers either arrangement), and check:",
+          "list": ["Transport", "School or childcare logistics", "Visitor hours", "Any requirements that might conflict with caregiving"],
+          "body": "If legal custody or safety restrictions apply, seek qualified advice rather than relying on a housing website. Confirm what support is offered on site and what would require an outside provider. This guide does not claim that Dianne’s Place provides childcare or a women-only program."
         }
       ],
       "steps": [
