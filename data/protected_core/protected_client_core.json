@@ -42,7 +42,7 @@
     },
     {
       "path": "app/blog/[slug]/page.tsx",
-      "sha256": "44b3ad17702f94c4df6a372aea0208a5c55a9cc7e24a8371a6e25d64e7aa29fe",
+      "sha256": "6a6885a331a06746e06d91ef6548ea076dbac3be45afb161e1e0125b54010b8b",
       "revision_note": "Re-recorded 2026-11-04 under explicit owner authorization to consolidate generated template content. Reviewed publication inventory replaces date-only fan-out; generated blog copy follows the requested page shape. Internal editorial identities, operational pages and all safety checks remain protected. See docs/reviews/PAGE_QUALITY_2026-11-04.md."
     },
     {

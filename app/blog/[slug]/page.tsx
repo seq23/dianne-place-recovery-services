@@ -32,7 +32,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     <section className="page-hero">
       <h1>{item.title}</h1>
       <p className="definition" id="definition">{guide.definition}</p>
-      <p className="byline">Written and published by <a href="/about/">Dianne’s Place Recovery Services</a> ·<time dateTime={item.scheduledAt}>{item.scheduledAt}</time> · Updated <time dateTime={guide.updatedAt}>{guide.updatedAt}</time></p>
+      <p className="byline">Written and published by <a href="/about/">Dianne’s Place Recovery Services</a> · <time dateTime={item.scheduledAt}>{item.scheduledAt}</time> · Updated <time dateTime={guide.updatedAt}>{guide.updatedAt}</time></p>
     </section>
     <section className="content-section">
       <article className="post-body">
