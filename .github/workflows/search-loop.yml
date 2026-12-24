@@ -50,7 +50,7 @@ jobs:
       stage: ${{ github.event_name == 'pull_request' && 'validate' || inputs.stage || 'auto' }}
       # New pages join public/sitemap.xml (the push then fires the IndexNow ping
       # in search_intelligence.yml). Pure node, no install needed.
-      post_build_command: node scripts/seo/build_sitemap.mjs
+      post_build_command: node scripts/seo/link_question_byline.mjs && node scripts/seo/build_sitemap.mjs
     secrets:
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       CF2_ACCOUNT_ID: ${{ secrets.CF2_ACCOUNT_ID }}

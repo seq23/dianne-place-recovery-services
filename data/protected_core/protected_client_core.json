@@ -42,7 +42,7 @@
     },
     {
       "path": "app/blog/[slug]/page.tsx",
-      "sha256": "df24576a2a64ef3dc224af472bb64e0a68607e978d4cfb64a39bd5136b4e7b3f",
+      "sha256": "44b3ad17702f94c4df6a372aea0208a5c55a9cc7e24a8371a6e25d64e7aa29fe",
       "revision_note": "Re-recorded 2026-11-04 under explicit owner authorization to consolidate generated template content. Reviewed publication inventory replaces date-only fan-out; generated blog copy follows the requested page shape. Internal editorial identities, operational pages and all safety checks remain protected. See docs/reviews/PAGE_QUALITY_2026-11-04.md."
     },
     {
@@ -116,7 +116,7 @@
     },
     {
       "path": "components/PageHero.tsx",
-      "sha256": "1adb0cbc8fc8bedbb66437cbfcc9144500545d9a157ec9ce807dec7de32d0ded"
+      "sha256": "430d3b458f92889152a8627107f00e3a59ff6267ddec6d0ec1859672dc7b4c57"
     },
     {
       "path": "components/media/SiteImage.tsx",
@@ -293,6 +293,16 @@
       ],
       "change": "A guide section can carry a list, so three things a reader asks a recovery home about are shown as a list instead of one run of prose (search check, page shape).",
       "equivalence": "The words shown are the same. Sections without a list render exactly as before.",
+      "policy_note": "Byte-identity was deliberately re-baselined, not bypassed. The guard still fails on any further drift."
+    },
+    {
+      "date": "2026-12-24",
+      "files": [
+        "app/blog/[slug]/page.tsx",
+        "components/PageHero.tsx"
+      ],
+      "change": "Pages show who wrote them, with a link to About, and the guides' question block is headed with a question (weekly page quality check).",
+      "equivalence": "Same publisher as before, named in the same words. No disclaimer, licensure, admin or publishing behaviour changed.",
       "policy_note": "Byte-identity was deliberately re-baselined, not bypassed. The guard still fails on any further drift."
     }
   ],

@@ -4,43 +4,57 @@
     {
       "id": "answer-what-is-recovery-housing",
       "question": "What is recovery housing?",
-      "answer": "Recovery housing is a substance-free living environment designed to support people who are rebuilding routines, accountability, community, and stability during recovery.",
-      "targetRoutes": ["/recovery-housing/", "/resources/", "/", "/about/", "/diannes-legacy/", "/blog/", "/answers/"],
+      "answer": "Recovery housing is a substance-free living environment designed to support people who are rebuilding routines, accountability, community and stability during recovery. It is a place to live, not detox, treatment, therapy or emergency care, so ask each residence about its house rules, charges and daily expectations.",
+      "targetRoutes": ["/recovery-housing/", "/resources/", "/", "/about/", "/diannes-legacy/", "/blog/", "/answers/", "/referrals/"],
       "sourceIds": []
     },
     {
       "id": "answer-is-dianne-licensed-now",
       "question": "Is Dianne's Place a licensed treatment provider now?",
-      "answer": "The site is currently in pre-license mode. Public materials describe recovery housing, structured sober living, referral support, and services in development until licensure is active and validated.",
+      "answer": "The site is currently in pre-license mode. Public materials describe recovery housing, structured sober living, referral support and services in development until licensure is active and validated. Do not assume any licensed clinical treatment service is available unless the site clearly says so after licensure is active.",
       "targetRoutes": ["/future-services/", "/medical-disclaimer/", "/", "/about/", "/outcomes-disclaimer/", "/terms/"],
       "sourceIds": []
     },
     {
       "id": "answer-crisis",
       "question": "What should someone do in a crisis?",
-      "answer": "If someone is in immediate danger, call 911. If someone is experiencing a mental health or substance use crisis, call or text 988 for 24/7 support.",
+      "answer": "If someone is in immediate danger, call 911. If someone is experiencing a mental health or substance use crisis, call or text 988 for free, confidential, 24/7 support. The contact form and phone line on this site are not emergency services and cannot arrange urgent care.",
       "targetRoutes": ["/", "/contact/", "/blog/", "/answers/"],
       "sourceIds": ["source-988-lifeline"]
     },
     {
       "id": "answer-referral",
       "question": "Who can refer someone to Dianne's Place?",
-      "answer": "Individuals, family members, treatment providers, hospitals, therapists, case managers, probation and parole officers, social service agencies, and community partners may contact Dianne's Place to discuss fit and availability.",
-      "targetRoutes": ["/referrals/", "/"],
+      "answer": "Individuals, family members, treatment providers, hospitals, therapists, case managers, probation and parole officers, social service agencies and community partners may contact Dianne's Place to discuss fit and availability. A referral opens a conversation; it does not reserve a bed or confirm that anyone has been admitted.",
+      "targetRoutes": ["/referrals/", "/", "/recovery-housing/", "/resources/", "/contact/", "/blog/", "/answers/", "/diannes-legacy/"],
       "sourceIds": []
     },
     {
       "id": "answer-contact-sensitive",
       "question": "Should someone submit medical information through the contact form?",
-      "answer": "No. The general contact form is not a clinical intake, insurance verification, or emergency form. Sensitive health or urgent information should not be submitted through general contact forms.",
-      "targetRoutes": ["/contact/", "/privacy/", "/", "/cookie-policy/", "/terms/"],
+      "answer": "No. The general contact form is not a clinical intake, insurance verification or emergency form. Leave out diagnoses, records and other sensitive health details, and ask which secure process to use if information is genuinely needed. For immediate danger call 911, or call or text 988 for crisis support.",
+      "targetRoutes": ["/contact/", "/privacy/", "/", "/cookie-policy/", "/terms/", "/referrals/"],
       "sourceIds": ["source-hhs-hipaa-tracking"]
     },
     {
       "id": "answer-about-mission",
       "question": "What is the mission of Dianne's Place Recovery Services?",
-      "answer": "To provide recovery housing and connection-focused support that helps residents rebuild stability, confidence, healthy routines, and meaningful relationships, in a safe, structured, substance-free environment.",
+      "answer": "The mission is to provide recovery housing and connection-focused support that helps residents rebuild stability, confidence, healthy routines and meaningful relationships, in a safe, structured, substance-free environment. It is housing and support rather than clinical treatment, and recovery experiences vary from person to person.",
       "targetRoutes": ["/about/", "/diannes-legacy/"],
+      "sourceIds": []
+    },
+    {
+      "id": "answer-future-services-today",
+      "question": "What can you ask Dianne's Place about today?",
+      "answer": "You can ask about recovery housing, structured sober living, referral support and plain-language recovery resources. Ask what is currently available, what the house expects of residents and what the charges are. An inquiry does not confirm a vacancy or an admission, and it is not a clinical assessment.",
+      "targetRoutes": ["/future-services/", "/recovery-housing/", "/resources/"],
+      "sourceIds": []
+    },
+    {
+      "id": "answer-future-services-when",
+      "question": "How will you know when licensed services are available?",
+      "answer": "This site will say so clearly. Clinical treatment language appears only after licensure is active and validated, and no start date is published here. Until then, treat anything described as in development as not yet available, and ask a qualified medical professional about care you need now.",
+      "targetRoutes": ["/future-services/"],
       "sourceIds": []
     }
   ]
