@@ -132,7 +132,9 @@
         },
         {
           "heading": "How do parenting and caregiving affect the choice?",
-          "body": "Ask directly whether children may live in or visit the home; do not assume a women’s residence offers either arrangement. Check transport, school or childcare logistics, visitor hours and any requirements that might conflict with caregiving. If legal custody or safety restrictions apply, seek qualified advice rather than relying on a housing website. Confirm what support is offered on site and what would require an outside provider. This guide does not claim that Dianne’s Place provides childcare or a women-only program."
+          "lead": "Ask directly whether children may live in or visit the home (do not assume a women’s residence offers either arrangement), and check:",
+          "list": ["Transport", "School or childcare logistics", "Visitor hours", "Any requirements that might conflict with caregiving"],
+          "body": "If legal custody or safety restrictions apply, seek qualified advice rather than relying on a housing website. Confirm what support is offered on site and what would require an outside provider. This guide does not claim that Dianne’s Place provides childcare or a women-only program."
         }
       ],
       "steps": [
@@ -151,7 +153,7 @@
           "answer": "No. Ask whether children are permitted and whether any childcare is actually provided. Treat an unclear answer as an unresolved planning issue."
         }
       ],
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-24",
       "nextStep": "Choose the privacy, visitor or caregiving question that matters most to you and ask what the residence can confirm in writing.",
       "description": "What to ask when comparing recovery housing for women: sleeping spaces, privacy, visitors, complaints and the support each home actually provides.",
       "seoTitle": "Women in Recovery Housing"
