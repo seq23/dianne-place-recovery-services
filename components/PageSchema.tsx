@@ -26,6 +26,9 @@ export function PageSchema({ path, name, description, crumbs, faq, speakableSele
     description,
     isPartOf: { '@id': websiteId },
     about: { '@id': organizationId },
+    // The same organisation the visible byline names.
+    author: { '@id': organizationId },
+    publisher: { '@id': organizationId },
     inLanguage: 'en-US'
   };
   if (speakableSelectors?.length) {

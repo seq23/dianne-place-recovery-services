@@ -32,7 +32,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     <section className="page-hero">
       <h1>{item.title}</h1>
       <p className="definition" id="definition">{guide.definition}</p>
-      <p>Published by Dianne’s Place Recovery Services · <time dateTime={item.scheduledAt}>{item.scheduledAt}</time> · Updated <time dateTime={guide.updatedAt}>{guide.updatedAt}</time></p>
+      <p className="byline">Written and published by <a href="/about/">Dianne’s Place Recovery Services</a> · <time dateTime={item.scheduledAt}>{item.scheduledAt}</time> · Updated <time dateTime={guide.updatedAt}>{guide.updatedAt}</time></p>
     </section>
     <section className="content-section">
       <article className="post-body">
@@ -43,7 +43,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
         </section>)}
         <h2>What can you check now?</h2>
         <ul>{guide.steps.map((step) => <li key={step}>{step}</li>)}</ul>
-        <h2>What else should you know?</h2>
+        <h2>What do people often ask?</h2>
         {guide.faq.map((faq) => <section key={faq.question}><h3>{faq.question}</h3><p>{faq.answer}</p></section>)}
         <h2>Which sources explain recovery housing?</h2>
         <p>These planning questions are educational, not medical advice. For background, see:</p>

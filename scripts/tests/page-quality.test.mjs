@@ -107,6 +107,22 @@ test('every page that mounts PageFaq has at least one registry question', () => 
   assert.deepEqual(empty, [], `routes with no FAQ question: ${empty.join(', ')}`);
 });
 
+// Search Readiness q1/b5/c6 (24 Dec 2026): sampled pages had one or two FAQ entries and no
+// byline linked to About. Guides, the content pages and question pages keep both.
+test('guides and content pages carry at least three questions and a byline linked to About', () => {
+  for (const guide of pageQuality.guides) assert.ok(guide.faq.length >= 3, `${guide.route} has ${guide.faq.length} FAQ entries`);
+  const registry = JSON.parse(fs.readFileSync('data/aeo/answer_surface_registry.json', 'utf8'));
+  const content = ['/', '/about/', '/answers/', '/blog/', '/contact/', '/diannes-legacy/', '/future-services/', '/recovery-housing/', '/referrals/', '/resources/'];
+  for (const route of content) {
+    const n = registry.answerBlocks.filter((b) => b.targetRoutes.includes(route)).length;
+    assert.ok(n >= 3, `${route} has ${n} FAQ entries`);
+  }
+  const pages = fs.readdirSync('public/questions').filter((d) => fs.existsSync(`public/questions/${d}/index.html`));
+  assert.ok(pages.length > 0, 'zero question pages must fail');
+  const built = [...pages.map((p) => `public/questions/${p}/index.html`), 'out/future-services/index.html', `out${pageQuality.guides[0].route}index.html`];
+  for (const file of built) assert.match(fs.readFileSync(file, 'utf8'), /Written and published by (<!-- -->)?<a href="\/about\/">/, `${file} has no byline`);
+});
+
 // 22 Nov 2026 review of #20: the /questions/ template's classes had no rules, so the article ran
 // edge to edge, the header's right-aligned nav rule pushed the breadcrumb right, and the closing
 // contact link was a bare .button with no fill.

@@ -34,14 +34,18 @@
       "faq": [
         {
           "question": "Can recovery housing replace detox?",
-          "answer": "No. A housing inquiry cannot assess withdrawal or replace medical care. Ask a qualified medical professional about care needs before arranging a move."
+          "answer": "No. A housing inquiry cannot assess withdrawal or replace medical care, and recovery housing differs from detox and clinical treatment. Ask a qualified medical professional about care needs before arranging a move, and keep that conversation separate from questions about rules, charges and availability."
+        },
+        {
+          "question": "What should I ask about costs before applying?",
+          "answer": "Ask for the total charges, deposits, recurring fees and refund terms in writing before you apply. Do not assume recovery housing is free or paid for by health insurance. If you need financial help, ask which assistance is currently available and how to apply, without relying on a promise of funding."
         },
         {
           "question": "What if the house cannot meet my needs?",
-          "answer": "Ask for other resource options and keep the housing decision separate from clinical decisions. You do not need to accept an unsuitable residence to continue looking."
+          "answer": "Ask for other resource options and keep the housing decision separate from clinical decisions. You do not need to accept an unsuitable residence to continue looking. Write down which needs the home could not meet, such as transport or accessibility, and raise those first with the next residence."
         }
       ],
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-24",
       "nextStep": "Bring your questions about charges, access and house rules to a housing inquiry. Ask which arrangements are currently confirmed before planning a move.",
       "description": "Recovery housing is substance-free shared living with house rules and peer accountability, not detox or treatment. How to check if a home fits your needs.",
       "seoTitle": "Recovery Housing Readiness"
@@ -70,14 +74,18 @@
       "faq": [
         {
           "question": "Does every hour need an activity?",
-          "answer": "No. Allow unallocated time for rest and unexpected tasks. The purpose is a workable day, not a record of constant productivity."
+          "answer": "No. Allow unallocated time for rest and unexpected tasks. The purpose is a workable day, not a record of constant productivity. Start with commitments that already have fixed times, add travel, meals and rest, and keep the first version small enough to use on a low-energy day."
+        },
+        {
+          "question": "What should I do when my routine breaks down?",
+          "answer": "Use a fallback you wrote beside each essential activity. A missed bus might mean contacting the appointment office; a late shift might mean arranging a curfew exception in advance. If sleep, concentration or distress is affecting daily functioning, discuss it with a qualified professional rather than treating a schedule as medical care."
         },
         {
           "question": "Who should see my timetable?",
-          "answer": "Share only what is needed for coordination. House staff may need to know an agreed absence; that does not mean every personal appointment needs to be discussed with other residents."
+          "answer": "Share only what is needed for coordination. House staff may need to know about an agreed absence; that does not mean every personal appointment needs to be discussed with other residents. Before relying on a schedule, ask the residence about curfews, meetings and how shift exceptions are approved."
         }
       ],
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-24",
       "nextStep": "Take your draft timetable to a housing conversation and ask about curfews, meetings and shift exceptions before relying on the schedule.",
       "description": "A daily recovery routine is a plan of ordinary activities: meals, sleep, appointments, work and support. How to build one that fits your life and your home.",
       "seoTitle": "Daily Routines in Recovery"
@@ -106,14 +114,18 @@
       "faq": [
         {
           "question": "Can I contact a residence on someone else’s behalf?",
-          "answer": "You can ask about general arrangements. Admission discussions and sharing personal information should involve the person and the residence’s consent process."
+          "answer": "You can ask about general arrangements. Admission discussions and sharing personal information should involve the person and the residence’s consent process. A provider may listen to a relative’s concerns while being unable to disclose information back, so ask how consent works rather than assuming family status gives access."
+        },
+        {
+          "question": "How can a family help with money or housing?",
+          "answer": "Say specifically which expenses you can cover, whether guests are allowed in your home and how changes will be discussed. Do not promise housing or money you cannot reliably provide, and do not promise that a residence will admit someone or that a particular outcome will follow."
         },
         {
           "question": "What if we disagree about the next step?",
-          "answer": "Name the disagreement and the limits of your own help. Avoid presenting a family preference as clinical advice. A qualified professional can address clinical questions."
+          "answer": "Name the disagreement and the limits of your own help. Avoid presenting a family preference as clinical advice; a qualified professional can address clinical questions. Keep disagreements about family roles separate from urgent safety decisions, and let the adult decide whom to include in conversations about their housing."
         }
       ],
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-24",
       "nextStep": "Agree with your loved one what you may ask, then request general housing information within that permission. Keep private records out of the inquiry.",
       "description": "How families can give practical support in recovery, such as rides, listening and agreed boundaries, while respecting the adult's choices and privacy.",
       "seoTitle": "Family Support in Recovery"
@@ -146,11 +158,15 @@
       "faq": [
         {
           "question": "Do I need to disclose trauma during a housing inquiry?",
-          "answer": "You can explain a practical accommodation or privacy need without giving a detailed history. Ask what information is required, why it is needed and who will see it."
+          "answer": "You can explain a practical accommodation or privacy need without giving a detailed history. Ask what information is required, why it is needed and who will see it. A tour should help you understand the arrangements, not pressure you to share personal history to justify a concern."
+        },
+        {
+          "question": "What should I ask about complaints before moving in?",
+          "answer": "Ask who receives a complaint about another resident or staff member, and whether there is an alternative contact if that person is involved. Request the visitor and overnight guest policies in writing, and check how bedrooms, bathrooms and belongings are arranged before you agree to move."
         },
         {
           "question": "Does a women’s home automatically offer childcare?",
-          "answer": "No. Ask whether children are permitted and whether any childcare is actually provided. Treat an unclear answer as an unresolved planning issue."
+          "answer": "No. Ask whether children are permitted and whether any childcare is actually provided. Treat an unclear answer as an unresolved planning issue. Also check transport, school logistics and visitor hours. This guide does not claim that Dianne’s Place provides childcare or a women-only program."
         }
       ],
       "updatedAt": "2026-12-24",
@@ -182,14 +198,18 @@
       "faq": [
         {
           "question": "Must I be out to everyone in the house?",
-          "answer": "Ask what information the residence needs for admission and what it shares with others. Discuss privacy expectations before supplying details you do not want circulated."
+          "answer": "Ask what information the residence needs for admission and what it shares with others. Discuss privacy expectations before supplying details you do not want circulated. If identity privacy matters to you, ask what appears on shared lists, mail or messages to emergency contacts, and who can see it."
+        },
+        {
+          "question": "Can house rules affect my outside support?",
+          "answer": "They can, so check before you move. Ask whether the rules leave room for existing appointments, chosen support groups and contact with trusted people. Ask whether a religious activity or meeting is required, optional or replaceable. A statement of welcome does not mean a house offers specialized clinical care."
         },
         {
           "question": "How should I evaluate a home that says everyone is welcome?",
-          "answer": "Ask for concrete examples of its written policies and complaint process. Evaluate the actual arrangements rather than relying on the wording of an advertisement."
+          "answer": "Ask for concrete examples of its written policies and complaint process. Evaluate the actual arrangements rather than relying on the wording of an advertisement. Ask how names, pronouns, room assignments and harassment are handled, and who applies the policy when residents disagree with one another."
         }
       ],
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-24",
       "nextStep": "Ask how room assignments, names and harassment concerns are handled. Decide whether the answers meet your privacy expectations before discussing admission.",
       "description": "LGBTQ+ recovery support respects identity, name and privacy. How to check a home's admission, room, visitor and complaint policies, not just its slogan.",
       "seoTitle": "LGBTQ+ Recovery Support"
@@ -218,14 +238,18 @@
       "faq": [
         {
           "question": "Is a diverse resident group enough to show a good fit?",
-          "answer": "No. Consider how rules are applied, how concerns are heard and whether your own practical needs can be met. Demographics alone do not answer those questions."
+          "answer": "No. Consider how rules are applied, how concerns are heard and whether your own practical needs can be met. Demographics alone do not answer those questions. Ask who receives concerns about racist language or unequal treatment, how a complaint is documented and what alternative contact exists."
+        },
+        {
+          "question": "How do I ask about food, language or religious practice?",
+          "answer": "Explain the practical arrangement you need, without feeling obliged to represent a whole community. Ask whether important information is available in a language you understand and how misunderstandings are resolved. A residence should be able to say what it can accommodate and what remains uncertain before you decide."
         },
         {
           "question": "Can a trusted person help with an inquiry?",
-          "answer": "Ask the residence how to include that person with your permission. Clarify whether they are helping with language, logistics or another task and what information may be shared."
+          "answer": "Ask the residence how to include that person with your permission. Clarify whether they are helping with language, logistics or another task, and what information may be shared. If an interpreter or trusted person will join the conversation, ask about consent and privacy before it begins."
         }
       ],
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-24",
       "nextStep": "Explain the language, food or observance arrangement you need and ask whether it can be met. Request a clear answer about unresolved details.",
       "description": "Culturally respectful recovery support takes language, beliefs and community seriously. What to check in a residence beyond broad claims of diversity.",
       "seoTitle": "Culturally Respectful Recovery"
@@ -254,14 +278,18 @@
       "faq": [
         {
           "question": "Should I fix every outstanding task before moving?",
-          "answer": "Focus first on requirements for a safe, workable move. Identify which other tasks have deadlines and which can be addressed after housing arrangements are clearer."
+          "answer": "Focus first on the requirements for a safe, workable move. Identify which other tasks have deadlines, such as a rent notice, work shift or document renewal, and which can be addressed after housing arrangements are clearer. Ask the relevant organization what arrangements are available rather than assuming one consequence."
+        },
+        {
+          "question": "What if house rules clash with my job or caregiving?",
+          "answer": "Compare curfews, required meetings, transport and guest policies with your shifts or caregiving before signing an agreement. Ask what exceptions exist and who can approve them. If a conflict cannot be resolved, it may be a practical mismatch rather than a failure to commit."
         },
         {
           "question": "Can a residence promise work or financial stability?",
-          "answer": "Do not infer that from general support language. Ask which practical resources it actually provides and make your own plan for income and expenses."
+          "answer": "Do not infer that from general support language. Ask which practical resources it actually provides and make your own plan for income and expenses. For debt, employment rights or family-law questions, seek qualified advice; a recovery guide cannot determine legal obligations or guarantee an arrangement with an employer."
         }
       ],
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-24",
       "nextStep": "Compare your deadlines and responsibilities with the residence’s commitments. Ask about any conflict before accepting an arrangement that may not fit.",
       "description": "How adults in recovery can sort housing, work, bills and relationships, and decide what has to happen first, with the support they choose.",
       "seoTitle": "Rebuilding Work and Daily Life"
@@ -290,14 +318,18 @@
       "faq": [
         {
           "question": "Do my parents have to handle the inquiry?",
-          "answer": "Ask about eligibility and the agreement directly. Adult applicants can clarify whom they want involved; arrangements for minors require specific confirmation from the provider."
+          "answer": "Ask about eligibility and the resident agreement directly. Adult applicants can clarify whom they want involved; arrangements for minors require specific confirmation from the provider. If you want a parent, trusted adult or student support worker to help, tell the residence what their role should be."
+        },
+        {
+          "question": "How can I protect my privacy as a young adult?",
+          "answer": "Ask how messages and emergency contacts are handled before you share details. You may want logistical help without sharing everything private. Avoid posting residence locations, other residents’ identities or personal recovery information in group chats without permission, and take clinical or safety questions to qualified support."
         },
         {
           "question": "What if I need to pause study?",
-          "answer": "Ask your institution about its actual leave and return policies. Do not assume housing admission changes enrollment, funding or attendance obligations."
+          "answer": "Ask your institution about its actual leave and return policies. Do not assume that housing admission changes enrollment, funding or attendance obligations. If you stay enrolled, compare term dates, travel and attendance requirements with house commitments, including any required meeting or curfew, before you agree to move."
         }
       ],
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-24",
       "nextStep": "Write down your class or work schedule and choose whom you want involved. Ask about eligibility and contact arrangements before making plans.",
       "description": "Young adult recovery support: coordinating housing, study, work and relationships, and what a housing conversation should explain about costs and consent.",
       "seoTitle": "Young Adults in Early Recovery"
@@ -326,14 +358,18 @@
       "faq": [
         {
           "question": "Does sending a referral reserve a bed?",
-          "answer": "No. Ask the receiving residence to confirm availability, eligibility and any agreement. Do not arrange arrival on the strength of an unanswered message."
+          "answer": "No. Ask the receiving residence to confirm availability, eligibility and any agreement. A referral is a request to explore fit, not an admission or a clinical assessment. Do not arrange arrival on the strength of an unanswered message, and record which questions are still open."
+        },
+        {
+          "question": "Who manages care if discharge is approaching?",
+          "answer": "The responsible care team should manage the care plan; a website inquiry is not a completed transfer. Clinical decisions stay with qualified professionals, and housing decisions stay with the applicant and residence. Dianne’s Place is not an emergency destination or a confirmed placement service through this guide."
         },
         {
           "question": "Can records be attached to a general inquiry?",
-          "answer": "Do not use public inquiry channels for health records. Ask whether information is needed and which secure process the receiving organization authorizes."
+          "answer": "Do not use public inquiry channels for health records. Ask whether information is needed and which secure process the receiving organization authorizes. A first inquiry can cover the general housing timeline, the person’s preferred contact method and outstanding questions about transport, accessibility, documents and charges."
         }
       ],
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-24",
       "nextStep": "Confirm the inquiry channel and consent arrangements before sending a handoff. Wait for an explicit admission decision before organizing arrival.",
       "description": "A recovery housing referral explores whether a home may fit. It is not an admission or a bed guarantee. What referral partners can prepare before calling.",
       "seoTitle": "Preparing a Recovery Referral"
@@ -362,14 +398,18 @@
       "faq": [
         {
           "question": "Is a written plan a substitute for treatment?",
-          "answer": "No. Discuss clinical needs with a qualified professional. This page covers practical preparation and housing questions, not individualized medical advice."
+          "answer": "No. A written plan complements professional care; it cannot predict events, guarantee sobriety or decide what medical response is needed. Discuss clinical needs with a qualified professional. This page covers practical preparation and housing questions, such as who to contact and how to leave an unhelpful setting."
+        },
+        {
+          "question": "What should I ask a residence about substance use policy?",
+          "answer": "Ask for the written policy on substance use, returning after an absence, belongings and requests for a different level of support. Knowing the process beforehand makes expectations clearer, although it does not predict how one situation will be handled. Questions about withdrawal or medication belong with medical professionals."
         },
         {
           "question": "What if someone is in immediate danger?",
-          "answer": "Call 911. For mental health or substance use crisis support, call or text 988. A housing contact form is not monitored as an emergency service."
+          "answer": "Call 911. For mental health or substance use crisis support, call or text 988. A possible overdose needs emergency help, so do not delay while trying to resolve a house rule. A housing contact form is not monitored as an emergency service and cannot arrange urgent care."
         }
       ],
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-24",
       "nextStep": "Ask about the written house policy while planning calmly. For immediate danger call 911; a non-emergency housing message cannot arrange urgent care.",
       "description": "A support plan for difficult situations lists warning signs, people to contact and ways to leave a setting. It complements professional care, not replaces it.",
       "seoTitle": "Planning for Relapse Triggers"
@@ -398,14 +438,18 @@
       "faq": [
         {
           "question": "Do I have to discuss recovery at an interview?",
-          "answer": "This guide cannot decide disclosure or employment-law questions for you. Seek appropriate advice if needed and ask about the role’s practical requirements."
+          "answer": "This guide cannot decide disclosure or employment-law questions for you; seek appropriate advice if you need it. You can begin with a practical question about the role’s schedule, leave or accommodation process without telling everyone involved your personal history. Ask what the job actually requires."
+        },
+        {
+          "question": "What should I check before taking a job or course?",
+          "answer": "Get the timetable, start location, travel requirements and any equipment or document list. Compare them with curfews, house activities and existing appointments. Count the time and cost of getting there, since a role can be hard to keep if the last bus leaves before a shift ends."
         },
         {
           "question": "Can I study while living in recovery housing?",
-          "answer": "Ask the residence and institution about their actual requirements. Check attendance, online access, quiet space and any schedule conflicts before committing."
+          "answer": "Ask the residence and the institution about their actual requirements. Check attendance, online access, quiet study space and any schedule conflicts before committing. Compare class times and travel with curfews and required house activities, and keep a copy of the arrangement so changes can be discussed clearly."
         }
       ],
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-24",
       "nextStep": "Take the actual shift or class times to a housing inquiry. Ask how travel, required activities and curfews would fit together.",
       "description": "Planning work or school in recovery: check whether a job or course fits current housing, transport and support. Small steps, not everything at once.",
       "seoTitle": "Work, School and Stability"
@@ -434,14 +478,18 @@
       "faq": [
         {
           "question": "Do I need to reconnect with everyone from before?",
-          "answer": "No. You can choose which relationships to resume and what boundaries you want. Belonging does not require disclosing your location or accepting unwanted contact."
+          "answer": "No. You can choose which relationships to resume and what boundaries you want. Belonging does not require disclosing your location or accepting unwanted contact. Reconnecting with relatives or old friends is a separate choice from trying a community activity, and you set the pace for both."
+        },
+        {
+          "question": "Where should I start if several basics are missing?",
+          "answer": "Choose a task that unlocks another, such as identifying the documents needed for a local service or learning the route to an appointment. Keep a simple record of each answer and the next action. Do not send identification documents to a contact you have not verified."
         },
         {
           "question": "Where can I find local options?",
-          "answer": "Use the resources page as a starting point and verify details with each organization. This site does not confirm eligibility, appointments or availability at outside services."
+          "answer": "Use the resources page on this site as a starting point and verify details with each organization. Contact it directly to confirm eligibility, hours and required documents before traveling. This site does not confirm eligibility, appointments or availability at outside services, and a directory listing is not a guarantee."
         }
       ],
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-24",
       "nextStep": "Pick one community activity or resource you want to reach. Ask how the residence’s location and expectations would affect that plan.",
       "description": "Community reintegration means rebuilding everyday connections after time away, at the person's own pace. Practical first steps after treatment or a setback.",
       "seoTitle": "Reconnecting After Treatment"
