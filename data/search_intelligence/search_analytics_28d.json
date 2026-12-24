@@ -1,28 +1,28 @@
 {
   "property": "sc-domain:detoxdenver.org",
-  "start_date": "2026-11-23",
-  "end_date": "2026-12-20",
-  "collected_at": "2026-12-22T19:28:08.346Z",
+  "start_date": "2026-11-25",
+  "end_date": "2026-12-22",
+  "collected_at": "2026-12-24T16:29:04.693Z",
   "totals": {
     "clicks": 4,
-    "impressions": 789,
-    "ctr": 0.005069708491761723,
-    "position": 10.55893536121673
+    "impressions": 741,
+    "ctr": 0.005398110661268556,
+    "position": 10.871794871794872
   },
   "pages": [
     {
       "page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
       "clicks": 2,
-      "impressions": 330,
-      "ctr": 0.006060606060606061,
-      "position": 7.651515151515151
+      "impressions": 309,
+      "ctr": 0.006472491909385114,
+      "position": 7.741100323624596
     },
     {
       "page": "https://detoxdenver.org/questions/do-sober-living-homes-provide-meals/",
       "clicks": 1,
-      "impressions": 255,
-      "ctr": 0.00392156862745098,
-      "position": 5.2784313725490195
+      "impressions": 233,
+      "ctr": 0.004291845493562232,
+      "position": 5.283261802575107
     },
     {
       "page": "https://detoxdenver.org/questions/free-sober-living-scholarships-colorado/",
@@ -125,9 +125,9 @@
     {
       "page": "https://detoxdenver.org/questions/how-long-can-you-stay-in-transitional-housing/",
       "clicks": 0,
-      "impressions": 51,
+      "impressions": 47,
       "ctr": 0,
-      "position": 8.666666666666668
+      "position": 8.872340425531915
     },
     {
       "page": "https://detoxdenver.org/questions/how-long-do-you-have-to-stay-in-sober-living/",
@@ -212,13 +212,6 @@
       "impressions": 9,
       "ctr": 0,
       "position": 45.22222222222222
-    },
-    {
-      "page": "https://detoxdenver.org/resources/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2
     }
   ],
   "query_pages": [
@@ -226,9 +219,9 @@
       "query": "can you leave a halfway house",
       "page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
       "clicks": 1,
-      "impressions": 27,
-      "ctr": 0.037037037037037035,
-      "position": 9.444444444444445
+      "impressions": 24,
+      "ctr": 0.041666666666666664,
+      "position": 9.541666666666666
     },
     {
       "query": "do sober living homes provide meals",
@@ -298,9 +291,9 @@
       "query": "can you leave a halfway house during the day",
       "page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
       "clicks": 0,
-      "impressions": 35,
+      "impressions": 34,
       "ctr": 0,
-      "position": 12.057142857142857
+      "position": 12.382352941176471
     },
     {
       "query": "can you leave a halfway house during the day",
@@ -442,9 +435,9 @@
       "query": "halfway house can you leave",
       "page": "https://detoxdenver.org/questions/can-halfway-house-residents-leave/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6.333333333333333
+      "position": 9
     },
     {
       "query": "halfway house for federal inmates near me",
