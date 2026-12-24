@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "receipt_id": "2026-12-23T20-30-16.951Z-51430814140",
-  "attempted_at": "2026-12-23T20:30:16.951Z",
+  "receipt_id": "2026-12-24T20-10-38.749Z-51658957329",
+  "attempted_at": "2026-12-24T20:10:38.749Z",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
@@ -15,7 +15,7 @@
   "sitemap_refresh": {
     "status": "SUCCESS",
     "sitemap_url": "https://detoxdenver.org/sitemap.xml",
-    "sitemap_sha256": "fc64f7314ab73d954d79595e6e921bc1fd2da7607a885786b6dfb3851434f300",
+    "sitemap_sha256": "ae7b592abe29498a3b91182861e47828c4578ff82c76eeca61ef1b745f1e66f3",
     "url_count": 52
   },
   "indexnow": {
@@ -63,7 +63,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-12T23:46:17Z"
+        "last_crawl_time": "2026-12-24T17:20:41Z"
       },
       {
         "url": "https://detoxdenver.org/resources/",
@@ -171,7 +171,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-14T08:41:54Z"
+        "last_crawl_time": "2026-12-23T23:19:59Z"
       },
       {
         "url": "https://detoxdenver.org/blog/2026-07-12-minority-recovery-support/",
@@ -198,7 +198,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-14T16:31:17Z"
+        "last_crawl_time": "2026-12-23T23:57:29Z"
       },
       {
         "url": "https://detoxdenver.org/blog/2026-07-09-family-support/",
@@ -223,7 +223,7 @@
   "durable_receipt": {
     "status": "SUCCESS",
     "latest_path": "data/distribution/provider_receipt.json",
-    "history_path": "data/distribution/receipts/2026-12-23T20-30-16.951Z-51430814140.json"
+    "history_path": "data/distribution/receipts/2026-12-24T20-10-38.749Z-51658957329.json"
   },
   "observation_feedback": {
     "status": "SUCCESS",
