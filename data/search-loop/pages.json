@@ -1449,7 +1449,11 @@
       "inspected_at": "2026-11-25",
       "indexed": true,
       "indexed_at": "2026-11-25",
-      "winner": "2026-11-25"
+      "winner": "2026-11-25",
+      "refreshed": {
+        "at": "2026-12-25",
+        "changes": []
+      }
     },
     {
       "slug": "do-sober-living-homes-provide-meals",
