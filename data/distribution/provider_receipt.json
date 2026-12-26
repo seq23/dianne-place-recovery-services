@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "receipt_id": "2026-12-25T20-03-03.210Z-51840480085",
-  "attempted_at": "2026-12-25T20:03:03.210Z",
+  "receipt_id": "2026-12-26T13-39-55.228Z-51955661251",
+  "attempted_at": "2026-12-26T13:39:55.228Z",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
@@ -54,7 +54,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-14T22:46:30Z"
+        "last_crawl_time": "2026-12-24T01:50:04Z"
       },
       {
         "url": "https://detoxdenver.org/referrals/",
@@ -223,7 +223,7 @@
   "durable_receipt": {
     "status": "SUCCESS",
     "latest_path": "data/distribution/provider_receipt.json",
-    "history_path": "data/distribution/receipts/2026-12-25T20-03-03.210Z-51840480085.json"
+    "history_path": "data/distribution/receipts/2026-12-26T13-39-55.228Z-51955661251.json"
   },
   "observation_feedback": {
     "status": "SUCCESS",
