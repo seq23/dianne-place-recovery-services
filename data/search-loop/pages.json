@@ -1388,7 +1388,11 @@
       "indexnow_at": "2026-11-09",
       "inspected_at": "2026-11-25",
       "indexed": true,
-      "indexed_at": "2026-11-25"
+      "indexed_at": "2026-11-25",
+      "refreshed": {
+        "at": "2026-12-26",
+        "changes": []
+      }
     },
     {
       "slug": "can-halfway-house-residents-work",

@@ -3,18 +3,18 @@
   "week": "2026-W52",
   "site": "detoxdenver.org",
   "tier": "friend",
-  "generated_at": "2026-12-25T18:53:52.164Z",
+  "generated_at": "2026-12-26T12:31:10.708Z",
   "state": "off",
   "published": 0,
   "indexed": 20,
   "pace": 0,
   "ai_visitors": 0,
-  "ai_bot_hits": 115,
+  "ai_bot_hits": 123,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 6,
+  "held_by_cap": 3,
   "redirected": [],
   "cap": {
     "max_live_pages": 27,
@@ -27,7 +27,7 @@
     "site config lowers the mode to off",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
     "BUILD skipped: mode=off",
-    "NAMED NOTE [REFRESH_NOTHING_CHANGED] 12 page(s) due, 1 checked, 0 changed"
+    "NAMED NOTE [REFRESH_NOTHING_CHANGED] 11 page(s) due, 1 checked, 0 changed"
   ],
   "lanes": {
     "ratio": {
@@ -128,5 +128,5 @@
     "red": true
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/51832299115"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/51948043592"
 }
