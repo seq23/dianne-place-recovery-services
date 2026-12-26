@@ -18,11 +18,13 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   const item = items.find((entry) => entry.slug === params.slug);
   const guide = quality.guides.find((entry) => entry.id === item?.id);
   if (!item || !guide) notFound();
+  // The calendar title is a protected editorial identity; a guide may set the heading readers see.
+  const heading = (guide as { heading?: string }).heading || item.title;
   const schema = {
     '@context': 'https://schema.org', '@type': 'Article',
     '@id': `${absoluteUrl(item.routeTarget)}#article`,
     mainEntityOfPage: { '@id': `${absoluteUrl(item.routeTarget)}#webpage` },
-    url: absoluteUrl(item.routeTarget), headline: item.title,
+    url: absoluteUrl(item.routeTarget), headline: heading,
     author: organizationRef(),
     publisher: { '@id': organizationId }, image: absoluteUrl('/og-image.png'),
     datePublished: item.scheduledAt, dateModified: guide.updatedAt,
@@ -30,7 +32,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   };
   return <main>
     <section className="page-hero">
-      <h1>{item.title}</h1>
+      <h1>{heading}</h1>
       <p className="definition" id="definition">{guide.definition}</p>
       <p className="byline">Written and published by <a href="/about/">Dianne’s Place Recovery Services</a> · <time dateTime={item.scheduledAt}>{item.scheduledAt}</time> · Updated <time dateTime={guide.updatedAt}>{guide.updatedAt}</time></p>
     </section>
@@ -59,6 +61,6 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
       <DisclaimerBox />
     </section>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-    <PageSchema path={item.routeTarget} name={item.title} description={guide.definition} crumbs={[{ name: 'Blog', path: '/blog/' }]} faq={guide.faq} />
+    <PageSchema path={item.routeTarget} name={heading} description={guide.definition} crumbs={[{ name: 'Blog', path: '/blog/' }]} faq={guide.faq} />
   </main>;
 }

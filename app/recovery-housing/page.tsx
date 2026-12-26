@@ -23,21 +23,21 @@ export default function RecoveryHousingPage() {
         <SiteImage slotId="recovery-housing-kitchen" />
         <div className="card-grid">
           <article className="card">
-            <h2>Community and Compassion</h2>
+            <h2>What kind of community will you live in?</h2>
             <p>
               Residents are welcomed into a supportive environment where dignity, respect, and
               meaningful connection are central to daily life.
             </p>
           </article>
           <article className="card">
-            <h2>Structure and Accountability</h2>
+            <h2>What structure and accountability should you expect?</h2>
             <p>
               The housing model emphasizes routines, personal responsibility, healthy boundaries,
               recovery participation, and progress toward independent living.
             </p>
           </article>
           <article className="card">
-            <h2>Growth and Connection</h2>
+            <h2>How do residents grow and stay connected?</h2>
             <p>
               Dianne&apos;s Place helps residents connect with peer support, community resources,
               employment and education pathways, and appropriate outside care.
