@@ -10,7 +10,7 @@
     },
     {
       "path": "app/about/page.tsx",
-      "sha256": "575b008b92d6982bf6a10e45580c2e5bb9a1e11d579dd401920b487e71faa433"
+      "sha256": "5748450eace925dcef90b5c0f93cff45cc40c23b9060eaadb4e1ecbd016cb8ac"
     },
     {
       "path": "app/admin/content/ContentOpsDashboard.tsx",
@@ -42,7 +42,7 @@
     },
     {
       "path": "app/blog/[slug]/page.tsx",
-      "sha256": "6a6885a331a06746e06d91ef6548ea076dbac3be45afb161e1e0125b54010b8b",
+      "sha256": "05e0394577d047e5986f69f753db904d28cc6fc6bb5a4be04f95901ecab312c4",
       "revision_note": "Re-recorded 2026-11-04 under explicit owner authorization to consolidate generated template content. Reviewed publication inventory replaces date-only fan-out; generated blog copy follows the requested page shape. Internal editorial identities, operational pages and all safety checks remain protected. See docs/reviews/PAGE_QUALITY_2026-11-04.md."
     },
     {
@@ -88,7 +88,7 @@
     },
     {
       "path": "app/recovery-housing/page.tsx",
-      "sha256": "140879e88e557d985adecb41b5bbccab8b645e5f5ecdda93f8fabb9d2b0ff145"
+      "sha256": "a6b917fc2bdbe7362dd3f525f629a2f53de5df0fca135453b5a88fbf0ce81bcc"
     },
     {
       "path": "app/referrals/page.tsx",
@@ -303,6 +303,17 @@
       ],
       "change": "Pages show who wrote them, with a link to About, and the guides' question block is headed with a question (weekly page quality check).",
       "equivalence": "Same publisher as before, named in the same words. No disclaimer, licensure, admin or publishing behaviour changed.",
+      "policy_note": "Byte-identity was deliberately re-baselined, not bypassed. The guard still fails on any further drift."
+    },
+    {
+      "date": "2026-12-26",
+      "files": [
+        "app/about/page.tsx",
+        "app/recovery-housing/page.tsx",
+        "app/blog/[slug]/page.tsx"
+      ],
+      "change": "Search Readiness q1/b3 (owner, 1 Nov 2026: \"u can do what u want to detoxdenver.org\"): the card headings on About and Recovery Housing are phrased as questions, and a guide may set the heading shown in its H1 so it names the page subject (women in recovery guide).",
+      "equivalence": "Body copy, calendar titles, disclaimers, licensure, admin and publishing behaviour are unchanged. No new claims.",
       "policy_note": "Byte-identity was deliberately re-baselined, not bypassed. The guard still fails on any further drift."
     }
   ],

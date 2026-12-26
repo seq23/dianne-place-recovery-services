@@ -18,21 +18,21 @@ export default function AboutPage() {
       <section className="content-section">
         <div className="card-grid">
           <article className="card">
-            <h2>Mission</h2>
+            <h2>What is our mission?</h2>
             <p>
               To provide recovery housing and connection-focused support that helps residents rebuild
               stability, confidence, healthy routines, and meaningful relationships.
             </p>
           </article>
           <article className="card">
-            <h2>Values</h2>
+            <h2>What values guide Dianne&apos;s Place?</h2>
             <p>
               Compassion, dignity, hope, accountability, community, integrity, growth, and second
               chances guide the way Dianne&apos;s Place communicates, supports, and grows.
             </p>
           </article>
           <article className="card">
-            <h2>Careful Growth</h2>
+            <h2>How will new services be added?</h2>
             <p>
               Expanded services are being developed with care as licensing, staffing, privacy, and
               operational milestones are completed.
