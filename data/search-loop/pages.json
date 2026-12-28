@@ -1639,7 +1639,11 @@
       "indexnow_at": "2026-11-11",
       "inspected_at": "2026-11-25",
       "indexed": true,
-      "indexed_at": "2026-11-25"
+      "indexed_at": "2026-11-25",
+      "refreshed": {
+        "at": "2026-12-28",
+        "changes": []
+      }
     },
     {
       "slug": "free-sober-living-scholarships-colorado",
@@ -2474,6 +2478,18 @@
           "checkpoint": "w2",
           "lane": "can_be_one",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-28",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 35,
+          "position": 15.5,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "can_be_one",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -2556,6 +2572,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "can_be_one",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-12-28",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 36,
+          "position": 6.2,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "can_be_one",
           "top3": false
         }
