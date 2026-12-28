@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "receipt_id": "2026-12-27T13-41-40.168Z-52117156067",
-  "attempted_at": "2026-12-27T13:41:40.168Z",
+  "receipt_id": "2026-12-28T13-43-30.569Z-52307365254",
+  "attempted_at": "2026-12-28T13:43:30.569Z",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
@@ -90,7 +90,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-14T15:53:44Z"
+        "last_crawl_time": "2026-12-28T00:36:12Z"
       },
       {
         "url": "https://detoxdenver.org/about/",
@@ -108,7 +108,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-16T12:53:09Z"
+        "last_crawl_time": "2026-12-27T20:35:06Z"
       },
       {
         "url": "https://detoxdenver.org/blog/2026-07-31-recovery-housing-readiness/",
@@ -223,7 +223,7 @@
   "durable_receipt": {
     "status": "SUCCESS",
     "latest_path": "data/distribution/provider_receipt.json",
-    "history_path": "data/distribution/receipts/2026-12-27T13-41-40.168Z-52117156067.json"
+    "history_path": "data/distribution/receipts/2026-12-28T13-43-30.569Z-52307365254.json"
   },
   "observation_feedback": {
     "status": "SUCCESS",
