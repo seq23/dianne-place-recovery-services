@@ -1000,7 +1000,7 @@
         "transitional housing what is transitional housing transitional housing for recovering addicts transitional housing programs"
       ],
       "indexnow_at": "2026-11-07",
-      "inspected_at": "2026-11-25",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-11-25",
       "refreshed": {
@@ -1103,7 +1103,7 @@
         "what is discharge planning",
         "what is the purpose of discharge planning"
       ],
-      "inspected_at": "2026-11-25",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-11-25",
       "refreshed": {
@@ -1181,7 +1181,7 @@
         "sober housing rules",
         "what is sober living mean"
       ],
-      "inspected_at": "2026-11-25",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-11-25",
       "winner": "2026-11-25",
@@ -1254,7 +1254,7 @@
         "b5 FAQ answer is 37 words (aim 40-60): \"How do families find the right home?\""
       ],
       "indexnow_at": "2026-11-08",
-      "inspected_at": "2026-11-25",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-11-25",
       "refreshed": {
@@ -1324,7 +1324,7 @@
         "sober living grants colorado",
         "do sober living houses work"
       ],
-      "inspected_at": "2026-11-25",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-11-25",
       "refreshed": {
@@ -1386,7 +1386,7 @@
         "what is halfway housing"
       ],
       "indexnow_at": "2026-11-09",
-      "inspected_at": "2026-11-25",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-11-25",
       "refreshed": {
@@ -1450,7 +1450,7 @@
         "b5 FAQ answer is 39 words (aim 40-60): \"What if I lose my job?\""
       ],
       "indexnow_at": "2026-11-09",
-      "inspected_at": "2026-11-25",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-11-25",
       "winner": "2026-11-25",
@@ -1553,7 +1553,7 @@
         "private sober living homes"
       ],
       "indexnow_at": "2026-11-10",
-      "inspected_at": "2026-11-25",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-11-25",
       "winner": "2026-11-25",
@@ -1637,7 +1637,7 @@
         "b5 FAQ answer is 39 words (aim 40-60): \"Where can I go if I leave sober living unexpectedl\""
       ],
       "indexnow_at": "2026-11-11",
-      "inspected_at": "2026-11-25",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-11-25",
       "refreshed": {
@@ -1719,13 +1719,17 @@
         "b5 FAQ answer is 39 words (aim 40-60): \"How long does the application process take?\""
       ],
       "indexnow_at": "2026-11-11",
-      "inspected_at": "2026-11-25",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-11-25",
       "winner": "2026-11-25",
       "extra_queries": [
         "sober living programs new hampshire"
-      ]
+      ],
+      "refreshed": {
+        "at": "2026-12-29",
+        "changes": []
+      }
     },
     {
       "slug": "how-much-does-it-cost-to-live-in-a-sober-house",
@@ -1809,7 +1813,7 @@
         "b1 title does not put the search first"
       ],
       "indexnow_at": "2026-11-13",
-      "inspected_at": "2026-12-02",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-12-02"
     },
@@ -1899,7 +1903,7 @@
         }
       },
       "indexnow_at": "2026-11-13",
-      "inspected_at": "2026-12-02",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-12-02"
     },
@@ -1982,7 +1986,7 @@
         }
       },
       "indexnow_at": "2026-11-13",
-      "inspected_at": "2026-12-02",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-12-02"
     },
@@ -2087,7 +2091,7 @@
         "relapse in sober living"
       ],
       "indexnow_at": "2026-11-17",
-      "inspected_at": "2026-12-02",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-12-02"
     },
@@ -2180,7 +2184,7 @@
         "b5 FAQ answer is 36 words (aim 40-60): \"How does transitional housing differ from clinical\""
       ],
       "indexnow_at": "2026-11-17",
-      "inspected_at": "2026-12-02",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-12-02",
       "winner": "2026-12-15"
@@ -2287,7 +2291,7 @@
         "how long does someone stay in sober living"
       ],
       "indexnow_at": "2026-11-25",
-      "inspected_at": "2026-12-08",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-12-08"
     },
@@ -2393,7 +2397,7 @@
       "extra_queries": [
         "womens transitional housing near me"
       ],
-      "inspected_at": "2026-12-15",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-12-15",
       "winner": "2026-12-15"
@@ -2496,7 +2500,7 @@
         "b5 FAQ answer is 35 words (aim 40-60): \"Who gets notified when a resident leaves unexpecte\""
       ],
       "indexnow_at": "2026-12-02",
-      "inspected_at": "2026-12-15",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-12-15"
     },
@@ -2595,7 +2599,7 @@
         "b5 FAQ answer is 32 words (aim 40-60): \"Is transportation provided for daytime appointment\""
       ],
       "indexnow_at": "2026-12-02",
-      "inspected_at": "2026-12-15",
+      "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-12-15",
       "winner": "2026-12-15"
@@ -2735,11 +2739,26 @@
         "https://988lifeline.org/"
       ],
       "linked_from": [],
-      "checks": {},
+      "checks": {
+        "w2": {
+          "at": "2026-12-29",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": false,
+          "checkpoint": "w2",
+          "lane": "can_be_one",
+          "top3": false
+        }
+      },
       "gate_notes": [
         "b5 FAQ answer is 37 words (aim 40-60): \"What if I am in a crisis?\""
       ],
-      "indexnow_at": "2026-12-16"
+      "indexnow_at": "2026-12-16",
+      "inspected_at": "2026-12-29",
+      "indexed": false
     },
     {
       "slug": "sober-living-rules-and-regulations-california",
@@ -2801,8 +2820,23 @@
           "after_hash": "ff06bbdf4db876b7e6ed30f6e3fa86e8508b35b35b7f4badd61e2751f96b1d74"
         }
       ],
-      "checks": {},
-      "indexnow_at": "2026-12-16"
+      "checks": {
+        "w2": {
+          "at": "2026-12-29",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": false,
+          "checkpoint": "w2",
+          "lane": "can_be_one",
+          "top3": false
+        }
+      },
+      "indexnow_at": "2026-12-16",
+      "inspected_at": "2026-12-29",
+      "indexed": false
     },
     {
       "slug": "sober-living-homes-that-accept-insurance",
@@ -2862,8 +2896,23 @@
           "after_hash": "e9c5362bf0dc47465feb0942050fdead987e1a0efdc1a725bf362aea60eeaab5"
         }
       ],
-      "checks": {},
-      "indexnow_at": "2026-12-16"
+      "checks": {
+        "w2": {
+          "at": "2026-12-29",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": false,
+          "checkpoint": "w2",
+          "lane": "can_be_one",
+          "top3": false
+        }
+      },
+      "indexnow_at": "2026-12-16",
+      "inspected_at": "2026-12-29",
+      "indexed": false
     },
     {
       "slug": "womens-transitional-housing-programs",
