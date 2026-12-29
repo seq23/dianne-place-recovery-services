@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T13:42:24.607Z",
-  "releaseDate": "2026-12-28",
+  "generatedAt": "2026-12-29T13:46:37.763Z",
+  "releaseDate": "2026-12-29",
   "mode": "seeded_backlog",
   "calendarStart": "2026-07-07",
   "seededCalendarEnd": "2026-12-31",
@@ -8,6 +8,6 @@
   "livePublicCount": 12,
   "todaysReleaseCount": 0,
   "todaysRoutes": [],
-  "futureHiddenCount": 3,
+  "futureHiddenCount": 2,
   "publicationBoundary": "Only approved content scheduled on or before releaseDate is public. Future approved backlog stays internal/admin-only."
 }
