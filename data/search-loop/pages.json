@@ -1815,7 +1815,11 @@
       "indexnow_at": "2026-11-13",
       "inspected_at": "2026-12-29",
       "indexed": true,
-      "indexed_at": "2026-12-02"
+      "indexed_at": "2026-12-02",
+      "refreshed": {
+        "at": "2026-12-30",
+        "changes": []
+      }
     },
     {
       "slug": "who-pays-for-sober-living-homes",
@@ -2681,7 +2685,7 @@
       "extra_queries": [
         "how many federal halfway houses are there in the us"
       ],
-      "inspected_at": "2026-12-23",
+      "inspected_at": "2026-12-30",
       "indexed": true,
       "indexed_at": "2026-12-23"
     },
@@ -2757,7 +2761,7 @@
         "b5 FAQ answer is 37 words (aim 40-60): \"What if I am in a crisis?\""
       ],
       "indexnow_at": "2026-12-16",
-      "inspected_at": "2026-12-29",
+      "inspected_at": "2026-12-30",
       "indexed": false
     },
     {
@@ -2835,7 +2839,7 @@
         }
       },
       "indexnow_at": "2026-12-16",
-      "inspected_at": "2026-12-29",
+      "inspected_at": "2026-12-30",
       "indexed": false
     },
     {
@@ -2911,7 +2915,7 @@
         }
       },
       "indexnow_at": "2026-12-16",
-      "inspected_at": "2026-12-29",
+      "inspected_at": "2026-12-30",
       "indexed": false
     },
     {
@@ -2979,11 +2983,26 @@
           "after_hash": "9a48d80e12d3c1535722432f520932ab9626fbb4a820d4cbecbb81db49443bd3"
         }
       ],
-      "checks": {},
+      "checks": {
+        "w2": {
+          "at": "2026-12-30",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": false,
+          "checkpoint": "w2",
+          "lane": "can_be_one",
+          "top3": false
+        }
+      },
       "gate_notes": [
         "b5 FAQ answer is 35 words (aim 40-60): \"What should I do if I am in immediate danger?\""
       ],
-      "indexnow_at": "2026-12-16"
+      "indexnow_at": "2026-12-16",
+      "inspected_at": "2026-12-30",
+      "indexed": false
     }
   ],
   "dropped": [
