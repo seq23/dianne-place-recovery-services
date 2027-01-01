@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "receipt_id": "2026-12-31T13-42-48.050Z-52975146489",
-  "attempted_at": "2026-12-31T13:42:48.050Z",
+  "receipt_id": "2027-01-01T10-15-18.985Z-53124258913",
+  "attempted_at": "2027-01-01T10:15:18.985Z",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
@@ -223,7 +223,7 @@
   "durable_receipt": {
     "status": "SUCCESS",
     "latest_path": "data/distribution/provider_receipt.json",
-    "history_path": "data/distribution/receipts/2026-12-31T13-42-48.050Z-52975146489.json"
+    "history_path": "data/distribution/receipts/2027-01-01T10-15-18.985Z-53124258913.json"
   },
   "observation_feedback": {
     "status": "SUCCESS",
