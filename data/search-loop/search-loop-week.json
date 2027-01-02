@@ -3,15 +3,15 @@
   "week": "2026-W53",
   "site": "detoxdenver.org",
   "tier": "friend",
-  "generated_at": "2027-01-01T12:34:23.020Z",
+  "generated_at": "2027-01-02T12:31:08.778Z",
   "state": "off",
   "published": 0,
   "indexed": 20,
   "pace": 0,
   "ai_visitors": 0,
-  "ai_bot_hits": 121,
+  "ai_bot_hits": 88,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
-  "wins": 0,
+  "wins": 1,
   "undone": 0,
   "merged": 0,
   "held_by_cap": 0,
@@ -27,7 +27,8 @@
     "site config lowers the mode to off",
     "not read: AI answer misses (no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)); could not tell this run",
     "BUILD skipped: mode=off",
-    "NAMED NOTE [REFRESH_NOTHING_CHANGED] 7 page(s) due, 1 checked, 0 changed"
+    "REFRESH: /questions/how-long-can-you-stay-in-transitional-housing/ the page was edited after its draft was saved, so a re-render would undo that edit; left as it is",
+    "NAMED NOTE [REFRESH_NOTHING_CHANGED] 6 page(s) due, 1 checked, 0 changed"
   ],
   "lanes": {
     "ratio": {
@@ -142,5 +143,5 @@
     "red": true
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/53139064454"
+  "run_url": "https://github.com/seq23/dianne-place-recovery-services/actions/runs/53297690440"
 }

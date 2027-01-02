@@ -1184,6 +1184,18 @@
           "checkpoint": "w4",
           "lane": "striking",
           "top3": false
+        },
+        "w8": {
+          "at": "2027-01-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 5,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w8",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -1269,6 +1281,18 @@
           "checkpoint": "w4",
           "lane": "striking",
           "top3": false
+        },
+        "w8": {
+          "at": "2027-01-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w8",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -1334,6 +1358,18 @@
           "checkpoint": "w4",
           "lane": "striking",
           "top3": false
+        },
+        "w8": {
+          "at": "2027-01-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 5.5,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w8",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -1354,7 +1390,8 @@
       "refreshed": {
         "at": "2026-12-21",
         "changes": []
-      }
+      },
+      "winner": "2027-01-02"
     },
     {
       "slug": "how-effective-are-halfway-houses",
@@ -2223,7 +2260,14 @@
       "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-12-02",
-      "winner": "2026-12-15"
+      "winner": "2026-12-15",
+      "refreshed": {
+        "at": "2027-01-02",
+        "changes": [],
+        "left": [
+          "the page was edited after its draft was saved, so a re-render would undo that edit; left as it is (the draft says \"for families and treatment professionals guiding a referral understand...\", the page does not)"
+        ]
+      }
     },
     {
       "slug": "how-long-do-you-have-to-stay-in-sober-living",
@@ -2793,7 +2837,7 @@
         "b5 FAQ answer is 37 words (aim 40-60): \"What if I am in a crisis?\""
       ],
       "indexnow_at": "2026-12-16",
-      "inspected_at": "2027-01-01",
+      "inspected_at": "2027-01-02",
       "indexed": false
     },
     {
@@ -2871,7 +2915,7 @@
         }
       },
       "indexnow_at": "2026-12-16",
-      "inspected_at": "2027-01-01",
+      "inspected_at": "2027-01-02",
       "indexed": false
     },
     {
@@ -2947,7 +2991,7 @@
         }
       },
       "indexnow_at": "2026-12-16",
-      "inspected_at": "2027-01-01",
+      "inspected_at": "2027-01-02",
       "indexed": false
     },
     {
@@ -3033,7 +3077,7 @@
         "b5 FAQ answer is 35 words (aim 40-60): \"What should I do if I am in immediate danger?\""
       ],
       "indexnow_at": "2026-12-16",
-      "inspected_at": "2027-01-01",
+      "inspected_at": "2027-01-02",
       "indexed": false
     }
   ],
